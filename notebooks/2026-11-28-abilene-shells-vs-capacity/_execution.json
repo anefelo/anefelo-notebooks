@@ -1,0 +1,615 @@
+{
+  "folder": "2026-11-28-abilene-shells-vs-capacity",
+  "started_at": "2026-11-28T19:38:56+00:00",
+  "executed_by": "anefelo/factory writer run",
+  "run_url": "https://github.com/anefelo/factory/actions/runs/46179169845",
+  "runner": {
+    "python": "3.14.4",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
+  },
+  "notebook": "abilene_shells_vs_capacity.ipynb",
+  "duration_s": 107.2,
+  "nbconvert_returncode": 0,
+  "status": "ok",
+  "finished_at": "2026-11-28T19:40:43+00:00",
+  "files": [
+    "abilene_shells_vs_capacity.ipynb",
+    "figures/fig1_changed_area_vs_it_power.png",
+    "figures/fig2_before_after_chips.png",
+    "figures/fig3_first_change_month_map.png",
+    "results/summary.json"
+  ],
+  "summary": {
+    "meta": {
+      "notebook": "abilene_shells_vs_capacity.ipynb",
+      "generated_utc": "2026-11-28T19:40:41+00:00",
+      "inputs": {
+        "window": [
+          -99.81,
+          32.474,
+          -99.765,
+          32.515
+        ],
+        "campus_osm_way": 1432100334,
+        "south_box": [
+          -99.8,
+          32.478,
+          -99.77,
+          32.4945
+        ],
+        "stac": "https://earth-search.aws.element84.com/v1",
+        "collection": "sentinel-2-l2a",
+        "mgrs_tile": "14SMB",
+        "start": "2023-06-01",
+        "end": "2026-11-28",
+        "max_scene_cloud_pct": 80,
+        "min_window_clear": 0.5,
+        "min_aoi_coverage": 0.8,
+        "scl_valid": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "baseline_end": "2024-05-31",
+        "baseline_percentile": 90,
+        "brightness_threshold": 0.04,
+        "brightness_thresholds_sensitivity": [
+          0.03,
+          0.04,
+          0.06
+        ],
+        "ndvi_alt_threshold": 0.15,
+        "epoch_url": "https://epoch.ai/data/data_centers/data_centers.zip"
+      },
+      "credits": "Contains modified Copernicus Sentinel data 2023-2026 (Element 84 Earth Search). Capacity: Epoch AI, AI data centers (CC BY 4.0). Campus outline: © OpenStreetMap contributors, ODbL."
+    },
+    "values": {
+      "epoch_final_it_power_mw": {
+        "value": 824.0,
+        "unit": "MW (IT power)",
+        "note": "Epoch AI, OpenAI Stargate Abilene, latest timeline row (2026-11-01)"
+      },
+      "epoch_date_first_operational": {
+        "value": "2025-09-26",
+        "unit": "date",
+        "note": "first Epoch row with IT power > 0 (103 MW)"
+      },
+      "epoch_date_50pct_it_power": {
+        "value": "2026-05-23",
+        "unit": "date",
+        "note": "first Epoch row with IT power >= 50% of 824 MW; Epoch marks this date as its own estimate"
+      },
+      "epoch_date_100pct_it_power": {
+        "value": "2026-11-01",
+        "unit": "date",
+        "note": "first Epoch row with IT power >= 824 MW; Epoch marks this date as its own estimate (no company date)"
+      },
+      "epoch_it_power_at_oracle_disclosure_mw": {
+        "value": 618.0,
+        "unit": "MW (IT power)",
+        "note": "Epoch row dated 2026-09-10: Oracle disclosed 6 of 8 buildings delivered (618 MW)"
+      },
+      "epoch_expansion_land_clearing_date": {
+        "value": "2025-11-02",
+        "unit": "date",
+        "note": "Epoch AI, Crusoe Abilene Expansion, first timeline row (land clearing begins)"
+      },
+      "epoch_expansion_first_operational_date": {
+        "value": "2027-09-17",
+        "unit": "date",
+        "note": "Crusoe Abilene Expansion: first row with IT power > 0 (336 MW); after the satellite window"
+      },
+      "campus_aoi_area_ha": {
+        "value": 338.4,
+        "unit": "ha",
+        "note": "area of OSM way 1432100334 polygon in UTM 14N (836 acres)"
+      },
+      "south_aoi_area_ha": {
+        "value": 515.6,
+        "unit": "ha",
+        "note": "area of the rectangle SOUTH_BOX in UTM 14N"
+      },
+      "scenes_found": {
+        "value": 367,
+        "unit": "scenes",
+        "note": "tile 14SMB, full cover of the window, scene cloud < 80%, 2023-06-01 to 2026-11-28"
+      },
+      "scenes_flagged_offset_not_applied": {
+        "value": 14,
+        "unit": "scenes",
+        "note": "items with earthsearch:boa_offset_applied=False; their pixel values match the other scenes (median gap in darkest blue 45 DN), so no correction applied"
+      },
+      "scenes_used": {
+        "value": 301,
+        "unit": "scenes",
+        "note": ">= 50% of the window clear per SCL classes [4, 5, 6, 7]"
+      },
+      "baseline_scenes": {
+        "value": 78,
+        "unit": "scenes",
+        "note": "used scenes dated 2023-06-11 to 2024-05-26 (before 2024-05-31)"
+      },
+      "campus_max_changed_area_ha": {
+        "value": 266.2,
+        "unit": "ha",
+        "note": "maximum monthly changed area in the OSM campus AOI; rule: monthly median visible brightness > baseline P90 + 0.04; SCL-masked Sentinel-2 L2A tile 14SMB; months with < 80% clear AOI coverage skipped"
+      },
+      "campus_max_changed_area_month": {
+        "value": "2026-07",
+        "unit": "month",
+        "note": "month of the maximum"
+      },
+      "campus_max_changed_share_of_aoi": {
+        "value": 0.787,
+        "unit": "share",
+        "note": "maximum changed area / campus AOI area"
+      },
+      "campus_footprint_p10_month": {
+        "value": "2024-07",
+        "unit": "month",
+        "note": "first month the changed area reached 10% of its maximum; dated mid-month in lag calculations"
+      },
+      "campus_footprint_p10_month_two_consecutive": {
+        "value": "2024-07",
+        "unit": "month",
+        "note": "same, but the following reported month must also be at or above the level"
+      },
+      "campus_footprint_p50_month": {
+        "value": "2025-03",
+        "unit": "month",
+        "note": "first month the changed area reached 50% of its maximum; dated mid-month in lag calculations"
+      },
+      "campus_footprint_p50_month_two_consecutive": {
+        "value": "2025-03",
+        "unit": "month",
+        "note": "same, but the following reported month must also be at or above the level"
+      },
+      "campus_footprint_p90_month": {
+        "value": "2025-06",
+        "unit": "month",
+        "note": "first month the changed area reached 90% of its maximum; dated mid-month in lag calculations"
+      },
+      "campus_footprint_p90_month_two_consecutive": {
+        "value": "2025-06",
+        "unit": "month",
+        "note": "same, but the following reported month must also be at or above the level"
+      },
+      "lead_months_footprint50_to_epoch50pct_power": {
+        "value": 14.3,
+        "unit": "months",
+        "note": "from mid-2025-03 (footprint 50% of max) to 2026-05-23 (Epoch: IT power first >= 50% of 824 MW); +-0.5 month from monthly dating"
+      },
+      "lead_months_footprint90_to_epoch100pct_power": {
+        "value": 16.6,
+        "unit": "months",
+        "note": "from mid-2025-06 (footprint 90% of max) to 2026-11-01 (Epoch: IT power first = 824 MW, Epoch estimate)"
+      },
+      "lead_months_footprint90_to_oracle_618mw_disclosure": {
+        "value": 14.9,
+        "unit": "months",
+        "note": "from mid-2025-06 to 2026-09-10 (Oracle: 6 of 8 buildings, 618 MW delivered; company-disclosed, not an Epoch estimate)"
+      },
+      "lead_months_footprint10_to_epoch_first_operational": {
+        "value": 14.4,
+        "unit": "months",
+        "note": "from mid-2024-07 (footprint 10% of max) to 2025-09-26 (Epoch: first IT power)"
+      },
+      "months_first_change_after_epoch_land_clearing": {
+        "value": 1.5,
+        "unit": "months",
+        "note": "from Epoch's land-clearing date 2024-05-31 to mid-2024-07; a check that the rule picks up the start correctly"
+      },
+      "sens_bright_0.03_campus_max_ha": {
+        "value": 274.6,
+        "unit": "ha",
+        "note": "rule bright_0.03"
+      },
+      "sens_bright_0.03_campus_p10_p50_p90_months": {
+        "value": [
+          "2024-07",
+          "2025-03",
+          "2025-05"
+        ],
+        "unit": "months",
+        "note": "rule bright_0.03: first months at 10/50/90% of the maximum"
+      },
+      "sens_bright_0.03_lead_50_and_90_months": {
+        "value": [
+          14.3,
+          17.6
+        ],
+        "unit": "months",
+        "note": "lead of footprint 50% over Epoch 50% IT power, and of footprint 90% over Epoch 100% IT power"
+      },
+      "sens_bright_0.04_campus_max_ha": {
+        "value": 266.2,
+        "unit": "ha",
+        "note": "rule bright_0.04"
+      },
+      "sens_bright_0.04_campus_p10_p50_p90_months": {
+        "value": [
+          "2024-07",
+          "2025-03",
+          "2025-06"
+        ],
+        "unit": "months",
+        "note": "rule bright_0.04: first months at 10/50/90% of the maximum"
+      },
+      "sens_bright_0.04_lead_50_and_90_months": {
+        "value": [
+          14.3,
+          16.6
+        ],
+        "unit": "months",
+        "note": "lead of footprint 50% over Epoch 50% IT power, and of footprint 90% over Epoch 100% IT power"
+      },
+      "sens_bright_0.06_campus_max_ha": {
+        "value": 247.2,
+        "unit": "ha",
+        "note": "rule bright_0.06"
+      },
+      "sens_bright_0.06_campus_p10_p50_p90_months": {
+        "value": [
+          "2024-07",
+          "2025-03",
+          "2025-06"
+        ],
+        "unit": "months",
+        "note": "rule bright_0.06: first months at 10/50/90% of the maximum"
+      },
+      "sens_bright_0.06_lead_50_and_90_months": {
+        "value": [
+          14.3,
+          16.6
+        ],
+        "unit": "months",
+        "note": "lead of footprint 50% over Epoch 50% IT power, and of footprint 90% over Epoch 100% IT power"
+      },
+      "sens_ndvi_alt_campus_max_ha": {
+        "value": 229.3,
+        "unit": "ha",
+        "note": "rule ndvi_alt"
+      },
+      "sens_ndvi_alt_campus_p10_p50_p90_months": {
+        "value": [
+          "2024-07",
+          "2025-03",
+          "2025-06"
+        ],
+        "unit": "months",
+        "note": "rule ndvi_alt: first months at 10/50/90% of the maximum"
+      },
+      "sens_ndvi_alt_lead_50_and_90_months": {
+        "value": [
+          14.3,
+          16.6
+        ],
+        "unit": "months",
+        "note": "lead of footprint 50% over Epoch 50% IT power, and of footprint 90% over Epoch 100% IT power"
+      },
+      "campus_changed_area_2025-10_ha": {
+        "value": 239.8,
+        "unit": "ha",
+        "note": "campus AOI, month before Epoch's expansion land-clearing date 2025-11-02"
+      },
+      "campus_changed_area_2025-11_ha": {
+        "value": 227.3,
+        "unit": "ha",
+        "note": "campus AOI, month of Epoch's expansion land-clearing date 2025-11-02"
+      },
+      "campus_changed_area_latest_ha": {
+        "value": 205.7,
+        "unit": "ha",
+        "note": "campus AOI, latest reported month 2026-11"
+      },
+      "campus_changed_area_latest_month": {
+        "value": "2026-11",
+        "unit": "month",
+        "note": "latest month with enough clear coverage"
+      },
+      "campus_changed_area_max_ha": {
+        "value": 266.2,
+        "unit": "ha",
+        "note": "campus AOI, maximum monthly value, month 2026-07"
+      },
+      "south_changed_area_2025-10_ha": {
+        "value": 15.9,
+        "unit": "ha",
+        "note": "south AOI, month before Epoch's expansion land-clearing date 2025-11-02"
+      },
+      "south_changed_area_2025-11_ha": {
+        "value": 16.6,
+        "unit": "ha",
+        "note": "south AOI, month of Epoch's expansion land-clearing date 2025-11-02"
+      },
+      "south_changed_area_latest_ha": {
+        "value": 115.7,
+        "unit": "ha",
+        "note": "south AOI, latest reported month 2026-11"
+      },
+      "south_changed_area_latest_month": {
+        "value": "2026-11",
+        "unit": "month",
+        "note": "latest month with enough clear coverage"
+      },
+      "south_changed_area_max_ha": {
+        "value": 158.8,
+        "unit": "ha",
+        "note": "south AOI, maximum monthly value, month 2026-07"
+      },
+      "south_changed_area_max_before_expansion_clearing_ha": {
+        "value": 16.8,
+        "unit": "ha",
+        "note": "south AOI, maximum before 2025-11: laydown, parking and site works for the main campus appear here too"
+      },
+      "south_footprint_p10_month": {
+        "value": "2025-06",
+        "unit": "month",
+        "note": "south AOI: first month the changed area reached 10% of its maximum"
+      },
+      "south_footprint_p50_month": {
+        "value": "2026-03",
+        "unit": "month",
+        "note": "south AOI: first month the changed area reached 50% of its maximum"
+      },
+      "south_footprint_p90_month": {
+        "value": "2026-07",
+        "unit": "month",
+        "note": "south AOI: first month the changed area reached 90% of its maximum"
+      },
+      "months_in_period": {
+        "value": 42,
+        "unit": "months",
+        "note": "2023-06 to 2026-11"
+      },
+      "months_reported_campus": {
+        "value": 42,
+        "unit": "months",
+        "note": "months with >= 80% clear coverage of the campus AOI"
+      },
+      "clear_scenes_per_month_median": {
+        "value": 7.0,
+        "unit": "scenes",
+        "note": "used scenes per calendar month"
+      },
+      "clear_scenes_per_month_min": {
+        "value": 4,
+        "unit": "scenes",
+        "note": "months with zero: []"
+      },
+      "baseline_false_positive_campus_max_ha": {
+        "value": 0.0,
+        "unit": "ha",
+        "note": "largest changed area in a baseline month (in-sample, so only a weak check on noise)"
+      },
+      "chip_dates": {
+        "value": [
+          "2024-05-26",
+          "2025-08-09",
+          "2026-11-17"
+        ],
+        "unit": "dates",
+        "note": "scenes shown in figure 2 (clearest in each period)"
+      },
+      "campus_median_first_change_month": {
+        "value": "2025-03",
+        "unit": "month",
+        "note": "median, over persistently changed campus pixels, of the month of first change"
+      },
+      "south_median_first_change_month": {
+        "value": "2026-03",
+        "unit": "month",
+        "note": "median, over persistently changed pixels in the south box, of the month of first change"
+      },
+      "monthly_changed_area_ha": {
+        "value": {
+          "campus": {
+            "2023-06": 0.0,
+            "2023-07": 0.0,
+            "2023-08": 0.0,
+            "2023-09": 0.0,
+            "2023-10": 0.0,
+            "2023-11": 0.0,
+            "2023-12": 0.0,
+            "2024-01": 0.0,
+            "2024-02": 0.0,
+            "2024-03": 0.0,
+            "2024-04": 0.0,
+            "2024-05": 0.0,
+            "2024-06": 15.7,
+            "2024-07": 41.3,
+            "2024-08": 59.0,
+            "2024-09": 54.7,
+            "2024-10": 56.5,
+            "2024-11": 47.8,
+            "2024-12": 58.1,
+            "2025-01": 62.7,
+            "2025-02": 91.2,
+            "2025-03": 219.5,
+            "2025-04": 221.1,
+            "2025-05": 235.3,
+            "2025-06": 248.4,
+            "2025-07": 241.8,
+            "2025-08": 249.3,
+            "2025-09": 247.4,
+            "2025-10": 239.8,
+            "2025-11": 227.3,
+            "2025-12": 227.3,
+            "2026-01": 227.8,
+            "2026-02": 224.6,
+            "2026-03": 255.0,
+            "2026-04": 256.3,
+            "2026-05": 259.9,
+            "2026-06": 264.3,
+            "2026-07": 266.2,
+            "2026-08": 252.8,
+            "2026-09": 251.5,
+            "2026-10": 237.7,
+            "2026-11": 205.7
+          },
+          "south": {
+            "2023-06": 0.0,
+            "2023-07": 0.0,
+            "2023-08": 0.0,
+            "2023-09": 0.0,
+            "2023-10": 0.0,
+            "2023-11": 0.0,
+            "2023-12": 0.0,
+            "2024-01": 0.0,
+            "2024-02": 0.0,
+            "2024-03": 0.0,
+            "2024-04": 0.0,
+            "2024-05": 0.2,
+            "2024-06": 0.6,
+            "2024-07": 1.8,
+            "2024-08": 2.3,
+            "2024-09": 0.5,
+            "2024-10": 0.4,
+            "2024-11": 0.2,
+            "2024-12": 0.4,
+            "2025-01": 0.4,
+            "2025-02": 0.6,
+            "2025-03": 2.3,
+            "2025-04": 3.0,
+            "2025-05": 14.9,
+            "2025-06": 16.8,
+            "2025-07": 15.8,
+            "2025-08": 16.0,
+            "2025-09": 16.4,
+            "2025-10": 15.9,
+            "2025-11": 16.6,
+            "2025-12": 17.6,
+            "2026-01": 19.7,
+            "2026-02": 32.7,
+            "2026-03": 87.8,
+            "2026-04": 108.4,
+            "2026-05": 136.1,
+            "2026-06": 140.0,
+            "2026-07": 158.8,
+            "2026-08": 149.8,
+            "2026-09": 152.7,
+            "2026-10": 139.8,
+            "2026-11": 115.7
+          }
+        },
+        "unit": "ha per month",
+        "note": "main rule (bright_0.04); null = month without enough clear coverage"
+      },
+      "monthly_clear_scenes": {
+        "value": {
+          "2023-06": 5,
+          "2023-07": 8,
+          "2023-08": 9,
+          "2023-09": 10,
+          "2023-10": 6,
+          "2023-11": 6,
+          "2023-12": 6,
+          "2024-01": 5,
+          "2024-02": 5,
+          "2024-03": 4,
+          "2024-04": 10,
+          "2024-05": 5,
+          "2024-06": 7,
+          "2024-07": 6,
+          "2024-08": 11,
+          "2024-09": 9,
+          "2024-10": 9,
+          "2024-11": 4,
+          "2024-12": 7,
+          "2025-01": 6,
+          "2025-02": 7,
+          "2025-03": 7,
+          "2025-04": 6,
+          "2025-05": 7,
+          "2025-06": 8,
+          "2025-07": 9,
+          "2025-08": 10,
+          "2025-09": 7,
+          "2025-10": 11,
+          "2025-11": 8,
+          "2025-12": 9,
+          "2026-01": 6,
+          "2026-02": 6,
+          "2026-03": 8,
+          "2026-04": 5,
+          "2026-05": 7,
+          "2026-06": 5,
+          "2026-07": 9,
+          "2026-08": 9,
+          "2026-09": 7,
+          "2026-10": 7,
+          "2026-11": 5
+        },
+        "unit": "scenes per month",
+        "note": "used scenes per month"
+      },
+      "epoch_timeline_rows_used": {
+        "value": [
+          {
+            "Data center": "OpenAI Stargate Abilene",
+            "Date": "2024-05-31",
+            "Buildings operational": 0.0,
+            "IT power (MW)": 0.0
+          },
+          {
+            "Data center": "OpenAI Stargate Abilene",
+            "Date": "2025-06-28",
+            "Buildings operational": 0.0,
+            "IT power (MW)": 0.0
+          },
+          {
+            "Data center": "OpenAI Stargate Abilene",
+            "Date": "2025-09-26",
+            "Buildings operational": 1.0,
+            "IT power (MW)": 103.0
+          },
+          {
+            "Data center": "OpenAI Stargate Abilene",
+            "Date": "2025-12-24",
+            "Buildings operational": 2.0,
+            "IT power (MW)": 206.0
+          },
+          {
+            "Data center": "OpenAI Stargate Abilene",
+            "Date": "2026-01-15",
+            "Buildings operational": 2.0,
+            "IT power (MW)": 206.0
+          },
+          {
+            "Data center": "OpenAI Stargate Abilene",
+            "Date": "2026-03-24",
+            "Buildings operational": 2.0,
+            "IT power (MW)": 206.0
+          },
+          {
+            "Data center": "OpenAI Stargate Abilene",
+            "Date": "2026-05-23",
+            "Buildings operational": 4.0,
+            "IT power (MW)": 412.0
+          },
+          {
+            "Data center": "OpenAI Stargate Abilene",
+            "Date": "2026-07-28",
+            "Buildings operational": 4.0,
+            "IT power (MW)": 412.0
+          },
+          {
+            "Data center": "OpenAI Stargate Abilene",
+            "Date": "2026-09-10",
+            "Buildings operational": 6.0,
+            "IT power (MW)": 618.0
+          },
+          {
+            "Data center": "OpenAI Stargate Abilene",
+            "Date": "2026-11-01",
+            "Buildings operational": 8.0,
+            "IT power (MW)": 824.0
+          }
+        ],
+        "unit": "rows",
+        "note": "Epoch AI timeline for OpenAI Stargate Abilene as downloaded at run time"
+      }
+    }
+  }
+}
