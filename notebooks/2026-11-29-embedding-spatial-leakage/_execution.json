@@ -1,0 +1,1280 @@
+{
+  "folder": "2026-11-29-embedding-spatial-leakage",
+  "started_at": "2026-11-29T14:24:52+00:00",
+  "executed_by": "anefelo/factory writer run",
+  "run_url": "https://github.com/anefelo/factory/actions/runs/46269560643",
+  "runner": {
+    "python": "3.14.4",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
+  },
+  "notebook": "embedding_spatial_leakage.ipynb",
+  "duration_s": 374.3,
+  "nbconvert_returncode": 0,
+  "status": "ok",
+  "finished_at": "2026-11-29T14:31:06+00:00",
+  "files": [
+    "embedding_spatial_leakage.ipynb",
+    "figures/fig1_score_vs_block_size.png",
+    "figures/fig2_study_area_block_grid.png",
+    "results/summary.json"
+  ],
+  "summary": {
+    "meta": {
+      "notebook": "embedding_spatial_leakage.ipynb",
+      "generated_utc": "2026-11-29T14:31:05+00:00",
+      "inputs": {
+        "bbox": [
+          16.4,
+          48.0,
+          16.7,
+          48.3
+        ],
+        "year": 2021,
+        "tessera_version": "v1",
+        "worldcover": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N48E015_Map.tif",
+        "n_sample": 30000,
+        "block_sizes_m": [
+          500,
+          1000,
+          2000,
+          4000,
+          8000
+        ],
+        "n_folds": 5,
+        "n_repeats": 3,
+        "n_boot": 2000,
+        "cluster_size_px": 10,
+        "cluster_schemes": [
+          "random",
+          500,
+          2000,
+          8000
+        ],
+        "knn_k": 5,
+        "logreg_C": 1.0,
+        "seed": 42
+      },
+      "tiles": [
+        {
+          "lon": 16.45,
+          "lat": 48.05,
+          "shape": [
+            1125,
+            766,
+            128
+          ],
+          "n": 3334
+        },
+        {
+          "lon": 16.45,
+          "lat": 48.15,
+          "shape": [
+            1125,
+            765,
+            128
+          ],
+          "n": 3334
+        },
+        {
+          "lon": 16.45,
+          "lat": 48.25,
+          "shape": [
+            1125,
+            763,
+            128
+          ],
+          "n": 3334
+        },
+        {
+          "lon": 16.55,
+          "lat": 48.05,
+          "shape": [
+            1126,
+            768,
+            128
+          ],
+          "n": 3334
+        },
+        {
+          "lon": 16.55,
+          "lat": 48.15,
+          "shape": [
+            1126,
+            766,
+            128
+          ],
+          "n": 3334
+        },
+        {
+          "lon": 16.55,
+          "lat": 48.25,
+          "shape": [
+            1126,
+            765,
+            128
+          ],
+          "n": 3334
+        },
+        {
+          "lon": 16.65,
+          "lat": 48.05,
+          "shape": [
+            1127,
+            769,
+            128
+          ],
+          "n": 3334
+        },
+        {
+          "lon": 16.65,
+          "lat": 48.15,
+          "shape": [
+            1127,
+            768,
+            128
+          ],
+          "n": 3334
+        },
+        {
+          "lon": 16.65,
+          "lat": 48.25,
+          "shape": [
+            1127,
+            766,
+            128
+          ],
+          "n": 3334
+        }
+      ]
+    },
+    "values": {
+      "n_pixels": {
+        "value": 29897,
+        "unit": "pixels",
+        "note": "sampled 10 m pixels used for all models (uniform random, rare classes dropped)"
+      },
+      "n_pixels_dropped_rare_classes": {
+        "value": 109,
+        "unit": "pixels",
+        "note": "classes under 1% of the sample"
+      },
+      "n_pixels_clustered_sample": {
+        "value": 30585,
+        "unit": "pixels",
+        "note": "sensitivity arm: 306 clusters of 10 x 10 adjacent 10 m pixels"
+      },
+      "n_clusters_clustered_sample": {
+        "value": 306,
+        "unit": "clusters",
+        "note": "100 m x 100 m clusters"
+      },
+      "n_classes": {
+        "value": 5,
+        "unit": "classes",
+        "note": "Tree cover, Grassland, Cropland, Built-up, Permanent water"
+      },
+      "class_shares": {
+        "value": {
+          "Tree cover": 0.18,
+          "Grassland": 0.1038,
+          "Cropland": 0.5531,
+          "Built-up": 0.1415,
+          "Permanent water": 0.0217
+        },
+        "unit": "fraction of sample",
+        "note": null
+      },
+      "majority_class_share": {
+        "value": 0.5530989731411179,
+        "unit": "fraction",
+        "note": "accuracy of always predicting the most common class"
+      },
+      "area_bbox": {
+        "value": [
+          16.4,
+          48.0,
+          16.7,
+          48.3
+        ],
+        "unit": "degrees (min_lon, min_lat, max_lon, max_lat), WGS84",
+        "note": "3 x 3 TESSERA 0.1-degree tiles southeast of Vienna, Austria"
+      },
+      "area_km2": {
+        "value": 772.4310668274036,
+        "unit": "km2",
+        "note": "extent of sampled pixels in UTM 33N"
+      },
+      "embedding_dataset": {
+        "value": "TESSERA v1, year 2021, 128-d, 10 m, EPSG:32633",
+        "unit": null,
+        "note": "geotessera dataset_version; labels are WorldCover 2021 v200, so years match"
+      },
+      "embedding_year": {
+        "value": 2021,
+        "unit": "year",
+        "note": null
+      },
+      "label_year": {
+        "value": 2021,
+        "unit": "year",
+        "note": "ESA WorldCover 10 m v200"
+      },
+      "autocorr_p_same_shortest_bin": {
+        "value": 0.8571428571428571,
+        "unit": "probability",
+        "note": "pairs of sampled pixels 0-50 m apart, n=161 pairs"
+      },
+      "autocorr_p_same_chance": {
+        "value": 0.36955867663735387,
+        "unit": "probability",
+        "note": "sum of squared class shares (random pairs)"
+      },
+      "autocorr_half_decay_distance": {
+        "value": 0.46952824845440594,
+        "unit": "km",
+        "note": "distance where excess same-class probability over chance falls to half its shortest-lag value (linear interpolation between bin centres)"
+      },
+      "autocorr_range_10pct": {
+        "value": 6.29451738363773,
+        "unit": "km",
+        "note": "distance where excess same-class probability falls to 10% of its shortest-lag value; practical autocorrelation range"
+      },
+      "autocorr_curve": {
+        "value": {
+          "bin_centre_m": [
+            25.0,
+            75.0,
+            150.0,
+            250.0,
+            400.0,
+            625.0,
+            875.0,
+            1250.0,
+            1750.0,
+            2500.0,
+            3500.0,
+            5000.0,
+            7000.0,
+            9000.0
+          ],
+          "p_same": [
+            0.8571,
+            0.7828,
+            0.7217,
+            0.6735,
+            0.6276,
+            0.5814,
+            0.5481,
+            0.5218,
+            0.5011,
+            0.4861,
+            0.4639,
+            0.4377,
+            0.4078,
+            0.3752
+          ],
+          "n_pairs": [
+            161,
+            594,
+            2174,
+            3685,
+            11755,
+            23052,
+            31764,
+            88939,
+            121888,
+            333094,
+            440672,
+            1156002,
+            1438015,
+            1626782
+          ]
+        },
+        "unit": "m / probability",
+        "note": "same-class probability vs distance"
+      },
+      "n_blocks_by_block_size": {
+        "value": {
+          "0.5 km": 3064,
+          "1 km": 800,
+          "2 km": 216,
+          "4 km": 69,
+          "8 km": 20
+        },
+        "unit": "blocks",
+        "note": "occupied blocks, first repeat"
+      },
+      "knn_accuracy_random_split": {
+        "value": 0.9125,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold)"
+      },
+      "knn_accuracy_random_split_ci95": {
+        "value": [
+          0.9114,
+          0.9138
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "knn_accuracy_blocked_0.5km": {
+        "value": 0.912,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold); 0.5 km square blocks"
+      },
+      "knn_accuracy_blocked_0.5km_ci95": {
+        "value": [
+          0.91,
+          0.9138
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "knn_accuracy_gap_vs_random_0.5km": {
+        "value": 0.05,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "knn_accuracy_gap_vs_random_0.5km_ci95": {
+        "value": [
+          -0.16,
+          0.29
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "knn_accuracy_blocked_1km": {
+        "value": 0.9124,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold); 1 km square blocks"
+      },
+      "knn_accuracy_blocked_1km_ci95": {
+        "value": [
+          0.9103,
+          0.9147
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "knn_accuracy_gap_vs_random_1km": {
+        "value": 0.02,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "knn_accuracy_gap_vs_random_1km_ci95": {
+        "value": [
+          -0.23,
+          0.26
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "knn_accuracy_blocked_2km": {
+        "value": 0.9095,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold); 2 km square blocks"
+      },
+      "knn_accuracy_blocked_2km_ci95": {
+        "value": [
+          0.9056,
+          0.9135
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "knn_accuracy_gap_vs_random_2km": {
+        "value": 0.31,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "knn_accuracy_gap_vs_random_2km_ci95": {
+        "value": [
+          -0.1,
+          0.72
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "knn_accuracy_blocked_4km": {
+        "value": 0.9105,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold); 4 km square blocks"
+      },
+      "knn_accuracy_blocked_4km_ci95": {
+        "value": [
+          0.9052,
+          0.9165
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "knn_accuracy_gap_vs_random_4km": {
+        "value": 0.2,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "knn_accuracy_gap_vs_random_4km_ci95": {
+        "value": [
+          -0.4,
+          0.76
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "knn_accuracy_blocked_8km": {
+        "value": 0.9081,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold); 8 km square blocks"
+      },
+      "knn_accuracy_blocked_8km_ci95": {
+        "value": [
+          0.9014,
+          0.9154
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "knn_accuracy_gap_vs_random_8km": {
+        "value": 0.44,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "knn_accuracy_gap_vs_random_8km_ci95": {
+        "value": [
+          -0.29,
+          1.13
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "knn_macro_f1_random_split": {
+        "value": 0.8766,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold)"
+      },
+      "knn_macro_f1_random_split_ci95": {
+        "value": [
+          0.8754,
+          0.878
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "knn_macro_f1_blocked_0.5km": {
+        "value": 0.8761,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold); 0.5 km square blocks"
+      },
+      "knn_macro_f1_blocked_0.5km_ci95": {
+        "value": [
+          0.8741,
+          0.8782
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "knn_macro_f1_gap_vs_random_0.5km": {
+        "value": 0.05,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "knn_macro_f1_gap_vs_random_0.5km_ci95": {
+        "value": [
+          -0.2,
+          0.3
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "knn_macro_f1_blocked_1km": {
+        "value": 0.8761,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold); 1 km square blocks"
+      },
+      "knn_macro_f1_blocked_1km_ci95": {
+        "value": [
+          0.8732,
+          0.8794
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "knn_macro_f1_gap_vs_random_1km": {
+        "value": 0.05,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "knn_macro_f1_gap_vs_random_1km_ci95": {
+        "value": [
+          -0.3,
+          0.38
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "knn_macro_f1_blocked_2km": {
+        "value": 0.8695,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold); 2 km square blocks"
+      },
+      "knn_macro_f1_blocked_2km_ci95": {
+        "value": [
+          0.8616,
+          0.8766
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "knn_macro_f1_gap_vs_random_2km": {
+        "value": 0.71,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "knn_macro_f1_gap_vs_random_2km_ci95": {
+        "value": [
+          0.0,
+          1.53
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "knn_macro_f1_blocked_4km": {
+        "value": 0.872,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold); 4 km square blocks"
+      },
+      "knn_macro_f1_blocked_4km_ci95": {
+        "value": [
+          0.8657,
+          0.8777
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "knn_macro_f1_gap_vs_random_4km": {
+        "value": 0.47,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "knn_macro_f1_gap_vs_random_4km_ci95": {
+        "value": [
+          -0.13,
+          1.1
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "knn_macro_f1_blocked_8km": {
+        "value": 0.862,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold); 8 km square blocks"
+      },
+      "knn_macro_f1_blocked_8km_ci95": {
+        "value": [
+          0.8527,
+          0.8713
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "knn_macro_f1_gap_vs_random_8km": {
+        "value": 1.46,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "knn_macro_f1_gap_vs_random_8km_ci95": {
+        "value": [
+          0.51,
+          2.41
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "logreg_accuracy_random_split": {
+        "value": 0.9298,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold)"
+      },
+      "logreg_accuracy_random_split_ci95": {
+        "value": [
+          0.9285,
+          0.931
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "logreg_accuracy_blocked_0.5km": {
+        "value": 0.9294,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold); 0.5 km square blocks"
+      },
+      "logreg_accuracy_blocked_0.5km_ci95": {
+        "value": [
+          0.9275,
+          0.9313
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "logreg_accuracy_gap_vs_random_0.5km": {
+        "value": 0.03,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "logreg_accuracy_gap_vs_random_0.5km_ci95": {
+        "value": [
+          -0.2,
+          0.26
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "logreg_accuracy_blocked_1km": {
+        "value": 0.9291,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold); 1 km square blocks"
+      },
+      "logreg_accuracy_blocked_1km_ci95": {
+        "value": [
+          0.9272,
+          0.9314
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "logreg_accuracy_gap_vs_random_1km": {
+        "value": 0.06,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "logreg_accuracy_gap_vs_random_1km_ci95": {
+        "value": [
+          -0.19,
+          0.3
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "logreg_accuracy_blocked_2km": {
+        "value": 0.9286,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold); 2 km square blocks"
+      },
+      "logreg_accuracy_blocked_2km_ci95": {
+        "value": [
+          0.9252,
+          0.9319
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "logreg_accuracy_gap_vs_random_2km": {
+        "value": 0.12,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "logreg_accuracy_gap_vs_random_2km_ci95": {
+        "value": [
+          -0.23,
+          0.48
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "logreg_accuracy_blocked_4km": {
+        "value": 0.9284,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold); 4 km square blocks"
+      },
+      "logreg_accuracy_blocked_4km_ci95": {
+        "value": [
+          0.9242,
+          0.9326
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "logreg_accuracy_gap_vs_random_4km": {
+        "value": 0.14,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "logreg_accuracy_gap_vs_random_4km_ci95": {
+        "value": [
+          -0.29,
+          0.58
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "logreg_accuracy_blocked_8km": {
+        "value": 0.9277,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold); 8 km square blocks"
+      },
+      "logreg_accuracy_blocked_8km_ci95": {
+        "value": [
+          0.9214,
+          0.934
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "logreg_accuracy_gap_vs_random_8km": {
+        "value": 0.21,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "logreg_accuracy_gap_vs_random_8km_ci95": {
+        "value": [
+          -0.42,
+          0.84
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "logreg_macro_f1_random_split": {
+        "value": 0.8994,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold)"
+      },
+      "logreg_macro_f1_random_split_ci95": {
+        "value": [
+          0.8975,
+          0.9013
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "logreg_macro_f1_blocked_0.5km": {
+        "value": 0.8984,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold); 0.5 km square blocks"
+      },
+      "logreg_macro_f1_blocked_0.5km_ci95": {
+        "value": [
+          0.8961,
+          0.9011
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "logreg_macro_f1_gap_vs_random_0.5km": {
+        "value": 0.1,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "logreg_macro_f1_gap_vs_random_0.5km_ci95": {
+        "value": [
+          -0.23,
+          0.39
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "logreg_macro_f1_blocked_1km": {
+        "value": 0.8981,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold); 1 km square blocks"
+      },
+      "logreg_macro_f1_blocked_1km_ci95": {
+        "value": [
+          0.8953,
+          0.9008
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "logreg_macro_f1_gap_vs_random_1km": {
+        "value": 0.13,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "logreg_macro_f1_gap_vs_random_1km_ci95": {
+        "value": [
+          -0.21,
+          0.46
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "logreg_macro_f1_blocked_2km": {
+        "value": 0.8955,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold); 2 km square blocks"
+      },
+      "logreg_macro_f1_blocked_2km_ci95": {
+        "value": [
+          0.8908,
+          0.9004
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "logreg_macro_f1_gap_vs_random_2km": {
+        "value": 0.39,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "logreg_macro_f1_gap_vs_random_2km_ci95": {
+        "value": [
+          -0.15,
+          0.91
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "logreg_macro_f1_blocked_4km": {
+        "value": 0.8945,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold); 4 km square blocks"
+      },
+      "logreg_macro_f1_blocked_4km_ci95": {
+        "value": [
+          0.8895,
+          0.8991
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "logreg_macro_f1_gap_vs_random_4km": {
+        "value": 0.49,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "logreg_macro_f1_gap_vs_random_4km_ci95": {
+        "value": [
+          -0.01,
+          1.02
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "logreg_macro_f1_blocked_8km": {
+        "value": 0.8902,
+        "unit": "fraction (0-1)",
+        "note": "uniform random sample; mean over 15 folds (3 x 5-fold); 8 km square blocks"
+      },
+      "logreg_macro_f1_blocked_8km_ci95": {
+        "value": [
+          0.8803,
+          0.8994
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "logreg_macro_f1_gap_vs_random_8km": {
+        "value": 0.92,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "logreg_macro_f1_gap_vs_random_8km_ci95": {
+        "value": [
+          -0.02,
+          1.92
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "clustered_knn_accuracy_random_split": {
+        "value": 0.9421,
+        "unit": "fraction (0-1)",
+        "note": "clustered sample (100 m clusters); mean over 15 folds (3 x 5-fold)"
+      },
+      "clustered_knn_accuracy_random_split_ci95": {
+        "value": [
+          0.9404,
+          0.9438
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "clustered_knn_accuracy_blocked_0.5km": {
+        "value": 0.9043,
+        "unit": "fraction (0-1)",
+        "note": "clustered sample (100 m clusters); mean over 15 folds (3 x 5-fold); 0.5 km square blocks"
+      },
+      "clustered_knn_accuracy_blocked_0.5km_ci95": {
+        "value": [
+          0.8979,
+          0.9108
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "clustered_knn_accuracy_gap_vs_random_0.5km": {
+        "value": 3.78,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "clustered_knn_accuracy_gap_vs_random_0.5km_ci95": {
+        "value": [
+          3.09,
+          4.42
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "clustered_knn_accuracy_blocked_2km": {
+        "value": 0.8998,
+        "unit": "fraction (0-1)",
+        "note": "clustered sample (100 m clusters); mean over 15 folds (3 x 5-fold); 2 km square blocks"
+      },
+      "clustered_knn_accuracy_blocked_2km_ci95": {
+        "value": [
+          0.8924,
+          0.9065
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "clustered_knn_accuracy_gap_vs_random_2km": {
+        "value": 4.23,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "clustered_knn_accuracy_gap_vs_random_2km_ci95": {
+        "value": [
+          3.55,
+          4.99
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "clustered_knn_accuracy_blocked_8km": {
+        "value": 0.8979,
+        "unit": "fraction (0-1)",
+        "note": "clustered sample (100 m clusters); mean over 15 folds (3 x 5-fold); 8 km square blocks"
+      },
+      "clustered_knn_accuracy_blocked_8km_ci95": {
+        "value": [
+          0.8836,
+          0.9101
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "clustered_knn_accuracy_gap_vs_random_8km": {
+        "value": 4.42,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "clustered_knn_accuracy_gap_vs_random_8km_ci95": {
+        "value": [
+          3.19,
+          5.83
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "clustered_knn_macro_f1_random_split": {
+        "value": 0.9087,
+        "unit": "fraction (0-1)",
+        "note": "clustered sample (100 m clusters); mean over 15 folds (3 x 5-fold)"
+      },
+      "clustered_knn_macro_f1_random_split_ci95": {
+        "value": [
+          0.9059,
+          0.9112
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "clustered_knn_macro_f1_blocked_0.5km": {
+        "value": 0.84,
+        "unit": "fraction (0-1)",
+        "note": "clustered sample (100 m clusters); mean over 15 folds (3 x 5-fold); 0.5 km square blocks"
+      },
+      "clustered_knn_macro_f1_blocked_0.5km_ci95": {
+        "value": [
+          0.8279,
+          0.8504
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "clustered_knn_macro_f1_gap_vs_random_0.5km": {
+        "value": 6.87,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "clustered_knn_macro_f1_gap_vs_random_0.5km_ci95": {
+        "value": [
+          5.76,
+          8.1
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "clustered_knn_macro_f1_blocked_2km": {
+        "value": 0.8014,
+        "unit": "fraction (0-1)",
+        "note": "clustered sample (100 m clusters); mean over 15 folds (3 x 5-fold); 2 km square blocks"
+      },
+      "clustered_knn_macro_f1_blocked_2km_ci95": {
+        "value": [
+          0.7599,
+          0.8371
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "clustered_knn_macro_f1_gap_vs_random_2km": {
+        "value": 10.72,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "clustered_knn_macro_f1_gap_vs_random_2km_ci95": {
+        "value": [
+          7.16,
+          14.92
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "clustered_knn_macro_f1_blocked_8km": {
+        "value": 0.7954,
+        "unit": "fraction (0-1)",
+        "note": "clustered sample (100 m clusters); mean over 15 folds (3 x 5-fold); 8 km square blocks"
+      },
+      "clustered_knn_macro_f1_blocked_8km_ci95": {
+        "value": [
+          0.7568,
+          0.8321
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "clustered_knn_macro_f1_gap_vs_random_8km": {
+        "value": 11.33,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "clustered_knn_macro_f1_gap_vs_random_8km_ci95": {
+        "value": [
+          7.71,
+          15.17
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "clustered_logreg_accuracy_random_split": {
+        "value": 0.9357,
+        "unit": "fraction (0-1)",
+        "note": "clustered sample (100 m clusters); mean over 15 folds (3 x 5-fold)"
+      },
+      "clustered_logreg_accuracy_random_split_ci95": {
+        "value": [
+          0.934,
+          0.9374
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "clustered_logreg_accuracy_blocked_0.5km": {
+        "value": 0.9183,
+        "unit": "fraction (0-1)",
+        "note": "clustered sample (100 m clusters); mean over 15 folds (3 x 5-fold); 0.5 km square blocks"
+      },
+      "clustered_logreg_accuracy_blocked_0.5km_ci95": {
+        "value": [
+          0.9112,
+          0.9239
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "clustered_logreg_accuracy_gap_vs_random_0.5km": {
+        "value": 1.73,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "clustered_logreg_accuracy_gap_vs_random_0.5km_ci95": {
+        "value": [
+          1.15,
+          2.44
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "clustered_logreg_accuracy_blocked_2km": {
+        "value": 0.9171,
+        "unit": "fraction (0-1)",
+        "note": "clustered sample (100 m clusters); mean over 15 folds (3 x 5-fold); 2 km square blocks"
+      },
+      "clustered_logreg_accuracy_blocked_2km_ci95": {
+        "value": [
+          0.9112,
+          0.9231
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "clustered_logreg_accuracy_gap_vs_random_2km": {
+        "value": 1.86,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "clustered_logreg_accuracy_gap_vs_random_2km_ci95": {
+        "value": [
+          1.24,
+          2.47
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "clustered_logreg_accuracy_blocked_8km": {
+        "value": 0.9162,
+        "unit": "fraction (0-1)",
+        "note": "clustered sample (100 m clusters); mean over 15 folds (3 x 5-fold); 8 km square blocks"
+      },
+      "clustered_logreg_accuracy_blocked_8km_ci95": {
+        "value": [
+          0.9048,
+          0.9264
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "clustered_logreg_accuracy_gap_vs_random_8km": {
+        "value": 1.94,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "clustered_logreg_accuracy_gap_vs_random_8km_ci95": {
+        "value": [
+          0.92,
+          3.13
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "clustered_logreg_macro_f1_random_split": {
+        "value": 0.8987,
+        "unit": "fraction (0-1)",
+        "note": "clustered sample (100 m clusters); mean over 15 folds (3 x 5-fold)"
+      },
+      "clustered_logreg_macro_f1_random_split_ci95": {
+        "value": [
+          0.8965,
+          0.901
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "clustered_logreg_macro_f1_blocked_0.5km": {
+        "value": 0.8606,
+        "unit": "fraction (0-1)",
+        "note": "clustered sample (100 m clusters); mean over 15 folds (3 x 5-fold); 0.5 km square blocks"
+      },
+      "clustered_logreg_macro_f1_blocked_0.5km_ci95": {
+        "value": [
+          0.8527,
+          0.8686
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "clustered_logreg_macro_f1_gap_vs_random_0.5km": {
+        "value": 3.81,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "clustered_logreg_macro_f1_gap_vs_random_0.5km_ci95": {
+        "value": [
+          2.99,
+          4.63
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "clustered_logreg_macro_f1_blocked_2km": {
+        "value": 0.8362,
+        "unit": "fraction (0-1)",
+        "note": "clustered sample (100 m clusters); mean over 15 folds (3 x 5-fold); 2 km square blocks"
+      },
+      "clustered_logreg_macro_f1_blocked_2km_ci95": {
+        "value": [
+          0.8024,
+          0.8646
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "clustered_logreg_macro_f1_gap_vs_random_2km": {
+        "value": 6.25,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "clustered_logreg_macro_f1_gap_vs_random_2km_ci95": {
+        "value": [
+          3.38,
+          9.59
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "clustered_logreg_macro_f1_blocked_8km": {
+        "value": 0.8222,
+        "unit": "fraction (0-1)",
+        "note": "clustered sample (100 m clusters); mean over 15 folds (3 x 5-fold); 8 km square blocks"
+      },
+      "clustered_logreg_macro_f1_blocked_8km_ci95": {
+        "value": [
+          0.7804,
+          0.8573
+        ],
+        "unit": "fraction (0-1)",
+        "note": "95% percentile bootstrap of the fold-score mean (2000 resamples)"
+      },
+      "clustered_logreg_macro_f1_gap_vs_random_8km": {
+        "value": 7.65,
+        "unit": "percentage points",
+        "note": "random-split score minus blocked score (positive = random split flatters)"
+      },
+      "clustered_logreg_macro_f1_gap_vs_random_8km_ci95": {
+        "value": [
+          4.07,
+          11.82
+        ],
+        "unit": "percentage points",
+        "note": "95% bootstrap interval, random and blocked fold scores resampled independently"
+      },
+      "knn_accuracy_max_gap": {
+        "value": 0.44,
+        "unit": "percentage points",
+        "note": "largest accuracy gap vs random split, at 8 km blocks"
+      },
+      "logreg_accuracy_max_gap": {
+        "value": 0.21,
+        "unit": "percentage points",
+        "note": "largest accuracy gap vs random split, at 8 km blocks"
+      },
+      "clustered_knn_accuracy_max_gap": {
+        "value": 4.42,
+        "unit": "percentage points",
+        "note": "largest accuracy gap vs random split, at 8 km blocks"
+      },
+      "clustered_logreg_accuracy_max_gap": {
+        "value": 1.94,
+        "unit": "percentage points",
+        "note": "largest accuracy gap vs random split, at 8 km blocks"
+      },
+      "fig2_imagery_crop_box_px": {
+        "value": [
+          405,
+          106,
+          1493,
+          1714
+        ],
+        "unit": "pixels (left, top, right, bottom)",
+        "note": "crop of figures/fig2_study_area_block_grid.png (2003x2012) holding only the map; includes the thin 2 km grid lines; label date: ESA WorldCover 2021"
+      },
+      "runtime_minutes": {
+        "value": 6.18,
+        "unit": "minutes",
+        "note": "wall-clock for this run, setup to here"
+      }
+    }
+  }
+}
