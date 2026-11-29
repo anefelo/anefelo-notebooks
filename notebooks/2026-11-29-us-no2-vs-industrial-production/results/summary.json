@@ -1,7 +1,7 @@
 {
   "meta": {
     "notebook": "us_no2_vs_industrial_production.ipynb",
-    "generated_utc": "2026-11-29T20:48:40+00:00",
+    "generated_utc": "2026-11-29T20:53:38+00:00",
     "inputs": {
       "start_month": "2019-01",
       "end_month": "2026-09",
@@ -34,5 +34,261 @@
       "max_lag": 12
     }
   },
-  "values": {}
+  "values": {
+    "months_of_no2": {
+      "value": 93,
+      "unit": "months",
+      "note": "Jan 2019 \u2013 Sep 2026"
+    },
+    "hotspot_cells": {
+      "value": 7671,
+      "unit": "0.1\u00b0 cells",
+      "note": "top 5% of CONUS cells by 2019 mean NO\u2082"
+    },
+    "hotspots_vs_INDPRO_r_all_2020_2026": {
+      "value": 0.4347,
+      "unit": "Pearson r",
+      "note": "y/y % changes, same month; n = 81"
+    },
+    "hotspots_vs_INDPRO_r_crit_all_2020_2026": {
+      "value": 0.2578,
+      "unit": "Pearson r",
+      "note": "5% threshold from effective n = 57.8"
+    },
+    "hotspots_vs_INDPRO_r_monthly_change_all_2020_2026": {
+      "value": 0.0809,
+      "unit": "Pearson r",
+      "note": "month-on-month changes in the y/y rates; 5% threshold 0.20"
+    },
+    "hotspots_vs_INDPRO_r_ex_covid": {
+      "value": 0.1163,
+      "unit": "Pearson r",
+      "note": "y/y % changes, same month; n = 59"
+    },
+    "hotspots_vs_INDPRO_r_crit_ex_covid": {
+      "value": 0.2436,
+      "unit": "Pearson r",
+      "note": "5% threshold from effective n = 64.7"
+    },
+    "hotspots_vs_INDPRO_r_monthly_change_ex_covid": {
+      "value": 0.0828,
+      "unit": "Pearson r",
+      "note": "month-on-month changes in the y/y rates; 5% threshold 0.27"
+    },
+    "hotspots_vs_INDPRO_best_lag": {
+      "value": 3,
+      "unit": "months",
+      "note": "lag with the highest correlation, ex-COVID; > 0 means NO\u2082 leads"
+    },
+    "hotspots_vs_INDPRO_best_lag_r": {
+      "value": 0.4184,
+      "unit": "Pearson r",
+      "note": "n = 54"
+    },
+    "hotspots_vs_INDPRO_r_lag0": {
+      "value": 0.1163,
+      "unit": "Pearson r",
+      "note": "NO\u2082 shifted 0 months earlier, ex-COVID"
+    },
+    "hotspots_vs_INDPRO_r_lag3": {
+      "value": 0.4184,
+      "unit": "Pearson r",
+      "note": "NO\u2082 shifted 3 months earlier, ex-COVID"
+    },
+    "hotspots_vs_INDPRO_r_lag6": {
+      "value": 0.1257,
+      "unit": "Pearson r",
+      "note": "NO\u2082 shifted 6 months earlier, ex-COVID"
+    },
+    "hotspots_vs_INDPRO_r_lag12": {
+      "value": -0.0228,
+      "unit": "Pearson r",
+      "note": "NO\u2082 shifted 12 months earlier, ex-COVID"
+    },
+    "gulf_coast_vs_IPMAN_r_all_2020_2026": {
+      "value": 0.0964,
+      "unit": "Pearson r",
+      "note": "y/y % changes, same month; n = 81"
+    },
+    "gulf_coast_vs_IPMAN_r_crit_all_2020_2026": {
+      "value": 0.1778,
+      "unit": "Pearson r",
+      "note": "5% threshold from effective n = 121.5"
+    },
+    "gulf_coast_vs_IPMAN_r_monthly_change_all_2020_2026": {
+      "value": -0.0031,
+      "unit": "Pearson r",
+      "note": "month-on-month changes in the y/y rates; 5% threshold 0.20"
+    },
+    "gulf_coast_vs_IPMAN_r_ex_covid": {
+      "value": 0.148,
+      "unit": "Pearson r",
+      "note": "y/y % changes, same month; n = 59"
+    },
+    "gulf_coast_vs_IPMAN_r_crit_ex_covid": {
+      "value": 0.229,
+      "unit": "Pearson r",
+      "note": "5% threshold from effective n = 73.3"
+    },
+    "gulf_coast_vs_IPMAN_r_monthly_change_ex_covid": {
+      "value": 0.165,
+      "unit": "Pearson r",
+      "note": "month-on-month changes in the y/y rates; 5% threshold 0.29"
+    },
+    "gulf_coast_vs_IPMAN_best_lag": {
+      "value": 0,
+      "unit": "months",
+      "note": "lag with the highest correlation, ex-COVID; > 0 means NO\u2082 leads"
+    },
+    "gulf_coast_vs_IPMAN_best_lag_r": {
+      "value": 0.148,
+      "unit": "Pearson r",
+      "note": "n = 59"
+    },
+    "gulf_coast_vs_IPMAN_r_lag0": {
+      "value": 0.148,
+      "unit": "Pearson r",
+      "note": "NO\u2082 shifted 0 months earlier, ex-COVID"
+    },
+    "gulf_coast_vs_IPMAN_r_lag3": {
+      "value": 0.0308,
+      "unit": "Pearson r",
+      "note": "NO\u2082 shifted 3 months earlier, ex-COVID"
+    },
+    "gulf_coast_vs_IPMAN_r_lag6": {
+      "value": -0.1561,
+      "unit": "Pearson r",
+      "note": "NO\u2082 shifted 6 months earlier, ex-COVID"
+    },
+    "gulf_coast_vs_IPMAN_r_lag12": {
+      "value": -0.2795,
+      "unit": "Pearson r",
+      "note": "NO\u2082 shifted 12 months earlier, ex-COVID"
+    },
+    "permian_vs_IPG211S_r_all_2020_2026": {
+      "value": 0.2282,
+      "unit": "Pearson r",
+      "note": "y/y % changes, same month; n = 81"
+    },
+    "permian_vs_IPG211S_r_crit_all_2020_2026": {
+      "value": 0.2759,
+      "unit": "Pearson r",
+      "note": "5% threshold from effective n = 50.5"
+    },
+    "permian_vs_IPG211S_r_monthly_change_all_2020_2026": {
+      "value": 0.0992,
+      "unit": "Pearson r",
+      "note": "month-on-month changes in the y/y rates; 5% threshold 0.24"
+    },
+    "permian_vs_IPG211S_r_ex_covid": {
+      "value": 0.1357,
+      "unit": "Pearson r",
+      "note": "y/y % changes, same month; n = 59"
+    },
+    "permian_vs_IPG211S_r_crit_ex_covid": {
+      "value": 0.2949,
+      "unit": "Pearson r",
+      "note": "5% threshold from effective n = 44.2"
+    },
+    "permian_vs_IPG211S_r_monthly_change_ex_covid": {
+      "value": 0.1414,
+      "unit": "Pearson r",
+      "note": "month-on-month changes in the y/y rates; 5% threshold 0.32"
+    },
+    "permian_vs_IPG211S_best_lag": {
+      "value": -11,
+      "unit": "months",
+      "note": "lag with the highest correlation, ex-COVID; > 0 means NO\u2082 leads"
+    },
+    "permian_vs_IPG211S_best_lag_r": {
+      "value": 0.2772,
+      "unit": "Pearson r",
+      "note": "n = 48"
+    },
+    "permian_vs_IPG211S_r_lag0": {
+      "value": 0.1357,
+      "unit": "Pearson r",
+      "note": "NO\u2082 shifted 0 months earlier, ex-COVID"
+    },
+    "permian_vs_IPG211S_r_lag3": {
+      "value": -0.1011,
+      "unit": "Pearson r",
+      "note": "NO\u2082 shifted 3 months earlier, ex-COVID"
+    },
+    "permian_vs_IPG211S_r_lag6": {
+      "value": 0.183,
+      "unit": "Pearson r",
+      "note": "NO\u2082 shifted 6 months earlier, ex-COVID"
+    },
+    "permian_vs_IPG211S_r_lag12": {
+      "value": 0.1115,
+      "unit": "Pearson r",
+      "note": "NO\u2082 shifted 12 months earlier, ex-COVID"
+    },
+    "hotspots_weather_r2": {
+      "value": 0.2299,
+      "unit": "R\u00b2",
+      "note": "share of y/y NO\u2082 variance explained by wind and temperature, n = 59"
+    },
+    "hotspots_wind_coef": {
+      "value": 1.4529,
+      "unit": "% NO\u2082 per m/s",
+      "note": "y/y change in 10 m wind speed"
+    },
+    "permian_weather_r2": {
+      "value": 0.0098,
+      "unit": "R\u00b2",
+      "note": "share of y/y NO\u2082 variance explained by wind and temperature, n = 59"
+    },
+    "permian_wind_coef": {
+      "value": -0.5396,
+      "unit": "% NO\u2082 per m/s",
+      "note": "y/y change in 10 m wind speed"
+    },
+    "gulf_coast_weather_r2": {
+      "value": 0.1068,
+      "unit": "R\u00b2",
+      "note": "share of y/y NO\u2082 variance explained by wind and temperature, n = 59"
+    },
+    "gulf_coast_wind_coef": {
+      "value": -5.3879,
+      "unit": "% NO\u2082 per m/s",
+      "note": "y/y change in 10 m wind speed"
+    },
+    "latest_month": {
+      "value": "2026-09",
+      "unit": null,
+      "note": "last month in the NO\u2082 series"
+    },
+    "hotspots_adj_yoy_latest": {
+      "value": -1.6544,
+      "unit": "% y/y",
+      "note": "weather-adjusted"
+    },
+    "indpro_yoy_latest": {
+      "value": 1.6588,
+      "unit": "% y/y (log)",
+      "note": "FRED vintage in data/fred_ip.csv"
+    },
+    "hotspots_adj_yoy_2020_04": {
+      "value": -10.4983,
+      "unit": "% y/y",
+      "note": "April 2020 lockdown"
+    },
+    "indpro_yoy_2020_04": {
+      "value": -19.0321,
+      "unit": "% y/y (log)",
+      "note": "April 2020 lockdown"
+    },
+    "no2_publication_lag_median_days": {
+      "value": 115.0,
+      "unit": "days after month end",
+      "note": "NASA file production date, 2025\u20132026 files"
+    },
+    "recession_months_in_sample": {
+      "value": 2,
+      "unit": "months",
+      "note": "NBER USREC flag, Jan 2019 \u2013 Sep 2026"
+    }
+  }
 }
