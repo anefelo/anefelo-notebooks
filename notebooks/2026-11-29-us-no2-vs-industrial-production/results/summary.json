@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "notebook": "us_no2_vs_industrial_production.ipynb",
+    "generated_utc": "2026-11-29T20:48:40+00:00",
+    "inputs": {
+      "start_month": "2019-01",
+      "end_month": "2026-09",
+      "conus": [
+        -125.0,
+        24.0,
+        -66.0,
+        50.0
+      ],
+      "regions": {
+        "permian": [
+          -104.5,
+          30.5,
+          -100.5,
+          33.5
+        ],
+        "gulf_coast": [
+          -96.0,
+          28.8,
+          -92.8,
+          30.4
+        ]
+      },
+      "hotspot_percentile": 95,
+      "min_valid_fraction": 0.5,
+      "covid_window": [
+        "2020-03",
+        "2021-12"
+      ],
+      "max_lag": 12
+    }
+  },
+  "values": {}
+}

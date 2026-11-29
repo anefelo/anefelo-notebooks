@@ -1,0 +1,164 @@
+{
+  "request_id": "50d46579219c47c3ace9ece3baf47ea5",
+  "notebook": "us_no2_vs_industrial_production.ipynb",
+  "folder": "notebooks/2026-11-29-us-no2-vs-industrial-production",
+  "started_at": "2026-11-29T20:31:50+00:00",
+  "runner": {
+    "python": "3.11.18",
+    "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43"
+  },
+  "duration_s": 1010.1,
+  "nbconvert_returncode": 0,
+  "status": "error",
+  "error": "One or more cells raised an exception",
+  "cell_errors": [
+    {
+      "cell_index": 9,
+      "ename": "HTTPError",
+      "evalue": "403 Client Error: Forbidden for url: https://data.gesdisc.earthdata.nasa.gov/data/HAQAST/HAQ_TROPOMI_NO2_GLOBAL_M_L3.2.4/2019/HAQ_TROPOMI_NO2_GLOBAL_QA75_L3_Monthly_032019_V2.4_20240719.nc4",
+      "traceback_tail": [
+        "9;00m \u001b[38;5;28mself\u001b[39m._state == FINISHED:\n\u001b[32m--> \u001b[39m\u001b[32m449\u001b[39m     \u001b[38;5;28;01mreturn\u001b[39;00m \u001b[30;43mself\u001b[39;49m\u001b[30;43m.\u001b[39;49m\u001b[30;43m__get_result\u001b[39;49m\u001b[30;43m(\u001b[39;49m\u001b[30;43m)\u001b[39;49m\n\u001b[32m    451\u001b[39m \u001b[38;5;28mself\u001b[39m._condition.wait(timeout)\n\u001b[32m    453\u001b[39m \u001b[38;5;28;01mif\u001b[39;00m \u001b[38;5;28mself\u001b[39m._state \u001b[38;5;129;01min\u001b[39;00m [CANCELLED, CANCELLED_AND_NOTIFIED]:\n",
+        "elf\u001b[39m._exception:\n\u001b[32m    400\u001b[39m     \u001b[38;5;28;01mtry\u001b[39;00m:\n\u001b[32m--> \u001b[39m\u001b[32m401\u001b[39m         \u001b[38;5;28;01mraise\u001b[39;00m \u001b[38;5;28mself\u001b[39m._exception\n\u001b[32m    402\u001b[39m     \u001b[38;5;28;01mfinally\u001b[39;00m:\n\u001b[32m    403\u001b[39m         \u001b[38;5;66;03m# Break a reference cycle with the exception in self._exception\u001b[39;00m\n\u001b[32m    404\u001b[39m         \u001b[38;5;28mself\u001b[39m = \u001b[38;5;28;01mNone\u001b[39;00m\n",
+        "9m\u001b[30;43m*\u001b[39;49m\u001b[30;43mself\u001b[39;49m\u001b[30;43m.\u001b[39;49m\u001b[30;43margs\u001b[39;49m\u001b[30;43m,\u001b[39;49m\u001b[30;43m \u001b[39;49m\u001b[30;43m*\u001b[39;49m\u001b[30;43m*\u001b[39;49m\u001b[30;43mself\u001b[39;49m\u001b[30;43m.\u001b[39;49m\u001b[30;43mkwargs\u001b[39;49m\u001b[30;43m)\u001b[39;49m\n\u001b[32m     59\u001b[39m \u001b[38;5;28;01mexcept\u001b[39;00m \u001b[38;5;167;01mBaseException\u001b[39;00m \u001b[38;5;28;01mas\u001b[39;00m exc:\n\u001b[32m     60\u001b[39m     \u001b[38;5;28mself\u001b[39m.future.set_exception(exc)\n",
+        "9m             \u001b[38;5;28;01mif\u001b[39;00m attempt == \u001b[32m3\u001b[39m:\n\u001b[32m---> \u001b[39m\u001b[32m62\u001b[39m                 \u001b[38;5;28;01mraise\u001b[39;00m\n\u001b[32m     63\u001b[39m             print(\u001b[33m\"retry\"\u001b[39m, href.split(\u001b[33m\"/\"\u001b[39m)[-\u001b[32m1\u001b[39m], exc)\n\u001b[32m     64\u001b[39m             time.sleep(\u001b[32m10\u001b[39m * (attempt + \u001b[32m1\u001b[39m))\n\u001b[32m     65\u001b[39m     lon = np.where(lon > \u001b[32m180\u001b[39m, lon - \u001b[32m360\u001b[39m, lon)\n",
+        "de\u001b[38;5;132;01m}\u001b[39;00m\u001b[33m Server Error: \u001b[39m\u001b[38;5;132;01m{\u001b[39;00mreason\u001b[38;5;132;01m}\u001b[39;00m\u001b[33m for url: \u001b[39m\u001b[38;5;132;01m{\u001b[39;00m\u001b[38;5;28mself\u001b[39m.url\u001b[38;5;132;01m}\u001b[39;00m\u001b[33m\"\u001b[39m\n\u001b[32m   1164\u001b[39m     )\n\u001b[32m   1166\u001b[39m \u001b[38;5;28;01mif\u001b[39;00m http_error_msg:\n\u001b[32m-> \u001b[39m\u001b[32m1167\u001b[39m     \u001b[38;5;28;01mraise\u001b[39;00m HTTPError(http_error_msg, response=\u001b[38;5;28mself\u001b[39m)\n",
+        "\u001b[31mHTTPError\u001b[39m: 403 Client Error: Forbidden for url: https://data.gesdisc.earthdata.nasa.gov/data/HAQAST/HAQ_TROPOMI_NO2_GLOBAL_M_L3.2.4/2019/HAQ_TROPOMI_NO2_GLOBAL_QA75_L3_Monthly_032019_V2.4_20240719.nc4"
+      ]
+    },
+    {
+      "cell_index": 15,
+      "ename": "NameError",
+      "evalue": "name 'no2_table' is not defined",
+      "traceback_tail": [
+        "\u001b[31m---------------------------------------------------------------------------\u001b[39m",
+        "\u001b[31mNameError\u001b[39m                                 Traceback (most recent call last)",
+        "1min\u001b[39;00m [\u001b[33m\"hotspots\"\u001b[39m, \u001b[33m\"permian\"\u001b[39m, \u001b[33m\"gulf_coast\"\u001b[39m]:\n\u001b[32m---> \u001b[39m\u001b[32m13\u001b[39m     s = no2_table[area].where(no2_table[area + \u001b[33m\"_valid\"\u001b[39m] >= MIN_VALID_FRACTION)\n\u001b[32m     14\u001b[39m     y = yoy_log(s)\n\u001b[32m     15\u001b[39m     w = wx.loc[\u001b[33m\"2018-01\"\u001b[39m:END_MONTH]\n\u001b[32m     16\u001b[39m     \u001b[38;5;66;03m# 2019 has no prior-year NO₂, so YoY starts in Jan 2020\u001b[39;00m\n",
+        "\u001b[31mNameError\u001b[39m: name 'no2_table' is not defined"
+      ]
+    },
+    {
+      "cell_index": 17,
+      "ename": "KeyError",
+      "evalue": "'hotspots'",
+      "traceback_tail": [
+        "\u001b[31m---------------------------------------------------------------------------\u001b[39m",
+        "\u001b[31mKeyError\u001b[39m                                  Traceback (most recent call last)",
+        "vid), (\u001b[33m\"ex_covid\"\u001b[39m, ~covid)]:\n\u001b[32m---> \u001b[39m\u001b[32m19\u001b[39m         st = corr_stats(adj[a][keep], ip_yoy[b][keep])\n\u001b[32m     20\u001b[39m         st_d = corr_stats(adj[a][keep].diff(), ip_yoy[b][keep].diff())\n\u001b[32m     21\u001b[39m         rows.append({\"pair\": name, \"sample\": sample, **st, \"r_monthly_change\": st_d[\"r\"],\n\u001b[32m     22\u001b[39m                      \"r_crit_monthly_change\": st_d[\"r_crit\"]})\n",
+        "\u001b[31mKeyError\u001b[39m: 'hotspots'"
+      ]
+    },
+    {
+      "cell_index": 19,
+      "ename": "KeyError",
+      "evalue": "'hotspots'",
+      "traceback_tail": [
+        "\u001b[31m---------------------------------------------------------------------------\u001b[39m",
+        "\u001b[31mKeyError\u001b[39m                                  Traceback (most recent call last)",
+        "5;28;01mfor\u001b[39;00m k \u001b[38;5;28;01min\u001b[39;00m range(-MAX_LAG, MAX_LAG + \u001b[32m1\u001b[39m):\n\u001b[32m----> \u001b[39m\u001b[32m4\u001b[39m         x = adj[a].shift(k)\n\u001b[32m      5\u001b[39m         keep = ~covid & ~covid.shift(k, fill_value=\u001b[38;5;28;01mTrue\u001b[39;00m)\n\u001b[32m      6\u001b[39m         st = corr_stats(x[keep], ip_yoy[b][keep])\n\u001b[32m      7\u001b[39m         lag_rows.append({\u001b[33m\"pair\"\u001b[39m: name, \u001b[33m\"lag\"\u001b[39m: k, **st})\n",
+        "\u001b[31mKeyError\u001b[39m: 'hotspots'"
+      ]
+    },
+    {
+      "cell_index": 21,
+      "ename": "NameError",
+      "evalue": "name 'no2_table' is not defined",
+      "traceback_tail": [
+        "\u001b[31m---------------------------------------------------------------------------\u001b[39m",
+        "\u001b[31mNameError\u001b[39m                                 Traceback (most recent call last)",
+        "10]\u001b[39m\u001b[32m, line 1\u001b[39m\n\u001b[32m----> \u001b[39m\u001b[32m1\u001b[39m prod = no2_table[\u001b[33m\"granule\"\u001b[39m].str.extract(\u001b[33mr\"_(\\d{8})\\.nc4$\"\u001b[39m)[\u001b[32m0\u001b[39m]\n\u001b[32m      2\u001b[39m prod_date = pd.to_datetime(prod, format=\u001b[33m\"%Y%m%d\"\u001b[39m)\n\u001b[32m      3\u001b[39m lag_days = (prod_date - no2_table.index.to_timestamp(how=\u001b[33m\"end\"\u001b[39m).normalize()).dt.days\n\u001b[32m      4\u001b[39m recent = lag_days.loc[\u001b[33m\"2025-01\"\u001b[39m:]\n",
+        "\u001b[31mNameError\u001b[39m: name 'no2_table' is not defined"
+      ]
+    },
+    {
+      "cell_index": 23,
+      "ename": "NameError",
+      "evalue": "name 'corr_table' is not defined",
+      "traceback_tail": [
+        "\u001b[31m---------------------------------------------------------------------------\u001b[39m",
+        "\u001b[31mNameError\u001b[39m                                 Traceback (most recent call last)",
+        "  ax.set_xlim(t[\u001b[32m12\u001b[39m], t[-\u001b[32m1\u001b[39m])\n\u001b[32m     32\u001b[39m     \u001b[38;5;28;01mreturn\u001b[39;00m save_figure(fig, fname, CREDIT)\n\u001b[32m     33\u001b[39m \n\u001b[32m     34\u001b[39m \n\u001b[32m---> \u001b[39m\u001b[32m35\u001b[39m pair_figure(\"hotspots_vs_INDPRO\", \"hotspots\", \"INDPRO\", \"US industrial production\", \"US NO₂ hotspots\",\n\u001b[32m     36\u001b[39m             \"fig1_hotspots_vs_industrial_production\")\n\u001b[32m     37\u001b[39m plt.show()\n",
+        "[39m\n\u001b[32m     11\u001b[39m \u001b[38;5;28;01mdef\u001b[39;00m pair_figure(name, a, b, ip_label, no2_label, fname):\n\u001b[32m---> \u001b[39m\u001b[32m12\u001b[39m     c = corr_table.query(\u001b[33m\"pair == @name and sample == 'ex_covid'\"\u001b[39m).iloc[\u001b[32m0\u001b[39m]\n\u001b[32m     13\u001b[39m     t = ip_yoy.index.to_timestamp()\n\u001b[32m     14\u001b[39m     fig, ax = plt.subplots(figsize=(\u001b[32m10.5\u001b[39m, \u001b[32m5\u001b[39m))\n\u001b[32m     15\u001b[39m     shade_covid(ax)\n",
+        "\u001b[31mNameError\u001b[39m: name 'corr_table' is not defined"
+      ]
+    },
+    {
+      "cell_index": 24,
+      "ename": "NameError",
+      "evalue": "name 'lags' is not defined",
+      "traceback_tail": [
+        "\u001b[31m---------------------------------------------------------------------------\u001b[39m",
+        "\u001b[31mNameError\u001b[39m                                 Traceback (most recent call last)",
+        "2m6\u001b[39m     d = lags[lags.pair == name]\n\u001b[32m      7\u001b[39m     ax.plot(d.lag, d.r, marker=\u001b[33m\"o\"\u001b[39m, ms=\u001b[32m3.5\u001b[39m, color=col, lw=\u001b[32m1.5\u001b[39m, label=lab)\n\u001b[32m      8\u001b[39m crit = lags[lags.pair == \u001b[33m\"hotspots_vs_INDPRO\"\u001b[39m].r_crit.median()\n\u001b[32m      9\u001b[39m ax.axhspan(-crit, crit, color=GREY, alpha=\u001b[32m0.6\u001b[39m, lw=\u001b[32m0\u001b[39m, label=\u001b[33mf\"not significant (|r| < {crit:.2f})\"\u001b[39m)\n",
+        "\u001b[31mNameError\u001b[39m: name 'lags' is not defined"
+      ]
+    },
+    {
+      "cell_index": 25,
+      "ename": "NameError",
+      "evalue": "name 'corr_table' is not defined",
+      "traceback_tail": [
+        "\u001b[31m---------------------------------------------------------------------------\u001b[39m",
+        "\u001b[31mNameError\u001b[39m                                 Traceback (most recent call last)",
+        "\u001b[36mCell\u001b[39m\u001b[36m \u001b[39m\u001b[32mIn[13]\u001b[39m\u001b[32m, line 1\u001b[39m\n\u001b[32m----> \u001b[39m\u001b[32m1\u001b[39m pair_figure(\"permian_vs_IPG211S\", \"permian\", \"IPG211S\", \"US oil & gas extraction\", \"Permian NO₂\",\n\u001b[32m      2\u001b[39m             \"fig3_permian_vs_oil_gas_extraction\")\n\u001b[32m      3\u001b[39m plt.show()\n",
+        "[39m\n\u001b[32m     11\u001b[39m \u001b[38;5;28;01mdef\u001b[39;00m pair_figure(name, a, b, ip_label, no2_label, fname):\n\u001b[32m---> \u001b[39m\u001b[32m12\u001b[39m     c = corr_table.query(\u001b[33m\"pair == @name and sample == 'ex_covid'\"\u001b[39m).iloc[\u001b[32m0\u001b[39m]\n\u001b[32m     13\u001b[39m     t = ip_yoy.index.to_timestamp()\n\u001b[32m     14\u001b[39m     fig, ax = plt.subplots(figsize=(\u001b[32m10.5\u001b[39m, \u001b[32m5\u001b[39m))\n\u001b[32m     15\u001b[39m     shade_covid(ax)\n",
+        "\u001b[31mNameError\u001b[39m: name 'corr_table' is not defined"
+      ]
+    },
+    {
+      "cell_index": 27,
+      "ename": "NameError",
+      "evalue": "name 'no2_table' is not defined",
+      "traceback_tail": [
+        "\u001b[31m---------------------------------------------------------------------------\u001b[39m",
+        "\u001b[31mNameError\u001b[39m                                 Traceback (most recent call last)",
+        "m].notna().sum()), \u001b[33m\"months\"\u001b[39m, \u001b[33m\"Jan 2019 – Sep 2026\"\u001b[39m)\n\u001b[32m      2\u001b[39m mp = np.load(MAP_CACHE)\n\u001b[32m      3\u001b[39m record(\u001b[33m\"hotspot_cells\"\u001b[39m, int(mp[\u001b[33m\"hotspots\"\u001b[39m].sum()), \u001b[33m\"0.1° cells\"\u001b[39m, \u001b[33mf\"top {100 - HOTSPOT_PERCENTILE}% of CONUS cells by 2019 mean NO₂\"\u001b[39m)\n\u001b[32m      4\u001b[39m \u001b[38;5;28;01mfor\u001b[39;00m name, (a, b) \u001b[38;5;28;01min\u001b[39;00m PAIRS.items():\n",
+        "\u001b[31mNameError\u001b[39m: name 'no2_table' is not defined"
+      ]
+    }
+  ],
+  "finished_at": "2026-11-29T20:48:40+00:00",
+  "files": [
+    "data/fred_ip.csv",
+    "data/weather_monthly.csv",
+    "results/summary.json",
+    "us_no2_vs_industrial_production.ipynb"
+  ],
+  "summary": {
+    "meta": {
+      "notebook": "us_no2_vs_industrial_production.ipynb",
+      "generated_utc": "2026-11-29T20:48:40+00:00",
+      "inputs": {
+        "start_month": "2019-01",
+        "end_month": "2026-09",
+        "conus": [
+          -125.0,
+          24.0,
+          -66.0,
+          50.0
+        ],
+        "regions": {
+          "permian": [
+            -104.5,
+            30.5,
+            -100.5,
+            33.5
+          ],
+          "gulf_coast": [
+            -96.0,
+            28.8,
+            -92.8,
+            30.4
+          ]
+        },
+        "hotspot_percentile": 95,
+        "min_valid_fraction": 0.5,
+        "covid_window": [
+          "2020-03",
+          "2021-12"
+        ],
+        "max_lag": 12
+      }
+    },
+    "values": {}
+  }
+}
