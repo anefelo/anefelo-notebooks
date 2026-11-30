@@ -1,16 +1,16 @@
 {
-  "request_id": "17d6f817fe804b088c83adcde6570353",
+  "request_id": "2f88e670f62a4fc7bbceab344c3ed16d",
   "notebook": "us_no2_vs_industrial_production.ipynb",
   "folder": "notebooks/2026-11-29-us-no2-vs-industrial-production",
-  "started_at": "2026-11-30T09:19:13+00:00",
+  "started_at": "2026-11-30T09:22:04+00:00",
   "runner": {
     "python": "3.11.18",
-    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
+    "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43"
   },
-  "duration_s": 76.4,
+  "duration_s": 17.0,
   "nbconvert_returncode": 0,
   "status": "ok",
-  "finished_at": "2026-11-30T09:20:29+00:00",
+  "finished_at": "2026-11-30T09:22:21+00:00",
   "files": [
     "data/conus_2019_mean_and_hotspots_v3.npz",
     "data/fred_ip.csv",
@@ -26,7 +26,7 @@
   "summary": {
     "meta": {
       "notebook": "us_no2_vs_industrial_production.ipynb",
-      "generated_utc": "2026-11-30T09:20:29+00:00",
+      "generated_utc": "2026-11-30T09:22:21+00:00",
       "inputs": {
         "start_month": "2019-01",
         "end_month": "2026-09",
@@ -413,17 +413,17 @@
         "note": "largest number of distinct values among version attributes"
       },
       "hotspots_step_v2.5_2023-03_pct": {
-        "value": -2.1885,
+        "value": -2.1884,
         "unit": "% level step",
         "note": "t = -1.19 (Newey-West, 12 lags)"
       },
       "hotspots_step_v2.6_2023-12_pct": {
-        "value": -4.2903,
+        "value": -4.2904,
         "unit": "% level step",
         "note": "t = -2.33 (Newey-West, 12 lags)"
       },
       "hotspots_step_v2.7_2024-09_pct": {
-        "value": 7.3657,
+        "value": 7.3658,
         "unit": "% level step",
         "note": "t = 5.93 (Newey-West, 12 lags)"
       },
@@ -433,7 +433,7 @@
         "note": "t = -3.63 (Newey-West, 12 lags)"
       },
       "hotspots_step_v2.9.1_2025-12_pct": {
-        "value": 2.9349,
+        "value": 2.9348,
         "unit": "% level step",
         "note": "t = 2.63 (Newey-West, 12 lags)"
       },
@@ -448,7 +448,7 @@
         "note": "t = -0.04 (Newey-West, 12 lags)"
       },
       "permian_step_v2.7_2024-09_pct": {
-        "value": -0.6779,
+        "value": -0.678,
         "unit": "% level step",
         "note": "t = -0.23 (Newey-West, 12 lags)"
       },
@@ -463,7 +463,7 @@
         "note": "t = -1.60 (Newey-West, 12 lags)"
       },
       "gulf_coast_step_v2.5_2023-03_pct": {
-        "value": -9.5116,
+        "value": -9.5117,
         "unit": "% level step",
         "note": "t = -3.15 (Newey-West, 12 lags)"
       },
@@ -478,12 +478,12 @@
         "note": "t = 2.87 (Newey-West, 12 lags)"
       },
       "gulf_coast_step_v2.8_2024-12_pct": {
-        "value": -14.5166,
+        "value": -14.5167,
         "unit": "% level step",
         "note": "t = -5.57 (Newey-West, 12 lags)"
       },
       "gulf_coast_step_v2.9.1_2025-12_pct": {
-        "value": -4.1299,
+        "value": -4.1298,
         "unit": "% level step",
         "note": "t = -2.71 (Newey-West, 12 lags)"
       },
