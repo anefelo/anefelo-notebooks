@@ -9,6 +9,21 @@
     "unit": "clusters",
     "note": null
   },
+  "site_178_core_to_ring_recent12": {
+    "value": 1.4619,
+    "unit": "ratio",
+    "note": "LA, Shintech Louisiana LLC - Shintech Plaque; Methanex USA Servi"
+  },
+  "site_453_core_to_ring_recent12": {
+    "value": 1.4742,
+    "unit": "ratio",
+    "note": "TN, Eastman Chemical Company; BAE SYSTEMS Ordnance Systems Inc. "
+  },
+  "site_879_core_to_ring_recent12": {
+    "value": 1.1194,
+    "unit": "ratio",
+    "note": "TX, FORMOSA POINT COMFORT PLANT"
+  },
   "hotspots_apr2020_vs_apr2019_pct": {
     "value": -8.8251,
     "unit": "%",
@@ -17,7 +32,7 @@
   "_meta": {
     "value": {
       "notebook": "us_no2_maps.ipynb",
-      "run_utc": "2026-11-30T18:46:29+00:00",
+      "run_utc": "2026-11-30T18:47:42+00:00",
       "maps": {
         "mean2019": [
           "2019-01",
