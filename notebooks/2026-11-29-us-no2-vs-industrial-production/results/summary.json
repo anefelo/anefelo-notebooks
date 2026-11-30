@@ -1,7 +1,7 @@
 {
   "meta": {
     "notebook": "us_no2_vs_industrial_production.ipynb",
-    "generated_utc": "2026-11-30T07:31:00+00:00",
+    "generated_utc": "2026-11-30T09:20:29+00:00",
     "inputs": {
       "start_month": "2019-01",
       "end_month": "2026-09",
@@ -51,14 +51,14 @@
       "note": "y/y % changes, same month; n = 81"
     },
     "hotspots_vs_INDPRO_r_crit_all_2020_2026": {
-      "value": 0.2762,
+      "value": 0.4709,
       "unit": "Pearson r",
-      "note": "5% threshold from effective n = 50.4"
+      "note": "5% threshold from effective n = 17.3"
     },
     "hotspots_vs_INDPRO_r_monthly_change_all_2020_2026": {
       "value": 0.102,
       "unit": "Pearson r",
-      "note": "month-on-month changes in the y/y rates; 5% threshold 0.20"
+      "note": "month-on-month changes in the y/y rates; 5% threshold 0.27"
     },
     "hotspots_vs_INDPRO_r_ex_covid": {
       "value": 0.1157,
@@ -66,14 +66,14 @@
       "note": "y/y % changes, same month; n = 59"
     },
     "hotspots_vs_INDPRO_r_crit_ex_covid": {
-      "value": 0.262,
+      "value": 0.2778,
       "unit": "Pearson r",
-      "note": "5% threshold from effective n = 56.0"
+      "note": "5% threshold from effective n = 49.8"
     },
     "hotspots_vs_INDPRO_r_monthly_change_ex_covid": {
       "value": 0.0533,
       "unit": "Pearson r",
-      "note": "month-on-month changes in the y/y rates; 5% threshold 0.26"
+      "note": "month-on-month changes in the y/y rates; 5% threshold 0.29"
     },
     "hotspots_vs_INDPRO_best_lag": {
       "value": 3,
@@ -111,14 +111,14 @@
       "note": "y/y % changes, same month; n = 81"
     },
     "gulf_coast_vs_IPMAN_r_crit_all_2020_2026": {
-      "value": 0.1778,
+      "value": 0.2283,
       "unit": "Pearson r",
-      "note": "5% threshold from effective n = 121.5"
+      "note": "5% threshold from effective n = 73.7"
     },
     "gulf_coast_vs_IPMAN_r_monthly_change_all_2020_2026": {
       "value": -0.0031,
       "unit": "Pearson r",
-      "note": "month-on-month changes in the y/y rates; 5% threshold 0.20"
+      "note": "month-on-month changes in the y/y rates; 5% threshold 0.24"
     },
     "gulf_coast_vs_IPMAN_r_ex_covid": {
       "value": 0.148,
@@ -126,14 +126,14 @@
       "note": "y/y % changes, same month; n = 59"
     },
     "gulf_coast_vs_IPMAN_r_crit_ex_covid": {
-      "value": 0.229,
+      "value": 0.2552,
       "unit": "Pearson r",
-      "note": "5% threshold from effective n = 73.3"
+      "note": "5% threshold from effective n = 59.0"
     },
     "gulf_coast_vs_IPMAN_r_monthly_change_ex_covid": {
       "value": 0.165,
       "unit": "Pearson r",
-      "note": "month-on-month changes in the y/y rates; 5% threshold 0.29"
+      "note": "month-on-month changes in the y/y rates; 5% threshold 0.36"
     },
     "gulf_coast_vs_IPMAN_best_lag": {
       "value": 0,
@@ -171,14 +171,14 @@
       "note": "y/y % changes, same month; n = 81"
     },
     "permian_vs_IPG211S_r_crit_all_2020_2026": {
-      "value": 0.2759,
+      "value": 0.3232,
       "unit": "Pearson r",
-      "note": "5% threshold from effective n = 50.5"
+      "note": "5% threshold from effective n = 36.8"
     },
     "permian_vs_IPG211S_r_monthly_change_all_2020_2026": {
       "value": 0.0992,
       "unit": "Pearson r",
-      "note": "month-on-month changes in the y/y rates; 5% threshold 0.24"
+      "note": "month-on-month changes in the y/y rates; 5% threshold 0.28"
     },
     "permian_vs_IPG211S_r_ex_covid": {
       "value": 0.1357,
@@ -186,14 +186,14 @@
       "note": "y/y % changes, same month; n = 59"
     },
     "permian_vs_IPG211S_r_crit_ex_covid": {
-      "value": 0.2949,
+      "value": 0.2552,
       "unit": "Pearson r",
-      "note": "5% threshold from effective n = 44.2"
+      "note": "5% threshold from effective n = 59.0"
     },
     "permian_vs_IPG211S_r_monthly_change_ex_covid": {
       "value": 0.1414,
       "unit": "Pearson r",
-      "note": "month-on-month changes in the y/y rates; 5% threshold 0.32"
+      "note": "month-on-month changes in the y/y rates; 5% threshold 0.38"
     },
     "permian_vs_IPG211S_best_lag": {
       "value": -11,
@@ -368,6 +368,174 @@
       ],
       "unit": "Pearson r",
       "note": "same lead, each half separately: 2022-01\u20132024-04 / 2024-05\u20132026-09"
+    },
+    "version_attributes_found": {
+      "value": [
+        "file:history",
+        "file:source",
+        "file:VersionID",
+        "file:IdentifierProductDOI",
+        "file:IdentifierProductDOIAuthority",
+        "file:ProductionDateTime",
+        "file:references"
+      ],
+      "unit": null,
+      "note": "file attributes whose names mention version/processor/source/input"
+    },
+    "distinct_version_values": {
+      "value": 1,
+      "unit": "count",
+      "note": "largest number of distinct values among version attributes"
+    },
+    "hotspots_step_v2.5_2023-03_pct": {
+      "value": -2.1885,
+      "unit": "% level step",
+      "note": "t = -1.19 (Newey-West, 12 lags)"
+    },
+    "hotspots_step_v2.6_2023-12_pct": {
+      "value": -4.2903,
+      "unit": "% level step",
+      "note": "t = -2.33 (Newey-West, 12 lags)"
+    },
+    "hotspots_step_v2.7_2024-09_pct": {
+      "value": 7.3657,
+      "unit": "% level step",
+      "note": "t = 5.93 (Newey-West, 12 lags)"
+    },
+    "hotspots_step_v2.8_2024-12_pct": {
+      "value": -3.9989,
+      "unit": "% level step",
+      "note": "t = -3.63 (Newey-West, 12 lags)"
+    },
+    "hotspots_step_v2.9.1_2025-12_pct": {
+      "value": 2.9349,
+      "unit": "% level step",
+      "note": "t = 2.63 (Newey-West, 12 lags)"
+    },
+    "permian_step_v2.5_2023-03_pct": {
+      "value": -4.1353,
+      "unit": "% level step",
+      "note": "t = -1.16 (Newey-West, 12 lags)"
+    },
+    "permian_step_v2.6_2023-12_pct": {
+      "value": -0.1283,
+      "unit": "% level step",
+      "note": "t = -0.04 (Newey-West, 12 lags)"
+    },
+    "permian_step_v2.7_2024-09_pct": {
+      "value": -0.6779,
+      "unit": "% level step",
+      "note": "t = -0.23 (Newey-West, 12 lags)"
+    },
+    "permian_step_v2.8_2024-12_pct": {
+      "value": 1.3568,
+      "unit": "% level step",
+      "note": "t = 0.44 (Newey-West, 12 lags)"
+    },
+    "permian_step_v2.9.1_2025-12_pct": {
+      "value": -3.7775,
+      "unit": "% level step",
+      "note": "t = -1.60 (Newey-West, 12 lags)"
+    },
+    "gulf_coast_step_v2.5_2023-03_pct": {
+      "value": -9.5116,
+      "unit": "% level step",
+      "note": "t = -3.15 (Newey-West, 12 lags)"
+    },
+    "gulf_coast_step_v2.6_2023-12_pct": {
+      "value": 3.7943,
+      "unit": "% level step",
+      "note": "t = 1.17 (Newey-West, 12 lags)"
+    },
+    "gulf_coast_step_v2.7_2024-09_pct": {
+      "value": 11.1102,
+      "unit": "% level step",
+      "note": "t = 2.87 (Newey-West, 12 lags)"
+    },
+    "gulf_coast_step_v2.8_2024-12_pct": {
+      "value": -14.5166,
+      "unit": "% level step",
+      "note": "t = -5.57 (Newey-West, 12 lags)"
+    },
+    "gulf_coast_step_v2.9.1_2025-12_pct": {
+      "value": -4.1299,
+      "unit": "% level step",
+      "note": "t = -2.71 (Newey-West, 12 lags)"
+    },
+    "hotspots_vs_INDPRO_stepfree_best_lead": {
+      "value": 3,
+      "unit": "months",
+      "note": "after removing processor-date steps"
+    },
+    "hotspots_vs_INDPRO_stepfree_r": {
+      "value": 0.3613,
+      "unit": "Pearson r",
+      "note": "best lead, n = 57"
+    },
+    "hotspots_vs_INDPRO_stepfree_r_lag3": {
+      "value": 0.3613,
+      "unit": "Pearson r",
+      "note": "lead of 3 months"
+    },
+    "hotspots_vs_INDPRO_stepfree_p": {
+      "value": 0.0885,
+      "unit": "p-value",
+      "note": "phase-randomised max over leads 1\u201312, 2000 surrogates"
+    },
+    "hotspots_vs_INDPRO_stepfree_r_same_month": {
+      "value": 0.1397,
+      "unit": "Pearson r",
+      "note": "ex-COVID; 5% threshold 0.29"
+    },
+    "gulf_coast_vs_IPMAN_stepfree_best_lead": {
+      "value": 3,
+      "unit": "months",
+      "note": "after removing processor-date steps"
+    },
+    "gulf_coast_vs_IPMAN_stepfree_r": {
+      "value": 0.1308,
+      "unit": "Pearson r",
+      "note": "best lead, n = 57"
+    },
+    "gulf_coast_vs_IPMAN_stepfree_r_lag3": {
+      "value": 0.1308,
+      "unit": "Pearson r",
+      "note": "lead of 3 months"
+    },
+    "gulf_coast_vs_IPMAN_stepfree_p": {
+      "value": 0.8736,
+      "unit": "p-value",
+      "note": "phase-randomised max over leads 1\u201312, 2000 surrogates"
+    },
+    "gulf_coast_vs_IPMAN_stepfree_r_same_month": {
+      "value": 0.1886,
+      "unit": "Pearson r",
+      "note": "ex-COVID; 5% threshold 0.26"
+    },
+    "permian_vs_IPG211S_stepfree_best_lead": {
+      "value": 7,
+      "unit": "months",
+      "note": "after removing processor-date steps"
+    },
+    "permian_vs_IPG211S_stepfree_r": {
+      "value": 0.1626,
+      "unit": "Pearson r",
+      "note": "best lead, n = 57"
+    },
+    "permian_vs_IPG211S_stepfree_r_lag3": {
+      "value": -0.1092,
+      "unit": "Pearson r",
+      "note": "lead of 3 months"
+    },
+    "permian_vs_IPG211S_stepfree_p": {
+      "value": 0.6052,
+      "unit": "p-value",
+      "note": "phase-randomised max over leads 1\u201312, 2000 surrogates"
+    },
+    "permian_vs_IPG211S_stepfree_r_same_month": {
+      "value": 0.1209,
+      "unit": "Pearson r",
+      "note": "ex-COVID; 5% threshold 0.26"
     },
     "recession_months_in_sample": {
       "value": 2,
