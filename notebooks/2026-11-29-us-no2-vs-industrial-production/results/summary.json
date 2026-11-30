@@ -1,7 +1,7 @@
 {
   "meta": {
     "notebook": "us_no2_vs_industrial_production.ipynb",
-    "generated_utc": "2026-11-29T20:53:38+00:00",
+    "generated_utc": "2026-11-30T07:31:00+00:00",
     "inputs": {
       "start_month": "2019-01",
       "end_month": "2026-09",
@@ -41,39 +41,39 @@
       "note": "Jan 2019 \u2013 Sep 2026"
     },
     "hotspot_cells": {
-      "value": 7671,
+      "value": 4117,
       "unit": "0.1\u00b0 cells",
       "note": "top 5% of CONUS cells by 2019 mean NO\u2082"
     },
     "hotspots_vs_INDPRO_r_all_2020_2026": {
-      "value": 0.4347,
+      "value": 0.4559,
       "unit": "Pearson r",
       "note": "y/y % changes, same month; n = 81"
     },
     "hotspots_vs_INDPRO_r_crit_all_2020_2026": {
-      "value": 0.2578,
+      "value": 0.2762,
       "unit": "Pearson r",
-      "note": "5% threshold from effective n = 57.8"
+      "note": "5% threshold from effective n = 50.4"
     },
     "hotspots_vs_INDPRO_r_monthly_change_all_2020_2026": {
-      "value": 0.0809,
+      "value": 0.102,
       "unit": "Pearson r",
       "note": "month-on-month changes in the y/y rates; 5% threshold 0.20"
     },
     "hotspots_vs_INDPRO_r_ex_covid": {
-      "value": 0.1163,
+      "value": 0.1157,
       "unit": "Pearson r",
       "note": "y/y % changes, same month; n = 59"
     },
     "hotspots_vs_INDPRO_r_crit_ex_covid": {
-      "value": 0.2436,
+      "value": 0.262,
       "unit": "Pearson r",
-      "note": "5% threshold from effective n = 64.7"
+      "note": "5% threshold from effective n = 56.0"
     },
     "hotspots_vs_INDPRO_r_monthly_change_ex_covid": {
-      "value": 0.0828,
+      "value": 0.0533,
       "unit": "Pearson r",
-      "note": "month-on-month changes in the y/y rates; 5% threshold 0.27"
+      "note": "month-on-month changes in the y/y rates; 5% threshold 0.26"
     },
     "hotspots_vs_INDPRO_best_lag": {
       "value": 3,
@@ -81,27 +81,27 @@
       "note": "lag with the highest correlation, ex-COVID; > 0 means NO\u2082 leads"
     },
     "hotspots_vs_INDPRO_best_lag_r": {
-      "value": 0.4184,
+      "value": 0.4622,
       "unit": "Pearson r",
       "note": "n = 54"
     },
     "hotspots_vs_INDPRO_r_lag0": {
-      "value": 0.1163,
+      "value": 0.1157,
       "unit": "Pearson r",
       "note": "NO\u2082 shifted 0 months earlier, ex-COVID"
     },
     "hotspots_vs_INDPRO_r_lag3": {
-      "value": 0.4184,
+      "value": 0.4622,
       "unit": "Pearson r",
       "note": "NO\u2082 shifted 3 months earlier, ex-COVID"
     },
     "hotspots_vs_INDPRO_r_lag6": {
-      "value": 0.1257,
+      "value": 0.1369,
       "unit": "Pearson r",
       "note": "NO\u2082 shifted 6 months earlier, ex-COVID"
     },
     "hotspots_vs_INDPRO_r_lag12": {
-      "value": -0.0228,
+      "value": 0.0044,
       "unit": "Pearson r",
       "note": "NO\u2082 shifted 12 months earlier, ex-COVID"
     },
@@ -226,12 +226,12 @@
       "note": "NO\u2082 shifted 12 months earlier, ex-COVID"
     },
     "hotspots_weather_r2": {
-      "value": 0.2299,
+      "value": 0.2538,
       "unit": "R\u00b2",
       "note": "share of y/y NO\u2082 variance explained by wind and temperature, n = 59"
     },
     "hotspots_wind_coef": {
-      "value": 1.4529,
+      "value": 2.2498,
       "unit": "% NO\u2082 per m/s",
       "note": "y/y change in 10 m wind speed"
     },
@@ -261,7 +261,7 @@
       "note": "last month in the NO\u2082 series"
     },
     "hotspots_adj_yoy_latest": {
-      "value": -1.6544,
+      "value": -1.0689,
       "unit": "% y/y",
       "note": "weather-adjusted"
     },
@@ -271,7 +271,7 @@
       "note": "FRED vintage in data/fred_ip.csv"
     },
     "hotspots_adj_yoy_2020_04": {
-      "value": -10.4983,
+      "value": -12.4971,
       "unit": "% y/y",
       "note": "April 2020 lockdown"
     },
@@ -280,10 +280,94 @@
       "unit": "% y/y (log)",
       "note": "April 2020 lockdown"
     },
-    "no2_publication_lag_median_days": {
-      "value": 115.0,
+    "no2_publication_lag_latest_days": {
+      "value": 28,
       "unit": "days after month end",
-      "note": "NASA file production date, 2025\u20132026 files"
+      "note": "production date of the 2026-09 NASA file; older files are re-issued in batches"
+    },
+    "hotspots_vs_INDPRO_leadtest_best_lead": {
+      "value": 3,
+      "unit": "months",
+      "note": "2022-01 to end, leads 1\u201312"
+    },
+    "hotspots_vs_INDPRO_leadtest_r": {
+      "value": 0.4622,
+      "unit": "Pearson r",
+      "note": "n = 57"
+    },
+    "hotspots_vs_INDPRO_leadtest_p": {
+      "value": 0.0405,
+      "unit": "p-value",
+      "note": "share of 2000 phase-randomised NO\u2082 series whose best lead r is at least as high"
+    },
+    "hotspots_vs_INDPRO_leadtest_null95": {
+      "value": 0.4501,
+      "unit": "Pearson r",
+      "note": "95th percentile of the best-lead r under chance"
+    },
+    "hotspots_vs_INDPRO_leadtest_r_halves": {
+      "value": [
+        0.443,
+        0.471
+      ],
+      "unit": "Pearson r",
+      "note": "same lead, each half separately: 2022-01\u20132024-04 / 2024-05\u20132026-09"
+    },
+    "gulf_coast_vs_IPMAN_leadtest_best_lead": {
+      "value": 3,
+      "unit": "months",
+      "note": "2022-01 to end, leads 1\u201312"
+    },
+    "gulf_coast_vs_IPMAN_leadtest_r": {
+      "value": 0.0308,
+      "unit": "Pearson r",
+      "note": "n = 57"
+    },
+    "gulf_coast_vs_IPMAN_leadtest_p": {
+      "value": 0.982,
+      "unit": "p-value",
+      "note": "share of 2000 phase-randomised NO\u2082 series whose best lead r is at least as high"
+    },
+    "gulf_coast_vs_IPMAN_leadtest_null95": {
+      "value": 0.3834,
+      "unit": "Pearson r",
+      "note": "95th percentile of the best-lead r under chance"
+    },
+    "gulf_coast_vs_IPMAN_leadtest_r_halves": {
+      "value": [
+        0.191,
+        -0.164
+      ],
+      "unit": "Pearson r",
+      "note": "same lead, each half separately: 2022-01\u20132024-04 / 2024-05\u20132026-09"
+    },
+    "permian_vs_IPG211S_leadtest_best_lead": {
+      "value": 6,
+      "unit": "months",
+      "note": "2022-01 to end, leads 1\u201312"
+    },
+    "permian_vs_IPG211S_leadtest_r": {
+      "value": 0.183,
+      "unit": "Pearson r",
+      "note": "n = 57"
+    },
+    "permian_vs_IPG211S_leadtest_p": {
+      "value": 0.5727,
+      "unit": "p-value",
+      "note": "share of 2000 phase-randomised NO\u2082 series whose best lead r is at least as high"
+    },
+    "permian_vs_IPG211S_leadtest_null95": {
+      "value": 0.3699,
+      "unit": "Pearson r",
+      "note": "95th percentile of the best-lead r under chance"
+    },
+    "permian_vs_IPG211S_leadtest_r_halves": {
+      "value": [
+        0.206,
+        0.598
+      ],
+      "unit": "Pearson r",
+      "note": "same lead, each half separately: 2022-01\u20132024-04 / 2024-05\u20132026-09"
     },
     "recession_months_in_sample": {
       "value": 2,
