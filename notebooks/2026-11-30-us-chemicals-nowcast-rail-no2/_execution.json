@@ -1,27 +1,16 @@
 {
-  "request_id": "d5a292079b4e46a4965945118c806d13",
+  "request_id": "6ff8435c1b204222a18bf8eeafd2930d",
   "notebook": "us_chemicals_nowcast_rail_no2.ipynb",
   "folder": "notebooks/2026-11-30-us-chemicals-nowcast-rail-no2",
-  "started_at": "2026-11-30T16:48:51+00:00",
+  "started_at": "2026-11-30T16:50:57+00:00",
   "runner": {
     "python": "3.11.18",
     "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
   },
-  "duration_s": 75.8,
+  "duration_s": 25.3,
   "nbconvert_returncode": 0,
-  "status": "error",
-  "error": "One or more cells raised an exception",
-  "cell_errors": [
-    {
-      "cell_index": 27,
-      "ename": "SyntaxError",
-      "evalue": "unterminated string literal (detected at line 13) (1609551507.py, line 13)",
-      "traceback_tail": [
-        "  \u001b[36mCell\u001b[39m\u001b[36m \u001b[39m\u001b[32mIn[10]\u001b[39m\u001b[32m, line 13\u001b[39m\n\u001b[31m    \u001b[39m\u001b[31max.set_title(f\"Real-time nowcasts of first-published chemicals growth, 2022 onward\u001b[39m\n                 ^\n\u001b[31mSyntaxError\u001b[39m\u001b[31m:\u001b[39m unterminated string literal (detected at line 13)\n"
-      ]
-    }
-  ],
-  "finished_at": "2026-11-30T16:50:06+00:00",
+  "status": "ok",
+  "finished_at": "2026-11-30T16:51:22+00:00",
   "files": [
     "data/chem_clusters.csv",
     "data/g17_g325_vintages.csv",
@@ -29,6 +18,7 @@
     "data/no2_chem_clusters_monthly.csv",
     "data/stb_chemicals_originated_weekly.csv",
     "figures/fig1_rail_vs_chemicals_output.png",
+    "figures/fig2_nowcast_cumulative_gain.png",
     "figures/fig3_no2_chemical_clusters.png",
     "results/nowcast_errors.csv",
     "results/summary.json",
@@ -183,10 +173,8 @@
     "_meta": {
       "value": {
         "notebook": "us_chemicals_nowcast_rail_no2.ipynb",
-        "run_utc": "2026-11-30T16:50:06+00:00",
+        "run_utc": "2026-11-30T16:51:22+00:00",
         "inputs": {
-          "IN_COLAB": false,
-          "SEED": 42,
           "NOTEBOOK_NAME": "us_chemicals_nowcast_rail_no2.ipynb",
           "IP_CODE": "G325",
           "VINTAGES_FROM": "2020-12-01",

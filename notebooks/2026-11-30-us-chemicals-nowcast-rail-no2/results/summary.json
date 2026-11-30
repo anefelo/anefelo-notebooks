@@ -147,10 +147,8 @@
   "_meta": {
     "value": {
       "notebook": "us_chemicals_nowcast_rail_no2.ipynb",
-      "run_utc": "2026-11-30T16:50:06+00:00",
+      "run_utc": "2026-11-30T16:51:22+00:00",
       "inputs": {
-        "IN_COLAB": false,
-        "SEED": 42,
         "NOTEBOOK_NAME": "us_chemicals_nowcast_rail_no2.ipynb",
         "IP_CODE": "G325",
         "VINTAGES_FROM": "2020-12-01",
