@@ -1,0 +1,238 @@
+{
+  "request_id": "d5a292079b4e46a4965945118c806d13",
+  "notebook": "us_chemicals_nowcast_rail_no2.ipynb",
+  "folder": "notebooks/2026-11-30-us-chemicals-nowcast-rail-no2",
+  "started_at": "2026-11-30T16:48:51+00:00",
+  "runner": {
+    "python": "3.11.18",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
+  },
+  "duration_s": 75.8,
+  "nbconvert_returncode": 0,
+  "status": "error",
+  "error": "One or more cells raised an exception",
+  "cell_errors": [
+    {
+      "cell_index": 27,
+      "ename": "SyntaxError",
+      "evalue": "unterminated string literal (detected at line 13) (1609551507.py, line 13)",
+      "traceback_tail": [
+        "  \u001b[36mCell\u001b[39m\u001b[36m \u001b[39m\u001b[32mIn[10]\u001b[39m\u001b[32m, line 13\u001b[39m\n\u001b[31m    \u001b[39m\u001b[31max.set_title(f\"Real-time nowcasts of first-published chemicals growth, 2022 onward\u001b[39m\n                 ^\n\u001b[31mSyntaxError\u001b[39m\u001b[31m:\u001b[39m unterminated string literal (detected at line 13)\n"
+      ]
+    }
+  ],
+  "finished_at": "2026-11-30T16:50:06+00:00",
+  "files": [
+    "data/chem_clusters.csv",
+    "data/g17_g325_vintages.csv",
+    "data/nei2023_nox_sources_100t.csv",
+    "data/no2_chem_clusters_monthly.csv",
+    "data/stb_chemicals_originated_weekly.csv",
+    "figures/fig1_rail_vs_chemicals_output.png",
+    "figures/fig3_no2_chemical_clusters.png",
+    "results/nowcast_errors.csv",
+    "results/summary.json",
+    "us_chemicals_nowcast_rail_no2.ipynb"
+  ],
+  "summary": {
+    "rail_weeks": {
+      "value": 505,
+      "unit": "weeks",
+      "note": "report dates 2017-03-29 to 2026-11-25"
+    },
+    "rail_outlier_weeks_replaced": {
+      "value": 1,
+      "unit": "railroad-weeks",
+      "note": null
+    },
+    "nox_sources_100t": {
+      "value": 2616,
+      "unit": "facilities",
+      "note": null
+    },
+    "chem_clusters": {
+      "value": 29,
+      "unit": "clusters",
+      "note": null
+    },
+    "chem_cluster_nox": {
+      "value": 43890.469,
+      "unit": "t NOx/yr (2023 NEI)",
+      "note": null
+    },
+    "chem_cluster_share_top5": {
+      "value": 0.5375,
+      "unit": "share of index weight",
+      "note": null
+    },
+    "no2_index_months": {
+      "value": 93,
+      "unit": "months",
+      "note": "2019-01 to 2026-09"
+    },
+    "no2_index_mean_core_to_ring": {
+      "value": 1.2707,
+      "unit": "ratio",
+      "note": "NOx-weighted mean of core NO₂ / ring NO₂ over all months"
+    },
+    "yoy_corr_rail_ip_all": {
+      "value": 0.7326,
+      "unit": "r",
+      "note": "2018-04–2026-10, n=103, effective n=20, 5% critical |r|=0.44"
+    },
+    "yoy_corr_rail_ip_ex_covid": {
+      "value": 0.6014,
+      "unit": "r",
+      "note": "2018-04–2026-10, n=81, effective n=30, 5% critical |r|=0.36"
+    },
+    "test1_rail_vs_ar_first_rmse_ratio": {
+      "value": 0.8963,
+      "unit": "model RMSE / benchmark RMSE",
+      "note": "TEST 1 (pre-specified): rail vs AR(1), first release, from 2022-01; n=56, 2022-01–2026-10"
+    },
+    "test1_rail_vs_ar_first_dm_p": {
+      "value": 0.1225,
+      "unit": "one-sided p-value",
+      "note": "Diebold–Mariano with HLN correction"
+    },
+    "test1_rail_vs_ar_first_rmse_bench": {
+      "value": 0.7735,
+      "unit": "percentage points of monthly growth",
+      "note": null
+    },
+    "rail_vs_ar_first_from2021_rmse_ratio": {
+      "value": 0.6323,
+      "unit": "model RMSE / benchmark RMSE",
+      "note": "robustness: from 2021-01, includes Winter Storm Uri; n=68, 2021-01–2026-10"
+    },
+    "rail_vs_ar_first_from2021_dm_p": {
+      "value": 0.0606,
+      "unit": "one-sided p-value",
+      "note": "Diebold–Mariano with HLN correction"
+    },
+    "rail_vs_ar_first_from2021_rmse_bench": {
+      "value": 1.3738,
+      "unit": "percentage points of monthly growth",
+      "note": null
+    },
+    "rail_vs_ar_latest_rmse_ratio": {
+      "value": 0.7944,
+      "unit": "model RMSE / benchmark RMSE",
+      "note": "robustness: target = today's revised growth; n=56, 2022-01–2026-10"
+    },
+    "rail_vs_ar_latest_dm_p": {
+      "value": 0.007,
+      "unit": "one-sided p-value",
+      "note": "Diebold–Mariano with HLN correction"
+    },
+    "rail_vs_ar_latest_rmse_bench": {
+      "value": 1.0921,
+      "unit": "percentage points of monthly growth",
+      "note": null
+    },
+    "test2_no2_vs_rail_first_rmse_ratio": {
+      "value": 0.9782,
+      "unit": "model RMSE / benchmark RMSE",
+      "note": "TEST 2 (pre-specified): rail+NO₂ vs rail, first release, from 2022-01; n=55, 2022-01–2026-09"
+    },
+    "test2_no2_vs_rail_first_dm_p": {
+      "value": 0.2113,
+      "unit": "one-sided p-value",
+      "note": "Diebold–Mariano with HLN correction"
+    },
+    "test2_no2_vs_rail_first_rmse_bench": {
+      "value": 0.6788,
+      "unit": "percentage points of monthly growth",
+      "note": null
+    },
+    "no2_vs_rail_latest_rmse_ratio": {
+      "value": 0.9549,
+      "unit": "model RMSE / benchmark RMSE",
+      "note": "robustness: target = today's revised growth; n=55, 2022-01–2026-09"
+    },
+    "no2_vs_rail_latest_dm_p": {
+      "value": 0.0857,
+      "unit": "one-sided p-value",
+      "note": "Diebold–Mariano with HLN correction"
+    },
+    "no2_vs_rail_latest_rmse_bench": {
+      "value": 0.8834,
+      "unit": "percentage points of monthly growth",
+      "note": null
+    },
+    "rail_beta_latest": {
+      "value": 0.2997,
+      "unit": "% IP growth per % rail growth",
+      "note": "coefficient at the latest release"
+    },
+    "no2_beta_latest": {
+      "value": -0.0389,
+      "unit": "% IP growth per unit log-ratio change",
+      "note": "coefficient at the latest NO₂ release"
+    },
+    "yoy_corr_no2_ip_all": {
+      "value": -0.0676,
+      "unit": "r",
+      "note": "n=81, effective n=36, 5% critical |r|=0.33"
+    },
+    "yoy_corr_no2_ip_ex_covid": {
+      "value": -0.1351,
+      "unit": "r",
+      "note": "n=59, effective n=31, 5% critical |r|=0.35"
+    },
+    "_meta": {
+      "value": {
+        "notebook": "us_chemicals_nowcast_rail_no2.ipynb",
+        "run_utc": "2026-11-30T16:50:06+00:00",
+        "inputs": {
+          "IN_COLAB": false,
+          "SEED": 42,
+          "NOTEBOOK_NAME": "us_chemicals_nowcast_rail_no2.ipynb",
+          "IP_CODE": "G325",
+          "VINTAGES_FROM": "2020-12-01",
+          "VINTAGES_TO": "2026-11-30",
+          "HISTORY_FROM": "2017-06",
+          "EST_EXCLUDE": [
+            "2020-03",
+            "2021-06"
+          ],
+          "EVAL_START": "2022-01",
+          "ALT_EVAL_START": "2021-01",
+          "STB_URL": "https://www.stb.gov/wp-content/uploads/files/rsir/All%20Class%201%20Railroads/EP724%20Consolidated%20Data%20through%202026-11-25.xlsx",
+          "RAIL_PANEL": [
+            "BNSF",
+            "CN",
+            "CSX",
+            "NS",
+            "UP"
+          ],
+          "OUTLIER_LOG_DEV": 1.0,
+          "NEI_URL": "https://gaftp.epa.gov/air/nei/nei_facility_summaries/2023_NEI_Facility_summary.zip",
+          "MIN_SOURCE_NOX_T": 100,
+          "CLUSTER_LINK_KM": 10,
+          "CHEM_SHARE": 0.8,
+          "MIN_CLUSTER_NOX_T": 250,
+          "CORE_KM": 12,
+          "RING_KM": [
+            30,
+            60
+          ],
+          "RING_EXCLUDE_KM": 15,
+          "NO2_START": "2019-01",
+          "NO2_END": "2026-09",
+          "HAQAST_COLLECTION": "C3087325222-GES_DISC",
+          "CONUS": [
+            -125.0,
+            24.0,
+            -66.0,
+            50.0
+          ],
+          "REBUILD_NO2": false,
+          "BUILD_BUDGET_S": 2400
+        }
+      },
+      "unit": null,
+      "note": null
+    }
+  }
+}
