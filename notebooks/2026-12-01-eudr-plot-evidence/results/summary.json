@@ -1,0 +1,396 @@
+{
+  "meta": {
+    "notebook": "eudr_plot_evidence.ipynb",
+    "generated_utc": "2026-11-30T19:25:33+00:00",
+    "inputs": {
+      "bbox": [
+        -6.75,
+        5.65,
+        -6.45,
+        5.95
+      ],
+      "n_plots": 250,
+      "area_ha_range": [
+        0.5,
+        10.0
+      ],
+      "seed": 42,
+      "cutoff_year": 2020,
+      "last_loss_year": 2025,
+      "canopy_threshold_pct": 30,
+      "min_forest_share": 0.1,
+      "point_rule_max_ha": 4.0,
+      "hansen": "GFC-2025-v1.13",
+      "jrc_gfc2020": "JRC GFC2020 V4",
+      "jrc_tmf": "JRC TMF v1 (1982-2025)"
+    },
+    "note": "Plots are synthetic, randomly generated (seed 42) and illustrative; they are not real farms or suppliers."
+  },
+  "values": {
+    "landscape_forest2020_share_jrc": {
+      "value": 0.97,
+      "unit": "% of box pixels",
+      "note": "JRC GFC2020 V4, 10 m, whole box incl. water"
+    },
+    "landscape_forest2020_share_hansen_t30": {
+      "value": 58.01,
+      "unit": "% of land pixels",
+      "note": "Hansen v1.13 tree cover 2000 >= 30% minus loss 2001-2020, 30 m"
+    },
+    "landscape_hansen_loss_2021_2025_share": {
+      "value": 2.58,
+      "unit": "% of land pixels",
+      "note": "Hansen loss year 2021-2025 within tree cover 2000 >= 30%"
+    },
+    "landscape_tmf_def_or_deg_2021_2025_share": {
+      "value": 0.43,
+      "unit": "% of box pixels",
+      "note": "JRC TMF deforestation or degradation first year 2021-2025"
+    },
+    "n_plots": {
+      "value": 250,
+      "unit": "plots",
+      "note": "synthetic, seeded, non-overlapping, on land; not real farms"
+    },
+    "n_plots_le_4ha": {
+      "value": 172,
+      "unit": "plots",
+      "note": "plots <= 4 ha that EUDR allows to be geolocated by one point"
+    },
+    "plot_area_median_ha": {
+      "value": 2.27,
+      "unit": "ha",
+      "note": "log-uniform draw over 0.5-10 ha"
+    },
+    "baseline_forest2020_jrc_n": {
+      "value": 5,
+      "unit": "plots of 250",
+      "note": "polygon check; forest-2020 = >= 10% of plot pixels; Hansen forest = tree cover 2000 >= 30% minus loss 2001-2020"
+    },
+    "baseline_forest2020_hansen_n": {
+      "value": 212,
+      "unit": "plots of 250",
+      "note": "polygon check; forest-2020 = >= 10% of plot pixels; Hansen forest = tree cover 2000 >= 30% minus loss 2001-2020"
+    },
+    "baseline_forest2020_both_n": {
+      "value": 5,
+      "unit": "plots of 250",
+      "note": "polygon check; forest-2020 = >= 10% of plot pixels; Hansen forest = tree cover 2000 >= 30% minus loss 2001-2020"
+    },
+    "baseline_forest2020_jrc_only_n": {
+      "value": 0,
+      "unit": "plots of 250",
+      "note": "polygon check; forest-2020 = >= 10% of plot pixels; Hansen forest = tree cover 2000 >= 30% minus loss 2001-2020"
+    },
+    "baseline_forest2020_hansen_only_n": {
+      "value": 207,
+      "unit": "plots of 250",
+      "note": "polygon check; forest-2020 = >= 10% of plot pixels; Hansen forest = tree cover 2000 >= 30% minus loss 2001-2020"
+    },
+    "baseline_disagree_n": {
+      "value": 207,
+      "unit": "plots of 250",
+      "note": "one map says forest in 2020, the other does not"
+    },
+    "baseline_disagree_pct": {
+      "value": 82.8,
+      "unit": "% of plots",
+      "note": "95% bootstrap interval [78.0, 87.6] (resampling plots)"
+    },
+    "baseline_disagree_among_flagged_pct": {
+      "value": 97.6,
+      "unit": "% of plots flagged forest by either map",
+      "note": "denominator 212 plots"
+    },
+    "plot_mean_forest_share_jrc": {
+      "value": 0.8,
+      "unit": "% of plot area (mean over plots)",
+      "note": "JRC GFC2020 V4"
+    },
+    "plot_mean_forest_share_hansen_t30": {
+      "value": 54.3,
+      "unit": "% of plot area (mean over plots)",
+      "note": "Hansen tree cover 2000 >= 30% minus loss 2001-2020"
+    },
+    "loss_hansen_n": {
+      "value": 40,
+      "unit": "plots of 250",
+      "note": "polygon check; any pixel with first loss/disturbance year 2021-2025; Hansen loss within tree cover 2000 >= 30%"
+    },
+    "loss_hansen_pct": {
+      "value": 16.0,
+      "unit": "% of plots",
+      "note": "95% bootstrap interval [11.6, 20.8]"
+    },
+    "loss_hansen_no_canopy_mask_n": {
+      "value": 50,
+      "unit": "plots of 250",
+      "note": "polygon check; any pixel with first loss/disturbance year 2021-2025; Hansen loss without canopy mask"
+    },
+    "loss_tmf_deforestation_n": {
+      "value": 12,
+      "unit": "plots of 250",
+      "note": "polygon check; any pixel with first loss/disturbance year 2021-2025; JRC TMF DeforestationYear only"
+    },
+    "loss_tmf_def_or_deg_n": {
+      "value": 14,
+      "unit": "plots of 250",
+      "note": "polygon check; any pixel with first loss/disturbance year 2021-2025; JRC TMF DeforestationYear or DegradationYear"
+    },
+    "loss_tmf_def_or_deg_pct": {
+      "value": 5.6,
+      "unit": "% of plots",
+      "note": "95% bootstrap interval [2.8, 8.8]"
+    },
+    "loss_both_n": {
+      "value": 7,
+      "unit": "plots of 250",
+      "note": "Hansen and TMF (def or deg) both flag"
+    },
+    "loss_hansen_only_n": {
+      "value": 33,
+      "unit": "plots of 250",
+      "note": "Hansen flags, TMF (def or deg) does not"
+    },
+    "loss_tmf_only_n": {
+      "value": 7,
+      "unit": "plots of 250",
+      "note": "TMF (def or deg) flags, Hansen does not"
+    },
+    "loss_disagree_n": {
+      "value": 40,
+      "unit": "plots of 250",
+      "note": "flagged by one product but not the other"
+    },
+    "loss_disagree_pct": {
+      "value": 16.0,
+      "unit": "% of plots",
+      "note": "95% bootstrap interval [12.0, 20.8]"
+    },
+    "loss_hansen_vs_tmf_deforestation_only_disagree_n": {
+      "value": 40,
+      "unit": "plots of 250",
+      "note": "Hansen vs TMF DeforestationYear alone (degradation excluded)"
+    },
+    "jrc_forest2020_and_post2020_loss_n": {
+      "value": 3,
+      "unit": "plots of 250",
+      "note": "forest in 2020 on the JRC map AND post-2020 loss on either product (polygon)"
+    },
+    "forest2020_and_post2020_loss_any_layer_n": {
+      "value": 45,
+      "unit": "plots of 250",
+      "note": "forest in 2020 on either map AND post-2020 loss on either product (polygon)"
+    },
+    "pp_polygon_flagged_n": {
+      "value": 144,
+      "unit": "plots of 172 (<= 4 ha)",
+      "note": "any of 4 checks, polygon"
+    },
+    "pp_point_flagged_n": {
+      "value": 89,
+      "unit": "plots of 172 (<= 4 ha)",
+      "note": "any of 4 checks, centroid pixel only"
+    },
+    "pp_point_clear_polygon_flagged_n": {
+      "value": 56,
+      "unit": "plots of 172 (<= 4 ha)",
+      "note": "centroid pixel clear on all 4 checks but the polygon is flagged on at least one"
+    },
+    "pp_point_clear_polygon_flagged_pct": {
+      "value": 32.6,
+      "unit": "% of plots <= 4 ha",
+      "note": "95% bootstrap interval [25.6, 39.5]"
+    },
+    "pp_point_clear_polygon_flagged_pct_of_point_clear": {
+      "value": 67.5,
+      "unit": "% of plots <= 4 ha that the point check calls clear",
+      "note": "denominator 83"
+    },
+    "pp_loss_polygon_flagged_n": {
+      "value": 26,
+      "unit": "plots of 172 (<= 4 ha)",
+      "note": "post-2020 loss on Hansen or TMF anywhere in the polygon"
+    },
+    "pp_loss_point_flagged_n": {
+      "value": 3,
+      "unit": "plots of 172 (<= 4 ha)",
+      "note": "post-2020 loss on Hansen or TMF at the centroid pixel"
+    },
+    "pp_loss_point_clear_polygon_flagged_n": {
+      "value": 23,
+      "unit": "plots of 172 (<= 4 ha)",
+      "note": "centroid pixel shows no post-2020 loss on either product, the polygon does"
+    },
+    "pp_loss_point_clear_polygon_flagged_pct_of_polygon_flagged": {
+      "value": 88.5,
+      "unit": "% of plots <= 4 ha with post-2020 loss in the polygon",
+      "note": "denominator 26"
+    },
+    "pp_core_point_clear_polygon_flagged_n": {
+      "value": 24,
+      "unit": "plots of 172 (<= 4 ha)",
+      "note": "checks = JRC GFC2020 forest + Hansen/TMF post-2020 loss (Hansen tree cover excluded); point clear, polygon flagged"
+    },
+    "pp_core_polygon_flagged_n": {
+      "value": 27,
+      "unit": "plots of 172 (<= 4 ha)",
+      "note": "checks = JRC GFC2020 forest + Hansen/TMF post-2020 loss, polygon"
+    },
+    "pp_point_flagged_polygon_clear_n": {
+      "value": 1,
+      "unit": "plots of 172 (<= 4 ha)",
+      "note": "possible because forest needs >= 10% of polygon pixels"
+    },
+    "pp_jrc_forest_point_no_polygon_yes_n": {
+      "value": 3,
+      "unit": "plots of 172 (<= 4 ha)",
+      "note": "jrc_forest: point negative, polygon positive"
+    },
+    "pp_jrc_forest_point_yes_polygon_no_n": {
+      "value": 0,
+      "unit": "plots of 172 (<= 4 ha)",
+      "note": "jrc_forest: point positive, polygon negative"
+    },
+    "pp_hansen_forest_point_no_polygon_yes_n": {
+      "value": 55,
+      "unit": "plots of 172 (<= 4 ha)",
+      "note": "hansen_forest: point negative, polygon positive"
+    },
+    "pp_hansen_forest_point_yes_polygon_no_n": {
+      "value": 1,
+      "unit": "plots of 172 (<= 4 ha)",
+      "note": "hansen_forest: point positive, polygon negative"
+    },
+    "pp_hansen_loss_point_no_polygon_yes_n": {
+      "value": 20,
+      "unit": "plots of 172 (<= 4 ha)",
+      "note": "hansen_loss: point negative, polygon positive"
+    },
+    "pp_hansen_loss_point_yes_polygon_no_n": {
+      "value": 0,
+      "unit": "plots of 172 (<= 4 ha)",
+      "note": "hansen_loss: point positive, polygon negative"
+    },
+    "pp_tmf_def_deg_point_no_polygon_yes_n": {
+      "value": 6,
+      "unit": "plots of 172 (<= 4 ha)",
+      "note": "tmf_def_deg: point negative, polygon positive"
+    },
+    "pp_tmf_def_deg_point_yes_polygon_no_n": {
+      "value": 0,
+      "unit": "plots of 172 (<= 4 ha)",
+      "note": "tmf_def_deg: point positive, polygon negative"
+    },
+    "sens_t10_hansen_forest2020_n": {
+      "value": 250,
+      "unit": "plots of 250",
+      "note": "canopy >= 10%, share >= 10%"
+    },
+    "sens_t10_baseline_disagree_n": {
+      "value": 245,
+      "unit": "plots of 250",
+      "note": "vs JRC; canopy >= 10%, share >= 10%"
+    },
+    "sens_t10_hansen_loss_n": {
+      "value": 50,
+      "unit": "plots of 250",
+      "note": "Hansen loss 2021-2025 within canopy >= 10%"
+    },
+    "sens_t30_hansen_forest2020_n": {
+      "value": 212,
+      "unit": "plots of 250",
+      "note": "canopy >= 30%, share >= 10%"
+    },
+    "sens_t30_baseline_disagree_n": {
+      "value": 207,
+      "unit": "plots of 250",
+      "note": "vs JRC; canopy >= 30%, share >= 10%"
+    },
+    "sens_t30_hansen_loss_n": {
+      "value": 40,
+      "unit": "plots of 250",
+      "note": "Hansen loss 2021-2025 within canopy >= 30%"
+    },
+    "sens_t50_hansen_forest2020_n": {
+      "value": 33,
+      "unit": "plots of 250",
+      "note": "canopy >= 50%, share >= 10%"
+    },
+    "sens_t50_baseline_disagree_n": {
+      "value": 32,
+      "unit": "plots of 250",
+      "note": "vs JRC; canopy >= 50%, share >= 10%"
+    },
+    "sens_t50_hansen_loss_n": {
+      "value": 8,
+      "unit": "plots of 250",
+      "note": "Hansen loss 2021-2025 within canopy >= 50%"
+    },
+    "sens_share_any_jrc_forest2020_n": {
+      "value": 6,
+      "unit": "plots of 250",
+      "note": "min forest share any"
+    },
+    "sens_share_any_hansen_forest2020_n": {
+      "value": 231,
+      "unit": "plots of 250",
+      "note": "min forest share any, canopy >= 30%"
+    },
+    "sens_share_any_baseline_disagree_n": {
+      "value": 225,
+      "unit": "plots of 250",
+      "note": "min forest share any, canopy >= 30%"
+    },
+    "sens_share_10pct_jrc_forest2020_n": {
+      "value": 5,
+      "unit": "plots of 250",
+      "note": "min forest share 10pct"
+    },
+    "sens_share_10pct_hansen_forest2020_n": {
+      "value": 212,
+      "unit": "plots of 250",
+      "note": "min forest share 10pct, canopy >= 30%"
+    },
+    "sens_share_10pct_baseline_disagree_n": {
+      "value": 207,
+      "unit": "plots of 250",
+      "note": "min forest share 10pct, canopy >= 30%"
+    },
+    "sens_share_50pct_jrc_forest2020_n": {
+      "value": 2,
+      "unit": "plots of 250",
+      "note": "min forest share 50pct"
+    },
+    "sens_share_50pct_hansen_forest2020_n": {
+      "value": 145,
+      "unit": "plots of 250",
+      "note": "min forest share 50pct, canopy >= 30%"
+    },
+    "sens_share_50pct_baseline_disagree_n": {
+      "value": 143,
+      "unit": "plots of 250",
+      "note": "min forest share 50pct, canopy >= 30%"
+    },
+    "map_category_0_n": {
+      "value": 36,
+      "unit": "plots of 250",
+      "note": "Clear on all four checks (loss overrides forest categories)"
+    },
+    "map_category_1_n": {
+      "value": 165,
+      "unit": "plots of 250",
+      "note": "Forest 2020 on one map only (loss overrides forest categories)"
+    },
+    "map_category_2_n": {
+      "value": 2,
+      "unit": "plots of 250",
+      "note": "Forest 2020 on both maps (loss overrides forest categories)"
+    },
+    "map_category_3_n": {
+      "value": 47,
+      "unit": "plots of 250",
+      "note": "Loss/disturbance 2021-2025 (Hansen or TMF) (loss overrides forest categories)"
+    }
+  }
+}
