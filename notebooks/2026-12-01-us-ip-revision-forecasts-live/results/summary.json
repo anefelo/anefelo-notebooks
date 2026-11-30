@@ -1,0 +1,60 @@
+{
+ "latest_release": {
+  "value": "2026-11-17",
+  "unit": null,
+  "note": null
+ },
+ "next_release": {
+  "value": "2026-12-16",
+  "unit": null,
+  "note": null
+ },
+ "stb_last_report": {
+  "value": "2026-11-25",
+  "unit": null,
+  "note": null
+ },
+ "model_train_n": {
+  "value": 66,
+  "unit": "months",
+  "note": "2020-12 to 2026-07"
+ },
+ "model_rail_coefficient": {
+  "value": 0.1076,
+  "unit": "pp revision per pp of seasonally adjusted rail growth",
+  "note": null
+ },
+ "forecasts_issued_total": {
+  "value": 1,
+  "unit": "forecasts",
+  "note": null
+ },
+ "latest_forecast_month": {
+  "value": "2026-10",
+  "unit": null,
+  "note": null
+ },
+ "latest_forecast_rail_pp": {
+  "value": 0.1611,
+  "unit": "pp revision to m/m growth",
+  "note": "80% band -0.23 to +0.55; first print -0.43; resolves with release of 2027-02-17"
+ },
+ "latest_forecast_benchmark_pp": {
+  "value": -0.0742,
+  "unit": "pp revision to m/m growth",
+  "note": null
+ },
+ "forecasts_resolved": {
+  "value": 0,
+  "unit": "forecasts",
+  "note": "primary test at 24"
+ },
+ "_meta": {
+  "value": {
+   "notebook": "us_ip_revision_forecasts_live.ipynb",
+   "run_utc": "2026-11-30T22:20:47+00:00"
+  },
+  "unit": null,
+  "note": null
+ }
+}
