@@ -1,0 +1,353 @@
+{
+  "rail_outlier_railroad_group_weeks": {
+    "value": 134,
+    "unit": "railroad-group-weeks replaced",
+    "note": null
+  },
+  "rail_last_report_date": {
+    "value": "2026-11-25",
+    "unit": null,
+    "note": null
+  },
+  "tracker_last_week_end": {
+    "value": "2026-11-20",
+    "unit": null,
+    "note": null
+  },
+  "tracker_merchandise_yoy_last": {
+    "value": 5.4013,
+    "unit": "% vs same 4 weeks a year earlier",
+    "note": null
+  },
+  "tracker_intermodal_yoy_last": {
+    "value": 8.233,
+    "unit": "% vs same 4 weeks a year earlier",
+    "note": null
+  },
+  "ip_total_yoy_last": {
+    "value": 2.1269,
+    "unit": "% YoY",
+    "note": "2026-10, release of 2026-11-17"
+  },
+  "yoy_corr_merch_B50001_ex_covid": {
+    "value": 0.4667,
+    "unit": "r",
+    "note": "monthly YoY, 2018-04–2026-10, n=81"
+  },
+  "yoy_corr_merch_GMF_ex_covid": {
+    "value": 0.592,
+    "unit": "r",
+    "note": "monthly YoY, 2018-04–2026-10, n=81"
+  },
+  "testA_total_rail_vs_ar_first_rmse_ratio": {
+    "value": 1.0722,
+    "unit": "model RMSE / benchmark RMSE",
+    "note": "PRE-SPECIFIED: Total industrial production, merchandise carloads vs AR(1), first release; n=56, 2022-01–2026-10"
+  },
+  "testA_total_rail_vs_ar_first_dm_p": {
+    "value": 0.9791,
+    "unit": "one-sided p-value",
+    "note": "Diebold–Mariano, HLN correction"
+  },
+  "testA_total_rmse_ar_first": {
+    "value": 0.4865,
+    "unit": "percentage points of monthly growth",
+    "note": null
+  },
+  "B50001_rail_vs_ar_latest_rmse_ratio": {
+    "value": 0.92,
+    "unit": "model RMSE / benchmark RMSE",
+    "note": "descriptive: Total industrial production, target = today's revised growth; n=56, 2022-01–2026-10"
+  },
+  "B50001_rail_vs_ar_latest_dm_p": {
+    "value": 0.1078,
+    "unit": "one-sided p-value",
+    "note": "Diebold–Mariano, HLN correction"
+  },
+  "B50001_rail_plus_vs_ar_first_rmse_ratio": {
+    "value": 1.0681,
+    "unit": "model RMSE / benchmark RMSE",
+    "note": "descriptive: Total industrial production, merchandise + intermodal + refinery; n=56, 2022-01–2026-10"
+  },
+  "B50001_rail_plus_vs_ar_first_dm_p": {
+    "value": 0.854,
+    "unit": "one-sided p-value",
+    "note": "Diebold–Mariano, HLN correction"
+  },
+  "B50001_early_vs_ar_first_rmse_ratio": {
+    "value": 1.0174,
+    "unit": "model RMSE / benchmark RMSE",
+    "note": "descriptive: Total industrial production, first 14 days of rail only; n=56, 2022-01–2026-10"
+  },
+  "B50001_early_vs_ar_first_dm_p": {
+    "value": 0.7655,
+    "unit": "one-sided p-value",
+    "note": "Diebold–Mariano, HLN correction"
+  },
+  "B50001_wei_vs_ar_first_rmse_ratio": {
+    "value": 0.9905,
+    "unit": "model RMSE / benchmark RMSE",
+    "note": "descriptive: Total industrial production, NY Fed WEI (latest vintage) vs AR(1); n=56, 2022-01–2026-10"
+  },
+  "B50001_wei_vs_ar_first_dm_p": {
+    "value": 0.3876,
+    "unit": "one-sided p-value",
+    "note": "Diebold–Mariano, HLN correction"
+  },
+  "B50001_rail_vs_ar_first_from2021_rmse_ratio": {
+    "value": 0.9642,
+    "unit": "model RMSE / benchmark RMSE",
+    "note": "descriptive: Total industrial production, from 2021-01; n=68, 2021-01–2026-10"
+  },
+  "B50001_rail_vs_ar_first_from2021_dm_p": {
+    "value": 0.2676,
+    "unit": "one-sided p-value",
+    "note": "Diebold–Mariano, HLN correction"
+  },
+  "testB_manufacturing_rail_vs_ar_first_rmse_ratio": {
+    "value": 0.9804,
+    "unit": "model RMSE / benchmark RMSE",
+    "note": "PRE-SPECIFIED: Manufacturing (NAICS), merchandise carloads vs AR(1), first release; n=56, 2022-01–2026-10"
+  },
+  "testB_manufacturing_rail_vs_ar_first_dm_p": {
+    "value": 0.3784,
+    "unit": "one-sided p-value",
+    "note": "Diebold–Mariano, HLN correction"
+  },
+  "testB_manufacturing_rmse_ar_first": {
+    "value": 0.5278,
+    "unit": "percentage points of monthly growth",
+    "note": null
+  },
+  "GMF_rail_vs_ar_latest_rmse_ratio": {
+    "value": 0.8211,
+    "unit": "model RMSE / benchmark RMSE",
+    "note": "descriptive: Manufacturing (NAICS), target = today's revised growth; n=56, 2022-01–2026-10"
+  },
+  "GMF_rail_vs_ar_latest_dm_p": {
+    "value": 0.0333,
+    "unit": "one-sided p-value",
+    "note": "Diebold–Mariano, HLN correction"
+  },
+  "GMF_rail_plus_vs_ar_first_rmse_ratio": {
+    "value": 0.9729,
+    "unit": "model RMSE / benchmark RMSE",
+    "note": "descriptive: Manufacturing (NAICS), merchandise + intermodal + refinery; n=56, 2022-01–2026-10"
+  },
+  "GMF_rail_plus_vs_ar_first_dm_p": {
+    "value": 0.3852,
+    "unit": "one-sided p-value",
+    "note": "Diebold–Mariano, HLN correction"
+  },
+  "GMF_early_vs_ar_first_rmse_ratio": {
+    "value": 0.9992,
+    "unit": "model RMSE / benchmark RMSE",
+    "note": "descriptive: Manufacturing (NAICS), first 14 days of rail only; n=56, 2022-01–2026-10"
+  },
+  "GMF_early_vs_ar_first_dm_p": {
+    "value": 0.4925,
+    "unit": "one-sided p-value",
+    "note": "Diebold–Mariano, HLN correction"
+  },
+  "GMF_wei_vs_ar_first_rmse_ratio": {
+    "value": 1.0362,
+    "unit": "model RMSE / benchmark RMSE",
+    "note": "descriptive: Manufacturing (NAICS), NY Fed WEI (latest vintage) vs AR(1); n=56, 2022-01–2026-10"
+  },
+  "GMF_wei_vs_ar_first_dm_p": {
+    "value": 0.8518,
+    "unit": "one-sided p-value",
+    "note": "Diebold–Mariano, HLN correction"
+  },
+  "GMF_rail_vs_ar_first_from2021_rmse_ratio": {
+    "value": 0.794,
+    "unit": "model RMSE / benchmark RMSE",
+    "note": "descriptive: Manufacturing (NAICS), from 2021-01; n=68, 2021-01–2026-10"
+  },
+  "GMF_rail_vs_ar_first_from2021_dm_p": {
+    "value": 0.0742,
+    "unit": "one-sided p-value",
+    "note": "Diebold–Mariano, HLN correction"
+  },
+  "testC_total_revision_rmse_ratio": {
+    "value": 0.7957,
+    "unit": "model RMSE / benchmark RMSE",
+    "note": "PRE-SPECIFIED: total IP, 3-release revision, rail vs first-print benchmark; n=51, 2022-03–2026-07"
+  },
+  "testC_total_revision_dm_p": {
+    "value": 0.0449,
+    "unit": "one-sided p-value",
+    "note": "Diebold–Mariano, HLN correction"
+  },
+  "B50001_rev_sd": {
+    "value": 0.3852,
+    "unit": "pp of monthly growth",
+    "note": "standard deviation of the 3-release revision"
+  },
+  "B50001_rev_corr_rail": {
+    "value": 0.6016,
+    "unit": "r",
+    "note": "in-sample correlation of revision with rail growth, n=65"
+  },
+  "GMF_revision_rmse_ratio": {
+    "value": 0.8855,
+    "unit": "model RMSE / benchmark RMSE",
+    "note": "descriptive: GMF; n=51, 2022-03–2026-07"
+  },
+  "GMF_revision_dm_p": {
+    "value": 0.0283,
+    "unit": "one-sided p-value",
+    "note": "Diebold–Mariano, HLN correction"
+  },
+  "GMF_rev_sd": {
+    "value": 0.3071,
+    "unit": "pp of monthly growth",
+    "note": "standard deviation of the 3-release revision"
+  },
+  "GMF_rev_corr_rail": {
+    "value": 0.5851,
+    "unit": "r",
+    "note": "in-sample correlation of revision with rail growth, n=65"
+  },
+  "G325_revision_rmse_ratio": {
+    "value": 0.9928,
+    "unit": "model RMSE / benchmark RMSE",
+    "note": "descriptive: G325; n=51, 2022-03–2026-07"
+  },
+  "G325_revision_dm_p": {
+    "value": 0.381,
+    "unit": "one-sided p-value",
+    "note": "Diebold–Mariano, HLN correction"
+  },
+  "G325_rev_sd": {
+    "value": 0.8095,
+    "unit": "pp of monthly growth",
+    "note": "standard deviation of the 3-release revision"
+  },
+  "G325_rev_corr_rail": {
+    "value": 0.3209,
+    "unit": "r",
+    "note": "in-sample correlation of revision with rail growth, n=65"
+  },
+  "G331_revision_rmse_ratio": {
+    "value": 1.0061,
+    "unit": "model RMSE / benchmark RMSE",
+    "note": "descriptive: G331; n=51, 2022-03–2026-07"
+  },
+  "G331_revision_dm_p": {
+    "value": 0.759,
+    "unit": "one-sided p-value",
+    "note": "Diebold–Mariano, HLN correction"
+  },
+  "G331_rev_sd": {
+    "value": 1.4262,
+    "unit": "pp of monthly growth",
+    "note": "standard deviation of the 3-release revision"
+  },
+  "G331_rev_corr_rail": {
+    "value": -0.0124,
+    "unit": "r",
+    "note": "in-sample correlation of revision with rail growth, n=65"
+  },
+  "G324_revision_rmse_ratio": {
+    "value": 0.9666,
+    "unit": "model RMSE / benchmark RMSE",
+    "note": "descriptive: G324; n=51, 2022-03–2026-07"
+  },
+  "G324_revision_dm_p": {
+    "value": 0.3318,
+    "unit": "one-sided p-value",
+    "note": "Diebold–Mariano, HLN correction"
+  },
+  "G324_rev_sd": {
+    "value": 1.6299,
+    "unit": "pp of monthly growth",
+    "note": "standard deviation of the 3-release revision"
+  },
+  "G324_rev_corr_rail": {
+    "value": 0.4873,
+    "unit": "r",
+    "note": "in-sample correlation of revision with rail growth, n=65"
+  },
+  "G327_revision_rmse_ratio": {
+    "value": 0.9061,
+    "unit": "model RMSE / benchmark RMSE",
+    "note": "descriptive: G327; n=51, 2022-03–2026-07"
+  },
+  "G327_revision_dm_p": {
+    "value": 0.0673,
+    "unit": "one-sided p-value",
+    "note": "Diebold–Mariano, HLN correction"
+  },
+  "G327_rev_sd": {
+    "value": 0.9535,
+    "unit": "pp of monthly growth",
+    "note": "standard deviation of the 3-release revision"
+  },
+  "G327_rev_corr_rail": {
+    "value": 0.3731,
+    "unit": "r",
+    "note": "in-sample correlation of revision with rail growth, n=65"
+  },
+  "_meta": {
+    "value": {
+      "notebook": "us_weekly_activity_tracker.ipynb",
+      "run_utc": "2026-11-30T17:27:10+00:00",
+      "inputs": {
+        "NOTEBOOK_NAME": "us_weekly_activity_tracker.ipynb",
+        "TARGETS": {
+          "B50001": "Total industrial production",
+          "GMF": "Manufacturing (NAICS)"
+        },
+        "SECTORS": {
+          "G325": [
+            "Chemicals"
+          ],
+          "G331": [
+            "Metals"
+          ],
+          "G324": [
+            "Petroleum Products"
+          ],
+          "G327": [
+            "Stone, Clay and Glass Products"
+          ]
+        },
+        "VINTAGES_FROM": "2020-12-01",
+        "VINTAGES_TO": "2026-11-30",
+        "HISTORY_FROM": "2017-06",
+        "EST_EXCLUDE": [
+          "2020-03",
+          "2021-06"
+        ],
+        "EVAL_START": "2022-01",
+        "REVISION_LAG": 3,
+        "STB_URL": "https://www.stb.gov/wp-content/uploads/files/rsir/All%20Class%201%20Railroads/EP724%20Consolidated%20Data%20through%202026-11-25.xlsx",
+        "RAIL_PANEL": [
+          "BNSF",
+          "CN",
+          "CSX",
+          "NS",
+          "UP"
+        ],
+        "INTERMODAL": [
+          "Containers",
+          "Trailers"
+        ],
+        "EXCLUDED_FROM_MERCHANDISE": [
+          "Containers",
+          "Trailers",
+          "Coal",
+          "Grain",
+          "Farm Products except Grain"
+        ],
+        "OUTLIER_LOG_DEV": 1.0,
+        "EARLY_DAYS": 14,
+        "EIA_REFINERY_URL": "https://www.eia.gov/dnav/pet/hist_xls/WPULEUS3w.xls",
+        "WEI_URL": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WEI"
+      }
+    },
+    "unit": null,
+    "note": null
+  }
+}
