@@ -1,0 +1,173 @@
+{
+  "folder": "2026-12-03-eo-vendor-revenue-mix",
+  "started_at": "2026-12-01T00:25:10+00:00",
+  "executed_by": "anefelo/factory writer run",
+  "run_url": "https://github.com/anefelo/factory/actions/runs/46542215194",
+  "runner": {
+    "python": "3.14.4",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
+  },
+  "notebook": "eo_vendor_revenue_mix.ipynb",
+  "duration_s": 4.1,
+  "nbconvert_returncode": 0,
+  "status": "ok",
+  "finished_at": "2026-12-01T00:25:14+00:00",
+  "files": [
+    "eo_vendor_revenue_mix.ipynb",
+    "figures/fig1_planet_revenue_by_customer_type.png",
+    "figures/fig2_commercial_share_planet_vs_blacksky.png",
+    "results/summary.json"
+  ],
+  "summary": {
+    "meta": {
+      "notebook": "eo_vendor_revenue_mix.ipynb",
+      "generated_utc": "2026-12-01T00:25:13+00:00",
+      "inputs": {
+        "planet_window": [
+          "Q1 FY2025",
+          "Q2 FY2027"
+        ],
+        "units": "USD thousands (as reported)",
+        "share_decimals": 1
+      },
+      "source": "Planet Labs PBC and BlackSky Technology Inc. Forms 10-Q and 10-K, SEC EDGAR (public record)"
+    },
+    "values": {
+      "planet_fy2025_civil_di_definition_drift": {
+        "value": 0.683,
+        "unit": "USD millions",
+        "note": "Q1-Q3 FY2025 quarterly comparatives (from three later 10-Qs) sum to Civil 53780 and D&I 87836 USD thousands; the nine-month comparative in the Q3 FY2026 10-Q says Civil 54463 and D&I 87153. Commercial and total agree, so this amount moved between Civil and D&I across filings. Because Q4 FY2025 is derived from the nine-month figure, the four FY2025 quarters in this table sum to the 10-K annual totals for commercial and total but not for Civil and D&I individually. Small relative to D&I quarterly revenue; it does not change any conclusion."
+      },
+      "planet_6m_fy2027_civil_di_rounding_gap": {
+        "value": 1,
+        "unit": "USD thousands",
+        "note": "Q1 FY2027 + Q2 FY2027 quarterly figures vs the six-month column of the Q2 FY2027 10-Q; Civil and D&I differ by this amount in opposite directions, commercial and total agree."
+      },
+      "planet_di_share_q1_fy2025": {
+        "value": 49.0,
+        "unit": "% of total revenue",
+        "note": "Planet Defense & Intelligence revenue / total revenue, Q1 FY2025 (3 months to 2024-04-30)."
+      },
+      "planet_commercial_share_q1_fy2025": {
+        "value": 21.1,
+        "unit": "% of total revenue",
+        "note": "Planet Commercial customer-type revenue / total revenue, Q1 FY2025."
+      },
+      "planet_civil_share_q1_fy2025": {
+        "value": 29.9,
+        "unit": "% of total revenue",
+        "note": "Planet Civil Government revenue / total revenue, Q1 FY2025."
+      },
+      "planet_di_share_q2_fy2027": {
+        "value": 69.8,
+        "unit": "% of total revenue",
+        "note": "Planet Defense & Intelligence revenue / total revenue, Q2 FY2027 (3 months to 2026-07-31)."
+      },
+      "planet_commercial_share_q2_fy2027": {
+        "value": 15.1,
+        "unit": "% of total revenue",
+        "note": "Planet Commercial customer-type revenue / total revenue, Q2 FY2027."
+      },
+      "planet_civil_share_q2_fy2027": {
+        "value": 15.1,
+        "unit": "% of total revenue",
+        "note": "Planet Civil Government revenue / total revenue, Q2 FY2027."
+      },
+      "planet_di_yoy_growth_q2_fy2027": {
+        "value": 93.3,
+        "unit": "% year on year",
+        "note": "Planet D&I revenue, three months to 2026-07-31 vs three months to 2025-07-31 (80,995 vs 41,909 USD thousands)."
+      },
+      "planet_commercial_yoy_growth_q2_fy2027": {
+        "value": 16.7,
+        "unit": "% year on year",
+        "note": "Planet Commercial revenue, three months to 2026-07-31 vs 2025-07-31."
+      },
+      "planet_commercial_yoy_growth_q1_fy2027": {
+        "value": 24.4,
+        "unit": "% year on year",
+        "note": "Planet Commercial revenue, three months to 2026-04-30 vs 2025-04-30."
+      },
+      "planet_first_quarter_di_above_50pct": {
+        "value": "Q1 FY2026",
+        "unit": null,
+        "note": "First quarter in the window where D&I exceeds half of Planet revenue; D&I is above 50% in 6 of 10 quarters (Q1 FY2026, Q2 FY2026, Q3 FY2026, Q4 FY2026, Q1 FY2027, Q2 FY2027)."
+      },
+      "planet_commercial_revenue_fy2024": {
+        "value": 65.5,
+        "unit": "USD millions",
+        "note": "Planet Commercial customer-type revenue, fiscal year FY2024 (10-K FY2026)."
+      },
+      "planet_di_share_fy2024": {
+        "value": 42.8,
+        "unit": "% of total revenue",
+        "note": "Planet D&I revenue / total revenue, fiscal year FY2024 (10-K FY2026)."
+      },
+      "planet_commercial_revenue_fy2025": {
+        "value": 56.2,
+        "unit": "USD millions",
+        "note": "Planet Commercial customer-type revenue, fiscal year FY2025 (10-K FY2026)."
+      },
+      "planet_di_share_fy2025": {
+        "value": 47.6,
+        "unit": "% of total revenue",
+        "note": "Planet D&I revenue / total revenue, fiscal year FY2025 (10-K FY2026)."
+      },
+      "planet_commercial_revenue_fy2026": {
+        "value": 55.6,
+        "unit": "USD millions",
+        "note": "Planet Commercial customer-type revenue, fiscal year FY2026 (10-K FY2026)."
+      },
+      "planet_di_share_fy2026": {
+        "value": 58.6,
+        "unit": "% of total revenue",
+        "note": "Planet D&I revenue / total revenue, fiscal year FY2026 (10-K FY2026)."
+      },
+      "planet_di_revenue_fy2024": {
+        "value": 94.6,
+        "unit": "USD millions",
+        "note": "Planet Defense & Intelligence revenue, fiscal year FY2024 (10-K FY2026)."
+      },
+      "planet_di_revenue_fy2026": {
+        "value": 180.2,
+        "unit": "USD millions",
+        "note": "Planet Defense & Intelligence revenue, fiscal year FY2026 (10-K FY2026)."
+      },
+      "planet_commercial_revenue_ttm_to_q2_fy2027": {
+        "value": 61.4,
+        "unit": "USD millions",
+        "note": "Planet Commercial revenue, trailing four quarters Q3 FY2026 to Q2 FY2027 (Aug 2025 to Jul 2026); Q4 FY2026 is derived (10-K minus 9M)."
+      },
+      "planet_commercial_share_ttm_to_q2_fy2027": {
+        "value": 16.2,
+        "unit": "% of total revenue",
+        "note": "Planet Commercial share of revenue, trailing four quarters to Q2 FY2027."
+      },
+      "planet_point_in_time_share_q2_fy2027": {
+        "value": 12.1,
+        "unit": "% of total revenue",
+        "note": "Point-in-time revenue / total, three months to 2026-07-31 (14,075 of 116,052 USD thousands; prior year 830 of 73,386). The 10-Q says this partly reflects delivery of satellite hardware. The filing does not split it by customer type. In the same quarter three customers accounted for 17%, 11% and 10% of revenue."
+      },
+      "blacksky_commercial_share_fy2025": {
+        "value": 2.6,
+        "unit": "% of total revenue",
+        "note": "BlackSky 'Commercial and other' revenue / total revenue, FY2025 (10-K FY2025, 0001753539-26-000032). BlackSky's other categories are US federal government and international governments, so only the commercial share is comparable with Planet."
+      },
+      "blacksky_commercial_share_q3_2026": {
+        "value": 1.2,
+        "unit": "% of total revenue",
+        "note": "BlackSky 'Commercial and other' revenue / total revenue, Q3 2026 (10-Q Q3 2026, 0001753539-26-000161). BlackSky's other categories are US federal government and international governments, so only the commercial share is comparable with Planet."
+      },
+      "blacksky_commercial_share_9m_2026": {
+        "value": 1.7,
+        "unit": "% of total revenue",
+        "note": "BlackSky 'Commercial and other' revenue / total revenue, 9M 2026 (10-Q Q3 2026, 0001753539-26-000161). BlackSky's other categories are US federal government and international governments, so only the commercial share is comparable with Planet."
+      },
+      "blacksky_commercial_share_9m_2025": {
+        "value": 3.0,
+        "unit": "% of total revenue",
+        "note": "BlackSky 'Commercial and other' share, nine months to 2025-09-30 (comparative column of the Q3 2026 10-Q); like-for-like with 9M 2026."
+      }
+    }
+  }
+}
