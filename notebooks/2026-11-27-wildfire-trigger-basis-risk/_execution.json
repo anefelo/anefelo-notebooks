@@ -1,0 +1,602 @@
+{
+  "folder": "2026-11-27-wildfire-trigger-basis-risk",
+  "started_at": "2026-12-02T09:03:18+00:00",
+  "executed_by": "anefelo/factory writer run",
+  "run_url": "https://github.com/anefelo/factory/actions/runs/46844154037",
+  "runner": {
+    "python": "3.14.4",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43"
+  },
+  "notebook": "wildfire_trigger_basis_risk.ipynb",
+  "duration_s": 86.2,
+  "nbconvert_returncode": 0,
+  "status": "ok",
+  "finished_at": "2026-12-02T09:04:44+00:00",
+  "files": [
+    "figures/fig1_area_ratio_vs_fire_size.png",
+    "figures/fig2_miss_rate_by_size_class.png",
+    "results/summary.json",
+    "wildfire_trigger_basis_risk.ipynb"
+  ],
+  "summary": {
+    "meta": {
+      "notebook": "wildfire_trigger_basis_risk.ipynb",
+      "generated_utc": "2026-12-02T09:04:44+00:00",
+      "inputs": {
+        "year": 2021,
+        "min_ha": 40.5,
+        "thresholds_ha": [
+          100,
+          1000,
+          5000
+        ],
+        "pre_days": 5,
+        "post_days": 10,
+        "fallback_days": 60,
+        "buffer_m": 500,
+        "n_boot": 2000,
+        "seed": 42
+      }
+    },
+    "values": {
+      "n_fires": {
+        "value": 103,
+        "unit": "fires",
+        "note": "CAL FIRE perimeters, 2021, >= 40.5 ha, with alarm date"
+      },
+      "period": {
+        "value": "2021-01-01 to 2021-12-31",
+        "unit": null,
+        "note": "fires by perimeter year"
+      },
+      "n_fires_containment_date_missing": {
+        "value": 0,
+        "unit": "fires",
+        "note": "burn-date window fallback of 60 days used"
+      },
+      "reference_area_total": {
+        "value": 1028439.8387442629,
+        "unit": "ha",
+        "note": "sum of perimeter areas (EPSG:3310)"
+      },
+      "product_area_total_in_perimeters": {
+        "value": 888493.7145343795,
+        "unit": "ha",
+        "note": "MCD64A1 burned pixels in window inside perimeters"
+      },
+      "product_to_reference_area_total": {
+        "value": 0.8639238592888824,
+        "unit": "ratio",
+        "note": "all fires pooled"
+      },
+      "median_area_ratio_all": {
+        "value": 0.0,
+        "unit": "ratio",
+        "note": "median of product/reference area per fire"
+      },
+      "median_area_ratio_all_ci95": {
+        "value": [
+          0.0,
+          0.3286117490702237
+        ],
+        "unit": "ratio",
+        "note": "bootstrap over fires"
+      },
+      "n_fires_product_zero": {
+        "value": 56,
+        "unit": "fires",
+        "note": "no burned MCD64A1 pixel inside the perimeter in the window"
+      },
+      "T100ha_ref_pays": {
+        "value": 70,
+        "unit": "fires",
+        "note": "reference perimeter area >= threshold"
+      },
+      "T100ha_hit": {
+        "value": 40,
+        "unit": "fires",
+        "note": null
+      },
+      "T100ha_miss": {
+        "value": 30,
+        "unit": "fires",
+        "note": null
+      },
+      "T100ha_false_trigger": {
+        "value": 0,
+        "unit": "fires",
+        "note": null
+      },
+      "T100ha_both_no_pay": {
+        "value": 33,
+        "unit": "fires",
+        "note": null
+      },
+      "T100ha_miss_rate": {
+        "value": 0.42857142857142855,
+        "unit": "share of reference-pays fires",
+        "note": "omission at contract level"
+      },
+      "T100ha_miss_rate_ci95": {
+        "value": [
+          0.3088235294117647,
+          0.5454545454545454
+        ],
+        "unit": "share",
+        "note": "bootstrap over fires, 2,000 draws"
+      },
+      "T100ha_false_trigger_share_of_product_pays": {
+        "value": 0.0,
+        "unit": "share",
+        "note": "commission among product-pays"
+      },
+      "T100ha_buffered500m_ref_pays": {
+        "value": 70,
+        "unit": "fires",
+        "note": "reference perimeter area >= threshold"
+      },
+      "T100ha_buffered500m_hit": {
+        "value": 40,
+        "unit": "fires",
+        "note": null
+      },
+      "T100ha_buffered500m_miss": {
+        "value": 30,
+        "unit": "fires",
+        "note": null
+      },
+      "T100ha_buffered500m_false_trigger": {
+        "value": 0,
+        "unit": "fires",
+        "note": null
+      },
+      "T100ha_buffered500m_both_no_pay": {
+        "value": 33,
+        "unit": "fires",
+        "note": null
+      },
+      "T100ha_buffered500m_miss_rate": {
+        "value": 0.42857142857142855,
+        "unit": "share of reference-pays fires",
+        "note": "omission at contract level"
+      },
+      "T100ha_buffered500m_miss_rate_ci95": {
+        "value": [
+          0.3088235294117647,
+          0.5454545454545454
+        ],
+        "unit": "share",
+        "note": "bootstrap over fires, 2,000 draws"
+      },
+      "T100ha_buffered500m_false_trigger_share_of_product_pays": {
+        "value": 0.0,
+        "unit": "share",
+        "note": "commission among product-pays"
+      },
+      "T1000ha_ref_pays": {
+        "value": 24,
+        "unit": "fires",
+        "note": "reference perimeter area >= threshold"
+      },
+      "T1000ha_hit": {
+        "value": 21,
+        "unit": "fires",
+        "note": null
+      },
+      "T1000ha_miss": {
+        "value": 3,
+        "unit": "fires",
+        "note": null
+      },
+      "T1000ha_false_trigger": {
+        "value": 0,
+        "unit": "fires",
+        "note": null
+      },
+      "T1000ha_both_no_pay": {
+        "value": 79,
+        "unit": "fires",
+        "note": null
+      },
+      "T1000ha_miss_rate": {
+        "value": 0.125,
+        "unit": "share of reference-pays fires",
+        "note": "omission at contract level"
+      },
+      "T1000ha_miss_rate_ci95": {
+        "value": [
+          0.0,
+          0.2692307692307692
+        ],
+        "unit": "share",
+        "note": "bootstrap over fires, 2,000 draws"
+      },
+      "T1000ha_false_trigger_share_of_product_pays": {
+        "value": 0.0,
+        "unit": "share",
+        "note": "commission among product-pays"
+      },
+      "T1000ha_buffered500m_ref_pays": {
+        "value": 24,
+        "unit": "fires",
+        "note": "reference perimeter area >= threshold"
+      },
+      "T1000ha_buffered500m_hit": {
+        "value": 22,
+        "unit": "fires",
+        "note": null
+      },
+      "T1000ha_buffered500m_miss": {
+        "value": 2,
+        "unit": "fires",
+        "note": null
+      },
+      "T1000ha_buffered500m_false_trigger": {
+        "value": 0,
+        "unit": "fires",
+        "note": null
+      },
+      "T1000ha_buffered500m_both_no_pay": {
+        "value": 79,
+        "unit": "fires",
+        "note": null
+      },
+      "T1000ha_buffered500m_miss_rate": {
+        "value": 0.08333333333333333,
+        "unit": "share of reference-pays fires",
+        "note": "omission at contract level"
+      },
+      "T1000ha_buffered500m_miss_rate_ci95": {
+        "value": [
+          0.0,
+          0.20833333333333334
+        ],
+        "unit": "share",
+        "note": "bootstrap over fires, 2,000 draws"
+      },
+      "T1000ha_buffered500m_false_trigger_share_of_product_pays": {
+        "value": 0.0,
+        "unit": "share",
+        "note": "commission among product-pays"
+      },
+      "T5000ha_ref_pays": {
+        "value": 15,
+        "unit": "fires",
+        "note": "reference perimeter area >= threshold"
+      },
+      "T5000ha_hit": {
+        "value": 14,
+        "unit": "fires",
+        "note": null
+      },
+      "T5000ha_miss": {
+        "value": 1,
+        "unit": "fires",
+        "note": null
+      },
+      "T5000ha_false_trigger": {
+        "value": 0,
+        "unit": "fires",
+        "note": null
+      },
+      "T5000ha_both_no_pay": {
+        "value": 88,
+        "unit": "fires",
+        "note": null
+      },
+      "T5000ha_miss_rate": {
+        "value": 0.06666666666666667,
+        "unit": "share of reference-pays fires",
+        "note": "omission at contract level"
+      },
+      "T5000ha_miss_rate_ci95": {
+        "value": [
+          0.0,
+          0.2222222222222222
+        ],
+        "unit": "share",
+        "note": "bootstrap over fires, 2,000 draws"
+      },
+      "T5000ha_false_trigger_share_of_product_pays": {
+        "value": 0.0,
+        "unit": "share",
+        "note": "commission among product-pays"
+      },
+      "T5000ha_buffered500m_ref_pays": {
+        "value": 15,
+        "unit": "fires",
+        "note": "reference perimeter area >= threshold"
+      },
+      "T5000ha_buffered500m_hit": {
+        "value": 14,
+        "unit": "fires",
+        "note": null
+      },
+      "T5000ha_buffered500m_miss": {
+        "value": 1,
+        "unit": "fires",
+        "note": null
+      },
+      "T5000ha_buffered500m_false_trigger": {
+        "value": 0,
+        "unit": "fires",
+        "note": null
+      },
+      "T5000ha_buffered500m_both_no_pay": {
+        "value": 88,
+        "unit": "fires",
+        "note": null
+      },
+      "T5000ha_buffered500m_miss_rate": {
+        "value": 0.06666666666666667,
+        "unit": "share of reference-pays fires",
+        "note": "omission at contract level"
+      },
+      "T5000ha_buffered500m_miss_rate_ci95": {
+        "value": [
+          0.0,
+          0.2222222222222222
+        ],
+        "unit": "share",
+        "note": "bootstrap over fires, 2,000 draws"
+      },
+      "T5000ha_buffered500m_false_trigger_share_of_product_pays": {
+        "value": 0.0,
+        "unit": "share",
+        "note": "commission among product-pays"
+      },
+      "size_40-100_n_fires": {
+        "value": 33,
+        "unit": "fires",
+        "note": null
+      },
+      "size_40-100_median_area_ratio": {
+        "value": 0.0,
+        "unit": "ratio",
+        "note": "product/reference area"
+      },
+      "size_40-100_median_area_ratio_ci95": {
+        "value": [
+          0.0,
+          0.0
+        ],
+        "unit": "ratio",
+        "note": "bootstrap over fires"
+      },
+      "size_40-100_median_area_ratio_buffered500m": {
+        "value": 0.0,
+        "unit": "ratio",
+        "note": null
+      },
+      "size_40-100_n_product_zero": {
+        "value": 33,
+        "unit": "fires",
+        "note": null
+      },
+      "size_40-100_T100_ref_pays": {
+        "value": 0,
+        "unit": "fires",
+        "note": null
+      },
+      "size_40-100_T100_miss_rate": {
+        "value": null,
+        "unit": "share of reference-pays fires",
+        "note": null
+      },
+      "size_40-100_T100_miss_rate_ci95": {
+        "value": null,
+        "unit": "share",
+        "note": null
+      },
+      "size_40-100_T100_false_trigger_rate": {
+        "value": 0.0,
+        "unit": "share of all fires in class",
+        "note": "reference below 100 ha but product at or above"
+      },
+      "size_100-500_n_fires": {
+        "value": 39,
+        "unit": "fires",
+        "note": null
+      },
+      "size_100-500_median_area_ratio": {
+        "value": 0.0,
+        "unit": "ratio",
+        "note": "product/reference area"
+      },
+      "size_100-500_median_area_ratio_ci95": {
+        "value": [
+          0.0,
+          0.11649019937969793
+        ],
+        "unit": "ratio",
+        "note": "bootstrap over fires"
+      },
+      "size_100-500_median_area_ratio_buffered500m": {
+        "value": 0.0,
+        "unit": "ratio",
+        "note": null
+      },
+      "size_100-500_n_product_zero": {
+        "value": 22,
+        "unit": "fires",
+        "note": null
+      },
+      "size_100-500_T100_ref_pays": {
+        "value": 39,
+        "unit": "fires",
+        "note": null
+      },
+      "size_100-500_T100_miss_rate": {
+        "value": 0.7435897435897436,
+        "unit": "share of reference-pays fires",
+        "note": null
+      },
+      "size_100-500_T100_miss_rate_ci95": {
+        "value": [
+          0.6153846153846154,
+          0.8717948717948718
+        ],
+        "unit": "share",
+        "note": null
+      },
+      "size_100-500_T100_false_trigger_rate": {
+        "value": 0.0,
+        "unit": "share of all fires in class",
+        "note": "reference below 100 ha but product at or above"
+      },
+      "size_500-2,000_n_fires": {
+        "value": 11,
+        "unit": "fires",
+        "note": null
+      },
+      "size_500-2,000_median_area_ratio": {
+        "value": 0.7336750806027803,
+        "unit": "ratio",
+        "note": "product/reference area"
+      },
+      "size_500-2,000_median_area_ratio_ci95": {
+        "value": [
+          0.6098150989518077,
+          0.8101943242301056
+        ],
+        "unit": "ratio",
+        "note": "bootstrap over fires"
+      },
+      "size_500-2,000_median_area_ratio_buffered500m": {
+        "value": 0.7842733620236617,
+        "unit": "ratio",
+        "note": null
+      },
+      "size_500-2,000_n_product_zero": {
+        "value": 1,
+        "unit": "fires",
+        "note": null
+      },
+      "size_500-2,000_T100_ref_pays": {
+        "value": 11,
+        "unit": "fires",
+        "note": null
+      },
+      "size_500-2,000_T100_miss_rate": {
+        "value": 0.09090909090909091,
+        "unit": "share of reference-pays fires",
+        "note": null
+      },
+      "size_500-2,000_T100_miss_rate_ci95": {
+        "value": [
+          0.0,
+          0.2727272727272727
+        ],
+        "unit": "share",
+        "note": null
+      },
+      "size_500-2,000_T100_false_trigger_rate": {
+        "value": 0.0,
+        "unit": "share of all fires in class",
+        "note": "reference below 100 ha but product at or above"
+      },
+      "size_2,000-10,000_n_fires": {
+        "value": 7,
+        "unit": "fires",
+        "note": null
+      },
+      "size_2,000-10,000_median_area_ratio": {
+        "value": 0.8954831122566848,
+        "unit": "ratio",
+        "note": "product/reference area"
+      },
+      "size_2,000-10,000_median_area_ratio_ci95": {
+        "value": [
+          0.8459100922285859,
+          0.9489843300395833
+        ],
+        "unit": "ratio",
+        "note": "bootstrap over fires"
+      },
+      "size_2,000-10,000_median_area_ratio_buffered500m": {
+        "value": 0.9833832950548869,
+        "unit": "ratio",
+        "note": null
+      },
+      "size_2,000-10,000_n_product_zero": {
+        "value": 0,
+        "unit": "fires",
+        "note": null
+      },
+      "size_2,000-10,000_T100_ref_pays": {
+        "value": 7,
+        "unit": "fires",
+        "note": null
+      },
+      "size_2,000-10,000_T100_miss_rate": {
+        "value": 0.0,
+        "unit": "share of reference-pays fires",
+        "note": null
+      },
+      "size_2,000-10,000_T100_miss_rate_ci95": {
+        "value": [
+          0.0,
+          0.0
+        ],
+        "unit": "share",
+        "note": null
+      },
+      "size_2,000-10,000_T100_false_trigger_rate": {
+        "value": 0.0,
+        "unit": "share of all fires in class",
+        "note": "reference below 100 ha but product at or above"
+      },
+      "size_>10,000_n_fires": {
+        "value": 13,
+        "unit": "fires",
+        "note": null
+      },
+      "size_>10,000_median_area_ratio": {
+        "value": 0.8995527481510053,
+        "unit": "ratio",
+        "note": "product/reference area"
+      },
+      "size_>10,000_median_area_ratio_ci95": {
+        "value": [
+          0.7680868620879548,
+          0.920875531341408
+        ],
+        "unit": "ratio",
+        "note": "bootstrap over fires"
+      },
+      "size_>10,000_median_area_ratio_buffered500m": {
+        "value": 0.9219188817869796,
+        "unit": "ratio",
+        "note": null
+      },
+      "size_>10,000_n_product_zero": {
+        "value": 0,
+        "unit": "fires",
+        "note": null
+      },
+      "size_>10,000_T100_ref_pays": {
+        "value": 13,
+        "unit": "fires",
+        "note": null
+      },
+      "size_>10,000_T100_miss_rate": {
+        "value": 0.0,
+        "unit": "share of reference-pays fires",
+        "note": null
+      },
+      "size_>10,000_T100_miss_rate_ci95": {
+        "value": [
+          0.0,
+          0.0
+        ],
+        "unit": "share",
+        "note": null
+      },
+      "size_>10,000_T100_false_trigger_rate": {
+        "value": 0.0,
+        "unit": "share of all fires in class",
+        "note": "reference below 100 ha but product at or above"
+      }
+    }
+  }
+}
