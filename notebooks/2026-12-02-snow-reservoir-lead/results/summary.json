@@ -1,0 +1,281 @@
+{
+  "meta": {
+    "notebook": "snow-reservoir-lead.ipynb",
+    "generated_utc": "2026-12-02T09:34:46+00:00",
+    "inputs": {
+      "region": "Valais",
+      "start": "2003-01-01",
+      "end": "2026-12-02",
+      "collection": "modis-10A2-061",
+      "asset": "Maximum_Snow_Extent",
+      "spring_snow": [
+        "03-01",
+        "04-30"
+      ],
+      "april_min_window": [
+        "03-15",
+        "05-15"
+      ],
+      "peak_window": [
+        "08-01",
+        "10-31"
+      ],
+      "n_boot": 5000,
+      "lags_weeks": [
+        0,
+        26
+      ]
+    },
+    "bfe_url_used": "https://www.uvek-gis.admin.ch/BFE/ogd/17/ogd17_fuellungsgrad_speicherseen.csv",
+    "credits": "NASA MODIS MOD10A2/MYD10A2 v6.1, NSIDC (snow, Terra+Aqua 8-day max, canton of Valais). Source: Swiss Federal Office of Energy SFOE (BFE), ogd17 (filling). Boundary: swisstopo via geoBoundaries."
+  },
+  "values": {
+    "region": {
+      "value": "Valais",
+      "unit": null,
+      "note": "canton of Valais (BFE: Wallis)"
+    },
+    "region_area_official_km2": {
+      "value": 5223.0,
+      "unit": "km2",
+      "note": "swisstopo polygon via geoBoundaries"
+    },
+    "region_area_modis_km2": {
+      "value": 5210.0,
+      "unit": "km2",
+      "note": "500 m pixels with centre inside the polygon"
+    },
+    "period_start": {
+      "value": "2003-01-01",
+      "unit": "date",
+      "note": "common analysis start (parameter)"
+    },
+    "modis_first_composite": {
+      "value": "2003-01-01",
+      "unit": "date",
+      "note": null
+    },
+    "modis_last_composite_end": {
+      "value": "2026-11-24",
+      "unit": "date",
+      "note": "latest MODIS composite available at run time"
+    },
+    "modis_n_composites": {
+      "value": 2231,
+      "unit": "count",
+      "note": "Terra + Aqua 8-day composites"
+    },
+    "bfe_first_week": {
+      "value": "2003-01-06",
+      "unit": "date",
+      "note": null
+    },
+    "bfe_latest_week": {
+      "value": "2026-09-28",
+      "unit": "date",
+      "note": "latest week in the BFE CSV at run time (Sunday 24:00)"
+    },
+    "bfe_latest_filling_pct": {
+      "value": 84.8,
+      "unit": "% of max storage",
+      "note": "Valais"
+    },
+    "bfe_latest_content_gwh": {
+      "value": 3453.0,
+      "unit": "GWh",
+      "note": "Valais"
+    },
+    "weeks_without_modis_composite": {
+      "value": 10,
+      "unit": "weeks",
+      "note": "of 1239 BFE weeks; treated as missing, not zero"
+    },
+    "n_seasons": {
+      "value": 24,
+      "unit": "seasons",
+      "note": "2003 to 2026"
+    },
+    "n_seasons_recent": {
+      "value": 11,
+      "unit": "seasons",
+      "note": "2016 onward"
+    },
+    "cloud_share_pct": {
+      "value": 7.99,
+      "unit": "% of canton pixels",
+      "note": "class 50 in the 8-day maximum composite, all composites"
+    },
+    "cloud_share_marapr_pct": {
+      "value": 9.72,
+      "unit": "% of canton pixels",
+      "note": "composites starting in March-April"
+    },
+    "cloud_share_by_sensor_pct": {
+      "value": {
+        "aqua": 10.35,
+        "terra": 5.44
+      },
+      "unit": "% of canton pixels",
+      "note": null
+    },
+    "nodata_share_pct": {
+      "value": 8.0,
+      "unit": "% of canton pixels",
+      "note": "cloud + missing/saturated/fill codes"
+    },
+    "mean_sca_pct_all": {
+      "value": 59.4,
+      "unit": "% of canton area",
+      "note": "mean over all composites"
+    },
+    "mean_sca_pct_marapr": {
+      "value": 74.5,
+      "unit": "% of canton area",
+      "note": "mean of the yearly Mar-Apr means"
+    },
+    "mean_sca_km2_marapr": {
+      "value": 3884.0,
+      "unit": "km2",
+      "note": null
+    },
+    "spring_sca_range_pct": {
+      "value": [
+        65.2,
+        83.3
+      ],
+      "unit": "% of canton area",
+      "note": "min year 2023, max year 2026"
+    },
+    "mean_filling_gain_pp": {
+      "value": 79.8,
+      "unit": "percentage points",
+      "note": "autumn peak minus spring minimum"
+    },
+    "mean_april_min_pct": {
+      "value": 10.1,
+      "unit": "% of max storage",
+      "note": null
+    },
+    "mean_peak_pct": {
+      "value": 89.9,
+      "unit": "% of max storage",
+      "note": null
+    },
+    "latest_season_peak_pct": {
+      "value": 85.4,
+      "unit": "% of max storage",
+      "note": "season 2026, peak 2026-09-14"
+    },
+    "r_springsca_vs_gain": {
+      "value": {
+        "r": 0.205,
+        "fisher_lo": -0.217,
+        "fisher_hi": 0.562,
+        "boot_lo": -0.283,
+        "boot_hi": 0.621,
+        "p_two_sided": 0.341,
+        "spearman": 0.176,
+        "spearman_lo": -0.297,
+        "spearman_hi": 0.57,
+        "n": 24
+      },
+      "unit": "correlation",
+      "note": "Pearson r with Fisher-z and bootstrap 95% CI; Spearman rho with bootstrap CI; PRIMARY test"
+    },
+    "r_springsca_vs_gain_recent": {
+      "value": {
+        "r": 0.349,
+        "fisher_lo": -0.317,
+        "fisher_hi": 0.785,
+        "boot_lo": -0.215,
+        "boot_hi": 0.819,
+        "p_two_sided": 0.302,
+        "spearman": 0.455,
+        "spearman_lo": -0.219,
+        "spearman_hi": 0.906,
+        "n": 11
+      },
+      "unit": "correlation",
+      "note": "Pearson r with Fisher-z and bootstrap 95% CI; Spearman rho with bootstrap CI; secondary"
+    },
+    "r_springsca_vs_peak_fill": {
+      "value": {
+        "r": -0.111,
+        "fisher_lo": -0.492,
+        "fisher_hi": 0.306,
+        "boot_lo": -0.474,
+        "boot_hi": 0.248,
+        "p_two_sided": 0.61,
+        "spearman": -0.217,
+        "spearman_lo": -0.603,
+        "spearman_hi": 0.22,
+        "n": 24
+      },
+      "unit": "correlation",
+      "note": "Pearson r with Fisher-z and bootstrap 95% CI; Spearman rho with bootstrap CI; secondary"
+    },
+    "r_springsca_vs_april_min_fill": {
+      "value": {
+        "r": -0.277,
+        "fisher_lo": -0.612,
+        "fisher_hi": 0.142,
+        "boot_lo": -0.664,
+        "boot_hi": 0.172,
+        "p_two_sided": 0.192,
+        "spearman": -0.117,
+        "spearman_lo": -0.552,
+        "spearman_hi": 0.406,
+        "n": 24
+      },
+      "unit": "correlation",
+      "note": "Pearson r with Fisher-z and bootstrap 95% CI; Spearman rho with bootstrap CI; secondary"
+    },
+    "loyo_skill_vs_mean": {
+      "value": -0.093,
+      "unit": "1 - MSE_model/MSE_mean",
+      "note": "leave-one-year-out, gain from spring SCA; >0 beats the average"
+    },
+    "loyo_skill_ci95": {
+      "value": [
+        -0.298,
+        0.078
+      ],
+      "unit": "1 - MSE_model/MSE_mean",
+      "note": "bootstrap over years"
+    },
+    "split_skill_vs_mean": {
+      "value": -0.107,
+      "unit": "1 - MSE_model/MSE_mean",
+      "note": "train 2003-2014, test 2015-2026, n_test=12"
+    },
+    "split_rmse_model_pp": {
+      "value": 9.03,
+      "unit": "percentage points",
+      "note": null
+    },
+    "split_rmse_mean_pp": {
+      "value": 8.59,
+      "unit": "percentage points",
+      "note": null
+    },
+    "lag_best_weeks": {
+      "value": 0,
+      "unit": "weeks",
+      "note": "lag with largest |r|, chosen after the fact, descriptive only"
+    },
+    "lag_best_r": {
+      "value": {
+        "r": 0.11,
+        "lo": -0.013,
+        "hi": 0.236
+      },
+      "unit": "correlation",
+      "note": "year-block bootstrap 95% CI"
+    },
+    "lag_n_with_ci_excluding_zero": {
+      "value": 2,
+      "unit": "lags of 27",
+      "note": "expect about 1 by chance at 95%, and neighbours are correlated"
+    }
+  }
+}
