@@ -1,0 +1,349 @@
+{
+  "meta": {
+    "notebook": "flood_layer_test.ipynb",
+    "generated_utc": "2026-12-05T14:53:13+00:00",
+    "inputs": {
+      "aoi": "Horta Sud (Valencia), EMSR773 AOI03",
+      "bbox": [
+        -0.59,
+        39.356,
+        -0.385,
+        39.5
+      ],
+      "n_sample": 500,
+      "shifts_m": [
+        50,
+        100,
+        250
+      ],
+      "n_draws": 20,
+      "thresholds_m": [
+        1.7,
+        0.5
+      ],
+      "seed": 42
+    }
+  },
+  "values": {
+    "count_class0": {
+      "value": 4,
+      "unit": "points",
+      "note": "Highly exposed (>=1.7 m), exact coordinates, RP100"
+    },
+    "share_class0": {
+      "value": 0.8,
+      "unit": "% of sample points",
+      "note": "Highly exposed (>=1.7 m), exact coordinates, RP100"
+    },
+    "count_class1": {
+      "value": 5,
+      "unit": "points",
+      "note": "Moderately exposed (0.5-1.7 m), exact coordinates, RP100"
+    },
+    "share_class1": {
+      "value": 1.0,
+      "unit": "% of sample points",
+      "note": "Moderately exposed (0.5-1.7 m), exact coordinates, RP100"
+    },
+    "count_class2": {
+      "value": 491,
+      "unit": "points",
+      "note": "Not significantly exposed (<0.5 m), exact coordinates, RP100"
+    },
+    "share_class2": {
+      "value": 98.2,
+      "unit": "% of sample points",
+      "note": "Not significantly exposed (<0.5 m), exact coordinates, RP100"
+    },
+    "n_points": {
+      "value": 500,
+      "unit": "points",
+      "note": "OSM building centroids (Overpass); seed 42"
+    },
+    "aoi_name": {
+      "value": "Horta Sud (Valencia), EMSR773 AOI03",
+      "unit": null,
+      "note": "Copernicus EMS EMSR773 AOI03"
+    },
+    "share_in_rp100_ge_0p5m": {
+      "value": 1.7999999999999998,
+      "unit": "% of sample points",
+      "note": "High + Moderate classes"
+    },
+    "share_observed_flooded": {
+      "value": 1.7999999999999998,
+      "unit": "% of sample points",
+      "note": "point inside observedEventA polygons (31 Oct 2024 imagery)"
+    },
+    "share_inside_image_footprint": {
+      "value": 100.0,
+      "unit": "% of sample points",
+      "note": "points not covered by the EMS image footprint cannot be judged observed-dry"
+    },
+    "n_observed_flooded": {
+      "value": 9,
+      "unit": "points",
+      "note": ""
+    },
+    "n_observed_flooded_rp100_lt_0p5m": {
+      "value": 8,
+      "unit": "points",
+      "note": "observed flooded but RP100 < 0.5 m (nodata = 0)"
+    },
+    "share_observed_flooded_but_rp100_lt_0p5m": {
+      "value": 88.88888888888889,
+      "unit": "% of observed-flooded points",
+      "note": "missed by the modelled layer"
+    },
+    "n_rp100_ge_0p5m_not_observed": {
+      "value": 8,
+      "unit": "points",
+      "note": "RP100 >= 0.5 m but outside observed extent (may be dry, or outside imagery)"
+    },
+    "n_observed_and_rp100_ge_0p5m": {
+      "value": 1,
+      "unit": "points",
+      "note": ""
+    },
+    "share_rp100_ge_0p5m_not_observed": {
+      "value": 88.88888888888889,
+      "unit": "% of points with RP100 >= 0.5 m",
+      "note": ""
+    },
+    "share_rp100_nodata_or_zero": {
+      "value": 97.39999999999999,
+      "unit": "% of sample points",
+      "note": "nodata treated as 0 m depth"
+    },
+    "observed_flooded_count_class0": {
+      "value": 1,
+      "unit": "points",
+      "note": "observed-flooded points by RP100 class: Highly exposed (>=1.7 m)"
+    },
+    "observed_flooded_count_class1": {
+      "value": 0,
+      "unit": "points",
+      "note": "observed-flooded points by RP100 class: Moderately exposed (0.5-1.7 m)"
+    },
+    "observed_flooded_count_class2": {
+      "value": 8,
+      "unit": "points",
+      "note": "observed-flooded points by RP100 class: Not significantly exposed (<0.5 m)"
+    },
+    "class_flip_share_50m": {
+      "value": 1.8099999999999998,
+      "unit": "% of sample points",
+      "note": "mean over 20 draws; sd 0.55 pp"
+    },
+    "class_flip_share_sd_50m": {
+      "value": 0.5530822723609933,
+      "unit": "percentage points",
+      "note": "sd over 20 draws"
+    },
+    "mean_count_ge_0p5m_shift_50m": {
+      "value": 10.8,
+      "unit": "points",
+      "note": "High+Moderate; exact = 9; sd 2.1"
+    },
+    "class_flip_share_100m": {
+      "value": 3.07,
+      "unit": "% of sample points",
+      "note": "mean over 20 draws; sd 0.57 pp"
+    },
+    "class_flip_share_sd_100m": {
+      "value": 0.5701754116059372,
+      "unit": "percentage points",
+      "note": "sd over 20 draws"
+    },
+    "mean_count_ge_0p5m_shift_100m": {
+      "value": 13.5,
+      "unit": "points",
+      "note": "High+Moderate; exact = 9; sd 2.4"
+    },
+    "class_flip_share_250m": {
+      "value": 5.05,
+      "unit": "% of sample points",
+      "note": "mean over 20 draws; sd 1.05 pp"
+    },
+    "class_flip_share_sd_250m": {
+      "value": 1.0504760825454336,
+      "unit": "percentage points",
+      "note": "sd over 20 draws"
+    },
+    "mean_count_ge_0p5m_shift_250m": {
+      "value": 20.9,
+      "unit": "points",
+      "note": "High+Moderate; exact = 9; sd 4.6"
+    },
+    "count_ge_0p5m_exact": {
+      "value": 9,
+      "unit": "points",
+      "note": "High+Moderate at exact coordinates"
+    },
+    "data_versions": {
+      "value": {
+        "rp100": "JRC European river flood hazard v3.1.1 (README updated 2026-03-05), RP100 depth, 3 arcsec",
+        "observed": "EMSR773 AOI03 DEL_PRODUCT v1, imagery 2024-10-31",
+        "osm_access_utc": "2026-12-05T14:53:11+00:00",
+        "rp100_access": "windowed /vsicurl/ read",
+        "date_run": "2026-12-05"
+      },
+      "unit": null,
+      "note": ""
+    },
+    "fig1_map_only_pixel_box_x0y0x1y1": {
+      "value": [
+        141,
+        165,
+        1285,
+        1221
+      ],
+      "unit": "pixels",
+      "note": "map-only region of fig1 PNG, PNG size 2112x1387"
+    },
+    "pop_n_buildings_all": {
+      "value": 64768,
+      "unit": "buildings",
+      "note": "all OSM building centroids inside the EMSR773 AOI03 polygon"
+    },
+    "pop_n_buildings_observed_flooded": {
+      "value": 1027,
+      "unit": "buildings",
+      "note": "inside observedEventA"
+    },
+    "pop_share_buildings_observed_flooded": {
+      "value": 1.5856595849802373,
+      "unit": "% of all buildings",
+      "note": ""
+    },
+    "pop_observed_flooded_count_rp100_ge_1p7m": {
+      "value": 34,
+      "unit": "buildings",
+      "note": "observed-flooded buildings by RP100 class"
+    },
+    "pop_observed_flooded_share_rp100_ge_1p7m": {
+      "value": 3.3106134371957157,
+      "unit": "% of observed-flooded buildings",
+      "note": ""
+    },
+    "pop_observed_flooded_count_rp100_0p5_to_1p7m": {
+      "value": 62,
+      "unit": "buildings",
+      "note": "observed-flooded buildings by RP100 class"
+    },
+    "pop_observed_flooded_share_rp100_0p5_to_1p7m": {
+      "value": 6.0370009737098345,
+      "unit": "% of observed-flooded buildings",
+      "note": ""
+    },
+    "pop_observed_flooded_count_rp100_lt_0p5m": {
+      "value": 931,
+      "unit": "buildings",
+      "note": "observed-flooded buildings by RP100 class (missed by the modelled layer)"
+    },
+    "pop_observed_flooded_share_rp100_lt_0p5m": {
+      "value": 90.65238558909445,
+      "unit": "% of observed-flooded buildings",
+      "note": ""
+    },
+    "pop_n_buildings_rp100_ge_0p5m": {
+      "value": 1139,
+      "unit": "buildings",
+      "note": "all buildings, RP100 >= 0.5 m"
+    },
+    "pop_share_buildings_rp100_ge_0p5m": {
+      "value": 1.758584486166008,
+      "unit": "% of all buildings",
+      "note": ""
+    },
+    "pop_n_rp100_ge_0p5m_not_observed": {
+      "value": 1043,
+      "unit": "buildings",
+      "note": ""
+    },
+    "pop_share_rp100_ge_0p5m_not_observed": {
+      "value": 91.57155399473223,
+      "unit": "% of buildings with RP100 >= 0.5 m",
+      "note": "outside observed extent: dry, or not analysed, or not detected"
+    },
+    "pop_aoi_area_km2": {
+      "value": 242.13153877386762,
+      "unit": "km2",
+      "note": "EMSR773 AOI03 polygon"
+    },
+    "pop_observed_extent_area_km2": {
+      "value": 24.07361344440898,
+      "unit": "km2",
+      "note": "union of observedEventA polygons (Flooded area + Flood trace)"
+    },
+    "pop_observed_extent_share_of_aoi": {
+      "value": 9.942369988773706,
+      "unit": "% of AOI area",
+      "note": ""
+    },
+    "pop_not_analysed_area_km2": {
+      "value": 9.046798527896634,
+      "unit": "km2",
+      "note": "imageFootprintA features with obj_type = Not Analysed (may overlap)"
+    },
+    "pop_n_buildings_in_not_analysed": {
+      "value": 1244,
+      "unit": "buildings",
+      "note": "no observed flood / no-flood call"
+    },
+    "pop_share_buildings_in_not_analysed": {
+      "value": 1.920701581027668,
+      "unit": "% of all buildings",
+      "note": ""
+    },
+    "pop_sample_share_in_not_analysed": {
+      "value": 1.6,
+      "unit": "% of the 500 sample points",
+      "note": "the earlier key share_inside_image_footprint counts Not Analysed polygons as footprint, so read it with this key"
+    },
+    "pop_buildings_per_km2_inside_observed": {
+      "value": 42.66081626555807,
+      "unit": "buildings per km2",
+      "note": ""
+    },
+    "pop_buildings_per_km2_outside_observed": {
+      "value": 292.31223723556576,
+      "unit": "buildings per km2",
+      "note": "a lower density inside than outside indicates the observed polygons avoid built-up areas"
+    },
+    "pop_layers_in_ems_product": {
+      "value": [
+        "areaOfInterestA",
+        "floodDepthA",
+        "imageFootprintA",
+        "observedEventA",
+        "source (xml)",
+        "summaryTable (xlsx)",
+        "Maps/map (pdf)",
+        "floodDepthA (shp, tif; not used)"
+      ],
+      "unit": null,
+      "note": "no built-up / urban mask layer; imageFootprintA has Not Analysed features"
+    },
+    "pop_jitter_n_points": {
+      "value": 500,
+      "unit": "buildings",
+      "note": "seeded sample of observed-flooded buildings used for the shift test"
+    },
+    "pop_class_flip_share_50m": {
+      "value": 7.200000000000001,
+      "unit": "% of observed-flooded buildings",
+      "note": "mean over 20 draws; sd 1.08 pp; exact class lt_0p5m share = 90.2%"
+    },
+    "pop_class_flip_share_100m": {
+      "value": 11.93,
+      "unit": "% of observed-flooded buildings",
+      "note": "mean over 20 draws; sd 0.94 pp; exact class lt_0p5m share = 90.2%"
+    },
+    "pop_class_flip_share_250m": {
+      "value": 15.190000000000001,
+      "unit": "% of observed-flooded buildings",
+      "note": "mean over 20 draws; sd 1.05 pp; exact class lt_0p5m share = 90.2%"
+    }
+  }
+}
