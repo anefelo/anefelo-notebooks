@@ -1,0 +1,436 @@
+{
+  "meta": {
+    "notebook": "insar-tailings-revisit.ipynb",
+    "generated_utc": "2026-12-06T14:03:50+00:00",
+    "inputs": {
+      "n_runs": 500,
+      "revisits_d": [
+        6,
+        9,
+        12,
+        18,
+        24,
+        36
+      ],
+      "t_fail_d": 240.0,
+      "sigma_mm": 3.0,
+      "v_alert_mm_per_d": 1.0,
+      "n_win": 4,
+      "wavelength_mm": 55.5,
+      "seed": 20261206,
+      "data": "synthetic, no real facility"
+    }
+  },
+  "values": {
+    "seed": {
+      "value": 20261206,
+      "unit": "integer",
+      "note": "random seed"
+    },
+    "n_runs": {
+      "value": 500,
+      "unit": "runs per revisit and scenario",
+      "note": null
+    },
+    "noise_sigma_mm": {
+      "value": 3.0,
+      "unit": "mm per acquisition (1 sigma LOS)",
+      "note": "assumed, synthetic"
+    },
+    "alert_threshold_mm_per_day": {
+      "value": 1.0,
+      "unit": "mm/day over last 4 acquisitions",
+      "note": null
+    },
+    "wrap_limit_mm_per_interval": {
+      "value": 13.875,
+      "unit": "mm LOS per interval",
+      "note": "quarter of 55.5 mm C-band wavelength"
+    },
+    "creep_median_lead_days_revisit6d": {
+      "value": 22.912785851529463,
+      "unit": "days before failure",
+      "note": "runs with no alert count as 0"
+    },
+    "creep_lead_q25_days_revisit6d": {
+      "value": 18.432620150225283,
+      "unit": "days before failure",
+      "note": null
+    },
+    "creep_lead_q75_days_revisit6d": {
+      "value": 32.280598096200194,
+      "unit": "days before failure",
+      "note": null
+    },
+    "creep_alert_share_revisit6d": {
+      "value": 1.0,
+      "unit": "fraction of runs (0-1)",
+      "note": "alert fired before failure"
+    },
+    "brittle_median_lead_days_revisit6d": {
+      "value": 0.0,
+      "unit": "days before failure",
+      "note": "runs with no alert count as 0"
+    },
+    "brittle_lead_q25_days_revisit6d": {
+      "value": 0.0,
+      "unit": "days before failure",
+      "note": null
+    },
+    "brittle_lead_q75_days_revisit6d": {
+      "value": 0.0,
+      "unit": "days before failure",
+      "note": null
+    },
+    "brittle_alert_share_revisit6d": {
+      "value": 0.024,
+      "unit": "fraction of runs (0-1)",
+      "note": "alert fired before failure"
+    },
+    "creep_median_lead_given_alert_days_revisit6d": {
+      "value": 22.912785851529463,
+      "unit": "days before failure",
+      "note": "only runs that alerted"
+    },
+    "creep_median_lead_days_revisit6d_sensitive_rule_0p5": {
+      "value": 188.17165703405882,
+      "unit": "days before failure",
+      "note": "threshold 0.5 mm/day; at 6 d much of this lead is noise-triggered (see false-alarm keys)"
+    },
+    "brittle_alert_share_revisit6d_sensitive_rule_0p5": {
+      "value": 0.59,
+      "unit": "fraction of runs (0-1)",
+      "note": "threshold 0.5 mm/day; includes noise-triggered false alerts"
+    },
+    "creep_wrap_before_alert_share_revisit6d": {
+      "value": 0.008,
+      "unit": "fraction of runs (0-1)",
+      "note": "a true inter-acquisition displacement above 13.9 mm occurred at or before the alert (or no alert)"
+    },
+    "wrap_limit_velocity_revisit6d": {
+      "value": 2.3125,
+      "unit": "mm/day",
+      "note": null
+    },
+    "wrap_limit_day_on_creep_curve_revisit6d": {
+      "value": 227.79661016949152,
+      "unit": "days from series start (failure at day 240)",
+      "note": null
+    },
+    "wrap_limit_days_before_failure_revisit6d": {
+      "value": 12.203389830508485,
+      "unit": "days before failure",
+      "note": null
+    },
+    "forecast_median_abs_error_days_at30d_revisit6d": {
+      "value": 23.23013089192051,
+      "unit": "days",
+      "note": "inverse-velocity forecast of failure date; usable forecasts only"
+    },
+    "forecast_median_error_days_at30d_revisit6d": {
+      "value": -9.620891752261969,
+      "unit": "days (positive = forecast late)",
+      "note": null
+    },
+    "forecast_share_usable_at30d_revisit6d": {
+      "value": 0.666,
+      "unit": "fraction of runs (0-1)",
+      "note": null
+    },
+    "forecast_median_abs_error_days_at15d_revisit6d": {
+      "value": 11.83162601750584,
+      "unit": "days",
+      "note": "inverse-velocity forecast of failure date; usable forecasts only"
+    },
+    "forecast_median_error_days_at15d_revisit6d": {
+      "value": 3.3291663942620744,
+      "unit": "days (positive = forecast late)",
+      "note": null
+    },
+    "forecast_share_usable_at15d_revisit6d": {
+      "value": 0.866,
+      "unit": "fraction of runs (0-1)",
+      "note": null
+    },
+    "false_alarm_share_stable_series_noise3mm_thr1p0_revisit6d": {
+      "value": 0.0,
+      "unit": "fraction of 240-day stable series (0-1)",
+      "note": "no failure in series"
+    },
+    "false_alarm_share_stable_series_noise3mm_thr0p5_revisit6d": {
+      "value": 0.586,
+      "unit": "fraction of 240-day stable series (0-1)",
+      "note": "no failure in series"
+    },
+    "false_alarm_share_stable_series_noise6mm_thr1p0_revisit6d": {
+      "value": 0.47,
+      "unit": "fraction of 240-day stable series (0-1)",
+      "note": "no failure in series"
+    },
+    "false_alarm_share_stable_series_noise6mm_thr0p5_revisit6d": {
+      "value": 0.998,
+      "unit": "fraction of 240-day stable series (0-1)",
+      "note": "no failure in series"
+    },
+    "creep_median_lead_days_revisit12d": {
+      "value": 9.912503015373574,
+      "unit": "days before failure",
+      "note": "runs with no alert count as 0"
+    },
+    "creep_lead_q25_days_revisit12d": {
+      "value": 6.429189653845981,
+      "unit": "days before failure",
+      "note": null
+    },
+    "creep_lead_q75_days_revisit12d": {
+      "value": 13.215186797206762,
+      "unit": "days before failure",
+      "note": null
+    },
+    "creep_alert_share_revisit12d": {
+      "value": 0.984,
+      "unit": "fraction of runs (0-1)",
+      "note": "alert fired before failure"
+    },
+    "brittle_median_lead_days_revisit12d": {
+      "value": 0.0,
+      "unit": "days before failure",
+      "note": "runs with no alert count as 0"
+    },
+    "brittle_lead_q25_days_revisit12d": {
+      "value": 0.0,
+      "unit": "days before failure",
+      "note": null
+    },
+    "brittle_lead_q75_days_revisit12d": {
+      "value": 0.0,
+      "unit": "days before failure",
+      "note": null
+    },
+    "brittle_alert_share_revisit12d": {
+      "value": 0.0,
+      "unit": "fraction of runs (0-1)",
+      "note": "alert fired before failure"
+    },
+    "creep_median_lead_given_alert_days_revisit12d": {
+      "value": 9.9852871592946,
+      "unit": "days before failure",
+      "note": "only runs that alerted"
+    },
+    "creep_median_lead_days_revisit12d_sensitive_rule_0p5": {
+      "value": 62.26322970232491,
+      "unit": "days before failure",
+      "note": "threshold 0.5 mm/day; at 6 d much of this lead is noise-triggered (see false-alarm keys)"
+    },
+    "brittle_alert_share_revisit12d_sensitive_rule_0p5": {
+      "value": 0.006,
+      "unit": "fraction of runs (0-1)",
+      "note": "threshold 0.5 mm/day; includes noise-triggered false alerts"
+    },
+    "creep_wrap_before_alert_share_revisit12d": {
+      "value": 0.966,
+      "unit": "fraction of runs (0-1)",
+      "note": "a true inter-acquisition displacement above 13.9 mm occurred at or before the alert (or no alert)"
+    },
+    "wrap_limit_velocity_revisit12d": {
+      "value": 1.15625,
+      "unit": "mm/day",
+      "note": null
+    },
+    "wrap_limit_day_on_creep_curve_revisit12d": {
+      "value": 214.4378698224852,
+      "unit": "days from series start (failure at day 240)",
+      "note": null
+    },
+    "wrap_limit_days_before_failure_revisit12d": {
+      "value": 25.562130177514803,
+      "unit": "days before failure",
+      "note": null
+    },
+    "forecast_median_abs_error_days_at30d_revisit12d": {
+      "value": 25.3897410975447,
+      "unit": "days",
+      "note": "inverse-velocity forecast of failure date; usable forecasts only"
+    },
+    "forecast_median_error_days_at30d_revisit12d": {
+      "value": 17.868898554489277,
+      "unit": "days (positive = forecast late)",
+      "note": null
+    },
+    "forecast_share_usable_at30d_revisit12d": {
+      "value": 0.872,
+      "unit": "fraction of runs (0-1)",
+      "note": null
+    },
+    "forecast_median_abs_error_days_at15d_revisit12d": {
+      "value": 21.976858641045084,
+      "unit": "days",
+      "note": "inverse-velocity forecast of failure date; usable forecasts only"
+    },
+    "forecast_median_error_days_at15d_revisit12d": {
+      "value": 21.976858641045084,
+      "unit": "days (positive = forecast late)",
+      "note": null
+    },
+    "forecast_share_usable_at15d_revisit12d": {
+      "value": 0.968,
+      "unit": "fraction of runs (0-1)",
+      "note": null
+    },
+    "false_alarm_share_stable_series_noise3mm_thr1p0_revisit12d": {
+      "value": 0.0,
+      "unit": "fraction of 240-day stable series (0-1)",
+      "note": "no failure in series"
+    },
+    "false_alarm_share_stable_series_noise3mm_thr0p5_revisit12d": {
+      "value": 0.0,
+      "unit": "fraction of 240-day stable series (0-1)",
+      "note": "no failure in series"
+    },
+    "false_alarm_share_stable_series_noise6mm_thr1p0_revisit12d": {
+      "value": 0.0,
+      "unit": "fraction of 240-day stable series (0-1)",
+      "note": "no failure in series"
+    },
+    "false_alarm_share_stable_series_noise6mm_thr0p5_revisit12d": {
+      "value": 0.28,
+      "unit": "fraction of 240-day stable series (0-1)",
+      "note": "no failure in series"
+    },
+    "creep_median_lead_days_revisit24d": {
+      "value": 0.0,
+      "unit": "days before failure",
+      "note": "runs with no alert count as 0"
+    },
+    "creep_lead_q25_days_revisit24d": {
+      "value": 0.0,
+      "unit": "days before failure",
+      "note": null
+    },
+    "creep_lead_q75_days_revisit24d": {
+      "value": 0.20615703914383232,
+      "unit": "days before failure",
+      "note": null
+    },
+    "creep_alert_share_revisit24d": {
+      "value": 0.262,
+      "unit": "fraction of runs (0-1)",
+      "note": "alert fired before failure"
+    },
+    "brittle_median_lead_days_revisit24d": {
+      "value": 0.0,
+      "unit": "days before failure",
+      "note": "runs with no alert count as 0"
+    },
+    "brittle_lead_q25_days_revisit24d": {
+      "value": 0.0,
+      "unit": "days before failure",
+      "note": null
+    },
+    "brittle_lead_q75_days_revisit24d": {
+      "value": 0.0,
+      "unit": "days before failure",
+      "note": null
+    },
+    "brittle_alert_share_revisit24d": {
+      "value": 0.0,
+      "unit": "fraction of runs (0-1)",
+      "note": "alert fired before failure"
+    },
+    "creep_median_lead_given_alert_days_revisit24d": {
+      "value": 2.6769323503124838,
+      "unit": "days before failure",
+      "note": "only runs that alerted"
+    },
+    "creep_median_lead_days_revisit24d_sensitive_rule_0p5": {
+      "value": 25.988859842493497,
+      "unit": "days before failure",
+      "note": "threshold 0.5 mm/day; at 6 d much of this lead is noise-triggered (see false-alarm keys)"
+    },
+    "brittle_alert_share_revisit24d_sensitive_rule_0p5": {
+      "value": 0.002,
+      "unit": "fraction of runs (0-1)",
+      "note": "threshold 0.5 mm/day; includes noise-triggered false alerts"
+    },
+    "creep_wrap_before_alert_share_revisit24d": {
+      "value": 1.0,
+      "unit": "fraction of runs (0-1)",
+      "note": "a true inter-acquisition displacement above 13.9 mm occurred at or before the alert (or no alert)"
+    },
+    "wrap_limit_velocity_revisit24d": {
+      "value": 0.578125,
+      "unit": "mm/day",
+      "note": null
+    },
+    "wrap_limit_day_on_creep_curve_revisit24d": {
+      "value": 183.52941176470588,
+      "unit": "days from series start (failure at day 240)",
+      "note": null
+    },
+    "wrap_limit_days_before_failure_revisit24d": {
+      "value": 56.470588235294116,
+      "unit": "days before failure",
+      "note": null
+    },
+    "forecast_median_abs_error_days_at30d_revisit24d": {
+      "value": 67.85810966346233,
+      "unit": "days",
+      "note": "inverse-velocity forecast of failure date; usable forecasts only"
+    },
+    "forecast_median_error_days_at30d_revisit24d": {
+      "value": 67.85810966346233,
+      "unit": "days (positive = forecast late)",
+      "note": null
+    },
+    "forecast_share_usable_at30d_revisit24d": {
+      "value": 0.968,
+      "unit": "fraction of runs (0-1)",
+      "note": null
+    },
+    "forecast_median_abs_error_days_at15d_revisit24d": {
+      "value": 51.243974041583925,
+      "unit": "days",
+      "note": "inverse-velocity forecast of failure date; usable forecasts only"
+    },
+    "forecast_median_error_days_at15d_revisit24d": {
+      "value": 51.243974041583925,
+      "unit": "days (positive = forecast late)",
+      "note": null
+    },
+    "forecast_share_usable_at15d_revisit24d": {
+      "value": 0.996,
+      "unit": "fraction of runs (0-1)",
+      "note": null
+    },
+    "false_alarm_share_stable_series_noise3mm_thr1p0_revisit24d": {
+      "value": 0.0,
+      "unit": "fraction of 240-day stable series (0-1)",
+      "note": "no failure in series"
+    },
+    "false_alarm_share_stable_series_noise3mm_thr0p5_revisit24d": {
+      "value": 0.0,
+      "unit": "fraction of 240-day stable series (0-1)",
+      "note": "no failure in series"
+    },
+    "false_alarm_share_stable_series_noise6mm_thr1p0_revisit24d": {
+      "value": 0.0,
+      "unit": "fraction of 240-day stable series (0-1)",
+      "note": "no failure in series"
+    },
+    "false_alarm_share_stable_series_noise6mm_thr0p5_revisit24d": {
+      "value": 0.0,
+      "unit": "fraction of 240-day stable series (0-1)",
+      "note": "no failure in series"
+    },
+    "brittle_step_mm": {
+      "value": 40.0,
+      "unit": "mm LOS",
+      "note": "assumed"
+    },
+    "brittle_step_hours": {
+      "value": 6.0,
+      "unit": "hours before failure",
+      "note": "assumed"
+    }
+  }
+}
