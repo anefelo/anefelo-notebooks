@@ -1,0 +1,397 @@
+{
+  "meta": {
+    "notebook": "forest_carbon_bounds.ipynb",
+    "generated_utc": "2026-12-13T19:43:22+00:00",
+    "inputs": {
+      "tile": "N00E010",
+      "year": 2020,
+      "comparison_year": 2015,
+      "carbon_fraction": 0.5,
+      "z90": 1.645,
+      "stride": 4,
+      "boxes": {
+        "A: dense closed forest": [
+          12.51,
+          -4.4,
+          12.6,
+          -4.31
+        ],
+        "B: lower-biomass forest": [
+          12.6,
+          -5.03,
+          12.69,
+          -4.94
+        ]
+      },
+      "bins_mg_ha": [
+        "0-100",
+        "100-200",
+        "200-300",
+        "300-400",
+        ">400"
+      ]
+    }
+  },
+  "values": {
+    "tile_west_lon": {
+      "value": 10.0,
+      "unit": "degrees E",
+      "note": null
+    },
+    "tile_east_lon": {
+      "value": 20.0,
+      "unit": "degrees E",
+      "note": null
+    },
+    "tile_south_lat": {
+      "value": -10.0,
+      "unit": "degrees N",
+      "note": null
+    },
+    "tile_north_lat": {
+      "value": 0.0,
+      "unit": "degrees N",
+      "note": null
+    },
+    "tile_pixel_size": {
+      "value": 0.0008888888888888889,
+      "unit": "degrees",
+      "note": "about 99 m at the equator"
+    },
+    "sample_pixels_total": {
+      "value": 7912969,
+      "unit": "pixels",
+      "note": "every 4th pixel in each direction"
+    },
+    "sample_forest_pixels": {
+      "value": 4586247,
+      "unit": "pixels",
+      "note": "AGB > 0"
+    },
+    "forest_share_of_sample": {
+      "value": 57.95861199506784,
+      "unit": "%",
+      "note": "pixels with AGB > 0"
+    },
+    "forest_share_above_250": {
+      "value": 25.44494441751611,
+      "unit": "% of forest pixels",
+      "note": "AGB > 250 Mg/ha"
+    },
+    "forest_share_above_400": {
+      "value": 2.631868715313414,
+      "unit": "% of forest pixels",
+      "note": "AGB > 400 Mg/ha"
+    },
+    "bin_0_100_pixels": {
+      "value": 1679234,
+      "unit": "pixels",
+      "note": "sampled forest pixels in bin (lower bound exclusive, upper inclusive)"
+    },
+    "bin_0_100_share": {
+      "value": 36.61455652083283,
+      "unit": "% of forest pixels",
+      "note": null
+    },
+    "bin_0_100_median_sd": {
+      "value": 23.0,
+      "unit": "Mg/ha",
+      "note": null
+    },
+    "bin_0_100_median_relative_sd": {
+      "value": 50.0,
+      "unit": "%",
+      "note": "SD / AGB per pixel"
+    },
+    "bin_100_200_pixels": {
+      "value": 1140350,
+      "unit": "pixels",
+      "note": "sampled forest pixels in bin (lower bound exclusive, upper inclusive)"
+    },
+    "bin_100_200_share": {
+      "value": 24.864557011430044,
+      "unit": "% of forest pixels",
+      "note": null
+    },
+    "bin_100_200_median_sd": {
+      "value": 74.0,
+      "unit": "Mg/ha",
+      "note": null
+    },
+    "bin_100_200_median_relative_sd": {
+      "value": 50.3184700012207,
+      "unit": "%",
+      "note": "SD / AGB per pixel"
+    },
+    "bin_200_300_pixels": {
+      "value": 1089847,
+      "unit": "pixels",
+      "note": "sampled forest pixels in bin (lower bound exclusive, upper inclusive)"
+    },
+    "bin_200_300_share": {
+      "value": 23.76337340749419,
+      "unit": "% of forest pixels",
+      "note": null
+    },
+    "bin_200_300_median_sd": {
+      "value": 115.0,
+      "unit": "Mg/ha",
+      "note": null
+    },
+    "bin_200_300_median_relative_sd": {
+      "value": 46.45669174194336,
+      "unit": "%",
+      "note": "SD / AGB per pixel"
+    },
+    "bin_300_400_pixels": {
+      "value": 556112,
+      "unit": "pixels",
+      "note": "sampled forest pixels in bin (lower bound exclusive, upper inclusive)"
+    },
+    "bin_300_400_share": {
+      "value": 12.125644344929524,
+      "unit": "% of forest pixels",
+      "note": null
+    },
+    "bin_300_400_median_sd": {
+      "value": 163.0,
+      "unit": "Mg/ha",
+      "note": null
+    },
+    "bin_300_400_median_relative_sd": {
+      "value": 47.477745056152344,
+      "unit": "%",
+      "note": "SD / AGB per pixel"
+    },
+    "bin_gt400_pixels": {
+      "value": 120704,
+      "unit": "pixels",
+      "note": "sampled forest pixels in bin (lower bound exclusive, upper inclusive)"
+    },
+    "bin_gt400_share": {
+      "value": 2.631868715313414,
+      "unit": "% of forest pixels",
+      "note": null
+    },
+    "bin_gt400_median_sd": {
+      "value": 204.0,
+      "unit": "Mg/ha",
+      "note": null
+    },
+    "bin_gt400_median_relative_sd": {
+      "value": 47.60869598388672,
+      "unit": "%",
+      "note": "SD / AGB per pixel"
+    },
+    "box_A_west": {
+      "value": 12.51,
+      "unit": "degrees",
+      "note": null
+    },
+    "box_A_south": {
+      "value": -4.4,
+      "unit": "degrees",
+      "note": null
+    },
+    "box_A_east": {
+      "value": 12.6,
+      "unit": "degrees",
+      "note": null
+    },
+    "box_A_north": {
+      "value": -4.31,
+      "unit": "degrees",
+      "note": null
+    },
+    "box_A_pixels": {
+      "value": 10201,
+      "unit": "pixels",
+      "note": null
+    },
+    "box_A_forest_share": {
+      "value": 99.97059111851779,
+      "unit": "% of box pixels",
+      "note": "AGB > 0"
+    },
+    "box_A_mean_agb": {
+      "value": 329.2404666209195,
+      "unit": "Mg/ha",
+      "note": null
+    },
+    "box_A_mean_sd": {
+      "value": 194.03774139790215,
+      "unit": "Mg/ha",
+      "note": null
+    },
+    "box_A_carbon_mean": {
+      "value": 164.62023331045975,
+      "unit": "t C/ha",
+      "note": "carbon fraction 0.5 (assumption)"
+    },
+    "box_A_ci90_halfwidth_correlated": {
+      "value": 319.19208459954905,
+      "unit": "Mg/ha",
+      "note": "1.645 x mean(SD)"
+    },
+    "box_A_ci90_halfwidth_independent": {
+      "value": 3.257454325952603,
+      "unit": "Mg/ha",
+      "note": "1.645 x sqrt(sum SD^2) / N"
+    },
+    "box_A_ci90_correlated_pct_of_mean": {
+      "value": 96.94801124403097,
+      "unit": "%",
+      "note": null
+    },
+    "box_A_ci90_independent_pct_of_mean": {
+      "value": 0.9893845551200627,
+      "unit": "%",
+      "note": null
+    },
+    "box_A_carbon_ci90_correlated_low": {
+      "value": 5.024191010685229,
+      "unit": "t C/ha",
+      "note": "claims at or above this and at or below the high value cannot be rejected"
+    },
+    "box_A_carbon_ci90_correlated_high": {
+      "value": 324.2162756102343,
+      "unit": "t C/ha",
+      "note": null
+    },
+    "box_A_carbon_ci90_independent_low": {
+      "value": 162.99150614748345,
+      "unit": "t C/ha",
+      "note": null
+    },
+    "box_A_carbon_ci90_independent_high": {
+      "value": 166.24896047343606,
+      "unit": "t C/ha",
+      "note": null
+    },
+    "box_A_mean_agb_2015": {
+      "value": 328.82256641505734,
+      "unit": "Mg/ha",
+      "note": null
+    },
+    "box_A_change_2015_to_2020": {
+      "value": 0.4179002058621677,
+      "unit": "Mg/ha",
+      "note": "2020 minus 2015 box mean"
+    },
+    "box_A_change_pct_of_correlated_halfwidth": {
+      "value": 0.13092436373742022,
+      "unit": "%",
+      "note": "|change| / 90% correlated half-width"
+    },
+    "box_A_change_over_independent_halfwidth": {
+      "value": 0.12829042683198877,
+      "unit": "ratio",
+      "note": "|change| / 90% independent half-width"
+    },
+    "box_B_west": {
+      "value": 12.6,
+      "unit": "degrees",
+      "note": null
+    },
+    "box_B_south": {
+      "value": -5.03,
+      "unit": "degrees",
+      "note": null
+    },
+    "box_B_east": {
+      "value": 12.69,
+      "unit": "degrees",
+      "note": null
+    },
+    "box_B_north": {
+      "value": -4.94,
+      "unit": "degrees",
+      "note": null
+    },
+    "box_B_pixels": {
+      "value": 10201,
+      "unit": "pixels",
+      "note": null
+    },
+    "box_B_forest_share": {
+      "value": 99.08832467405156,
+      "unit": "% of box pixels",
+      "note": "AGB > 0"
+    },
+    "box_B_mean_agb": {
+      "value": 156.49210861680228,
+      "unit": "Mg/ha",
+      "note": null
+    },
+    "box_B_mean_sd": {
+      "value": 82.51612587001274,
+      "unit": "Mg/ha",
+      "note": null
+    },
+    "box_B_carbon_mean": {
+      "value": 78.24605430840114,
+      "unit": "t C/ha",
+      "note": "carbon fraction 0.5 (assumption)"
+    },
+    "box_B_ci90_halfwidth_correlated": {
+      "value": 135.73902705617095,
+      "unit": "Mg/ha",
+      "note": "1.645 x mean(SD)"
+    },
+    "box_B_ci90_halfwidth_independent": {
+      "value": 1.5332660124051518,
+      "unit": "Mg/ha",
+      "note": "1.645 x sqrt(sum SD^2) / N"
+    },
+    "box_B_ci90_correlated_pct_of_mean": {
+      "value": 86.7385763128486,
+      "unit": "%",
+      "note": null
+    },
+    "box_B_ci90_independent_pct_of_mean": {
+      "value": 0.979772095831117,
+      "unit": "%",
+      "note": null
+    },
+    "box_B_carbon_ci90_correlated_low": {
+      "value": 10.376540780315665,
+      "unit": "t C/ha",
+      "note": "claims at or above this and at or below the high value cannot be rejected"
+    },
+    "box_B_carbon_ci90_correlated_high": {
+      "value": 146.1155678364866,
+      "unit": "t C/ha",
+      "note": null
+    },
+    "box_B_carbon_ci90_independent_low": {
+      "value": 77.47942130219856,
+      "unit": "t C/ha",
+      "note": null
+    },
+    "box_B_carbon_ci90_independent_high": {
+      "value": 79.01268731460372,
+      "unit": "t C/ha",
+      "note": null
+    },
+    "box_B_mean_agb_2015": {
+      "value": 139.29065777864915,
+      "unit": "Mg/ha",
+      "note": null
+    },
+    "box_B_change_2015_to_2020": {
+      "value": 17.201450838153136,
+      "unit": "Mg/ha",
+      "note": "2020 minus 2015 box mean"
+    },
+    "box_B_change_pct_of_correlated_halfwidth": {
+      "value": 12.672443004203135,
+      "unit": "%",
+      "note": "|change| / 90% correlated half-width"
+    },
+    "box_B_change_over_independent_halfwidth": {
+      "value": 11.218830065351899,
+      "unit": "ratio",
+      "note": "|change| / 90% independent half-width"
+    }
+  }
+}
