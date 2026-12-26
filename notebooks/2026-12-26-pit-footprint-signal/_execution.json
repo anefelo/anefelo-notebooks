@@ -1,0 +1,213 @@
+{
+  "folder": "2026-12-26-pit-footprint-signal",
+  "started_at": "2026-12-26T11:39:23+00:00",
+  "executed_by": "anefelo/factory writer run",
+  "run_url": "https://github.com/anefelo/factory/actions/runs/51940115062",
+  "runner": {
+    "python": "3.14.4",
+    "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43"
+  },
+  "notebook": "pit-footprint-signal.ipynb",
+  "duration_s": 151.1,
+  "nbconvert_returncode": 0,
+  "status": "ok",
+  "finished_at": "2026-12-26T11:41:54+00:00",
+  "files": [
+    "figures/fig1_footprint_series.png",
+    "figures/fig2_pit_chips.png",
+    "pit-footprint-signal.ipynb",
+    "results/summary.json"
+  ],
+  "summary": {
+    "meta": {
+      "notebook": "pit-footprint-signal.ipynb",
+      "site": "Mount Whaleback iron-ore pit, near Newman, Pilbara, Western Australia",
+      "generated_utc": "2026-12-26T11:41:53+00:00",
+      "inputs": {
+        "bbox": [
+          119.64,
+          -23.39,
+          119.688,
+          -23.345
+        ],
+        "first_q": "2019Q1",
+        "last_q": "2026Q3",
+        "res_m": 20,
+        "max_scenes": 6,
+        "ndvi_thresholds": [
+          0.02,
+          0.05,
+          0.08
+        ],
+        "min_aoi_clear": 0.9
+      }
+    },
+    "values": {
+      "aoi_area_ha": {
+        "value": 2560.2000000000003,
+        "unit": "ha",
+        "note": "Fixed analysis box, about 4.9 km x 5.0 km"
+      },
+      "quarters_total": {
+        "value": 31,
+        "unit": "count",
+        "note": "2019Q1 to 2026Q3"
+      },
+      "quarters_with_clear_scenes": {
+        "value": 31,
+        "unit": "count",
+        "note": null
+      },
+      "clear_scenes_total": {
+        "value": 186,
+        "unit": "scenes",
+        "note": "Scenes with >=90% valid pixels in the box, used in composites"
+      },
+      "clear_scenes_per_quarter_mean": {
+        "value": 6.0,
+        "unit": "scenes/quarter",
+        "note": "Capped at 6"
+      },
+      "clear_scenes_per_quarter_min": {
+        "value": 6,
+        "unit": "scenes/quarter",
+        "note": null
+      },
+      "footprint_primary_first_ha": {
+        "value": 2038.16,
+        "unit": "ha",
+        "note": "2019Q1, NDVI < 0.05"
+      },
+      "footprint_primary_last_ha": {
+        "value": 1533.24,
+        "unit": "ha",
+        "note": "2026Q3, NDVI < 0.05"
+      },
+      "footprint_primary_mean_ha": {
+        "value": 1659.9870967741936,
+        "unit": "ha",
+        "note": "Mean over all quarters"
+      },
+      "footprint_primary_min_ha": {
+        "value": 805.44,
+        "unit": "ha",
+        "note": "2025Q1"
+      },
+      "footprint_primary_max_ha": {
+        "value": 2038.16,
+        "unit": "ha",
+        "note": "2019Q1"
+      },
+      "qoq_mean_ha": {
+        "value": -16.83066666666667,
+        "unit": "ha/quarter",
+        "note": "Raw quarter-on-quarter change of the primary footprint"
+      },
+      "qoq_std_ha": {
+        "value": 318.5125617501509,
+        "unit": "ha/quarter",
+        "note": "Raw, sample standard deviation"
+      },
+      "qoq_negative_share_pct": {
+        "value": 40.0,
+        "unit": "%",
+        "note": "Share of quarter-on-quarter changes below zero; a pit should not shrink"
+      },
+      "qoq_abs_mean_ha": {
+        "value": 262.04133333333334,
+        "unit": "ha/quarter",
+        "note": null
+      },
+      "yoy_mean_ha": {
+        "value": -6.191111111111122,
+        "unit": "ha/year",
+        "note": "Same-quarter change year over year (seasonality cancels)"
+      },
+      "yoy_std_ha": {
+        "value": 369.75172315959145,
+        "unit": "ha/year",
+        "note": null
+      },
+      "yoy_negative_share_pct": {
+        "value": 51.85185185185185,
+        "unit": "%",
+        "note": null
+      },
+      "seasonal_swing_ha": {
+        "value": 359.34142857142865,
+        "unit": "ha",
+        "note": "Largest minus smallest quarter-of-year mean footprint"
+      },
+      "seasonal_swing_pct_of_mean": {
+        "value": 21.64724227493857,
+        "unit": "%",
+        "note": null
+      },
+      "deseason_qoq_std_ha": {
+        "value": 232.10374161168463,
+        "unit": "ha/quarter",
+        "note": "After removing the quarter-of-year mean"
+      },
+      "deseason_trend_ha_per_year": {
+        "value": -43.0305806451613,
+        "unit": "ha/year",
+        "note": "OLS slope of the deseasonalised footprint"
+      },
+      "deseason_trend_ci95_low_ha_per_year": {
+        "value": -77.78018013994584,
+        "unit": "ha/year",
+        "note": null
+      },
+      "deseason_trend_ci95_high_ha_per_year": {
+        "value": -8.28098115037676,
+        "unit": "ha/year",
+        "note": null
+      },
+      "trend_to_noise_ratio": {
+        "value": 0.04634843491359194,
+        "unit": "ratio",
+        "note": "|trend per quarter| / std of deseasonalised QoQ change"
+      },
+      "detectable_qoq_change_2sigma_ha": {
+        "value": 464.20748322336925,
+        "unit": "ha/quarter",
+        "note": "2 x std of deseasonalised QoQ change"
+      },
+      "threshold_low": {
+        "value": 0.02,
+        "unit": "NDVI",
+        "note": null
+      },
+      "threshold_primary": {
+        "value": 0.05,
+        "unit": "NDVI",
+        "note": null
+      },
+      "threshold_high": {
+        "value": 0.08,
+        "unit": "NDVI",
+        "note": null
+      },
+      "threshold_sensitivity_mean_pct": {
+        "value": 73.7423992035049,
+        "unit": "%",
+        "note": "(area at NDVI<0.08 minus area at NDVI<0.02) / area at NDVI<0.05, mean over quarters"
+      },
+      "area_ratio_high_over_low_mean": {
+        "value": 2.4545696168419497,
+        "unit": "ratio",
+        "note": null
+      },
+      "nodata_pct_max": {
+        "value": 0.0,
+        "unit": "%",
+        "note": "Pixels with no valid observation in a composite"
+      },
+      "verdict": {
+        "value": "Quarterly change is not distinguishable from noise; the multi-year trend is statistically non-zero but negative, which a pit cannot do, so it reflects index drift, not expansion.",
+        "unit": null,
+        "note": "Rule: quarterly signal needs |trend per quarter| > 2 x deseasonalised QoQ std; multi-year trend needs a 95% interval excluding zero"
+      }
+    }
+  }
+}
