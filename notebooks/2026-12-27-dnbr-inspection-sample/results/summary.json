@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "notebook": "dnbr-inspection-sample.ipynb",
+    "generated_utc": "2026-12-27T11:43:36+00:00",
+    "inputs": {
+      "bbox": [
+        26.0,
+        40.98,
+        26.25,
+        41.18
+      ],
+      "pre_id": "S2B_T35TMF_20230805T090233_L2A",
+      "post_id": "S2A_T35TMF_20230912T091843_L2A",
+      "collection": "sentinel-2-c1-l2a",
+      "block_px": 3,
+      "min_pre_nbr": 0.2,
+      "mortality_model": {
+        "A": -0.2,
+        "B": 1.0,
+        "C": 3.0,
+        "S_beta": [
+          2.0,
+          3.0
+        ],
+        "sigma": {
+          "weak link": 3.0,
+          "moderate link": 1.2,
+          "strong link": 0.5
+        }
+      },
+      "n_plots": 30,
+      "n_rep": 2000,
+      "targeted_top_fraction": 0.1
+    }
+  },
+  "values": {
+    "fire": {
+      "value": "Evros (Dadia / Alexandroupolis) wildfire, Greece, August 2023 (started about 19 Aug 2023)",
+      "unit": null,
+      "note": null
+    },
+    "bbox": {
+      "value": [
+        26.0,
+        40.98,
+        26.25,
+        41.18
+      ],
+      "unit": "degrees WGS84 (min_lon, min_lat, max_lon, max_lat)",
+      "note": null
+    },
+    "pre_scene": {
+      "value": {
+        "id": "S2B_T35TMF_20230805T090233_L2A",
+        "date": "2023-08-05"
+      },
+      "unit": null,
+      "note": null
+    },
+    "post_scene": {
+      "value": {
+        "id": "S2A_T35TMF_20230912T091843_L2A",
+        "date": "2023-09-12"
+      },
+      "unit": null,
+      "note": null
+    },
+    "burned_area_dnbr100_in_box": {
+      "value": 30576.440000000002,
+      "unit": "ha",
+      "note": "valid vegetated pixels with dNBR >= 100, 20 m pixels"
+    },
+    "severity_share_valid_pixels": {
+      "value": {
+        "Unburned (<100)": 21.98,
+        "Low (100-269)": 14.61,
+        "Moderate-low (270-439)": 14.38,
+        "Moderate-high (440-659)": 13.92,
+        "High (>=660)": 35.11
+      },
+      "unit": "% of valid vegetated pixels",
+      "note": null
+    },
+    "severity_share_burned_plots": {
+      "value": {
+        "Low (100-269)": 18.34,
+        "Moderate-low (270-439)": 17.43,
+        "Moderate-high (440-659)": 16.69,
+        "High (>=660)": 47.54
+      },
+      "unit": "% of burned plots",
+      "note": null
+    },
+    "n_burned_plots_population": {
+      "value": 73869,
+      "unit": "plots of 60 m x 60 m",
+      "note": null
+    },
+    "sample_size": {
+      "value": 30,
+      "unit": "plots per replicate",
+      "note": null
+    },
+    "replicates": {
+      "value": 2000,
+      "unit": "count",
+      "note": null
+    },
+    "synthetic_parameters": {
+      "value": {
+        "model": "m=logistic(A+B*z(dNBR)-C*(s-mean s)+eps)",
+        "A": -0.2,
+        "B": 1.0,
+        "C": 3.0,
+        "s_beta": [
+          2.0,
+          3.0
+        ],
+        "sigma_moderate": 1.2,
+        "sigma_sweep": {
+          "weak link": 3.0,
+          "moderate link": 1.2,
+          "strong link": 0.5
+        }
+      },
+      "unit": null,
+      "note": "SYNTHETIC mortality, demo only"
+    },
+    "spearman_dnbr_mortality_moderate": {
+      "value": 0.6003527278220431,
+      "unit": "rho",
+      "note": "plot-level, synthetic"
+    },
+    "true_survival_synthetic": {
+      "value": 53.24800853073569,
+      "unit": "% (synthetic)",
+      "note": "mean over all burned plots"
+    },
+    "targeted_mean_estimate": {
+      "value": 27.139007421021223,
+      "unit": "% survival (synthetic)",
+      "note": null
+    },
+    "targeted_bias": {
+      "value": -26.10900110971447,
+      "unit": "percentage points",
+      "note": null
+    },
+    "targeted_rmse": {
+      "value": 26.387524974947063,
+      "unit": "percentage points",
+      "note": null
+    },
+    "srs_mean_estimate": {
+      "value": 53.204016133244856,
+      "unit": "% survival (synthetic)",
+      "note": null
+    },
+    "srs_bias": {
+      "value": -0.043992397490832946,
+      "unit": "percentage points",
+      "note": null
+    },
+    "srs_rmse": {
+      "value": 5.261808727548635,
+      "unit": "percentage points",
+      "note": null
+    },
+    "stratified_mean_estimate": {
+      "value": 53.341768847865566,
+      "unit": "% survival (synthetic)",
+      "note": null
+    },
+    "stratified_bias": {
+      "value": 0.0937603171298762,
+      "unit": "percentage points",
+      "note": null
+    },
+    "stratified_rmse": {
+      "value": 4.2417645476663335,
+      "unit": "percentage points",
+      "note": null
+    },
+    "stratified_ci95_coverage": {
+      "value": 0.945,
+      "unit": "fraction of 2000 replicates",
+      "note": "nominal 0.95"
+    },
+    "srs_ci95_coverage": {
+      "value": 0.94,
+      "unit": "fraction",
+      "note": "for reference"
+    },
+    "targeted_ci95_coverage": {
+      "value": 0.0,
+      "unit": "fraction",
+      "note": "its own CI against the true site-wide value"
+    },
+    "stratified_mean_ci95_halfwidth": {
+      "value": 8.465531632769265,
+      "unit": "percentage points",
+      "note": null
+    },
+    "se_ratio_stratified_over_srs": {
+      "value": 0.8059731209661813,
+      "unit": "ratio of SD of estimates",
+      "note": null
+    },
+    "targeted_bias_outside_stratified_ci": {
+      "value": true,
+      "unit": "bool",
+      "note": "|targeted bias| > mean stratified 95% half-width"
+    },
+    "targeted_estimate_outside_stratified_ci_share": {
+      "value": 0.999,
+      "unit": "fraction of replicates",
+      "note": "targeted estimate vs the stratified CI of the same replicate"
+    },
+    "sensitivity": {
+      "value": [
+        {
+          "link": "weak link",
+          "sigma": 3.0,
+          "spearman": 0.309,
+          "true_survival_pct": 52.13,
+          "targeted_bias_pp": -16.81,
+          "srs_bias_pp": -0.23,
+          "stratified_bias_pp": 0.04,
+          "targeted_rmse_pp": 17.98,
+          "srs_rmse_pp": 6.69,
+          "stratified_rmse_pp": 6.74,
+          "se_ratio_strat_over_srs": 1.008,
+          "stratified_coverage": 0.934,
+          "targeted_outside_strat_ci": true
+        },
+        {
+          "link": "moderate link",
+          "sigma": 1.2,
+          "spearman": 0.6,
+          "true_survival_pct": 53.25,
+          "targeted_bias_pp": -26.11,
+          "srs_bias_pp": -0.04,
+          "stratified_bias_pp": 0.09,
+          "targeted_rmse_pp": 26.39,
+          "srs_rmse_pp": 5.26,
+          "stratified_rmse_pp": 4.24,
+          "se_ratio_strat_over_srs": 0.806,
+          "stratified_coverage": 0.945,
+          "targeted_outside_strat_ci": true
+        },
+        {
+          "link": "strong link",
+          "sigma": 0.5,
+          "spearman": 0.797,
+          "true_survival_pct": 53.65,
+          "targeted_bias_pp": -29.69,
+          "srs_bias_pp": -0.14,
+          "stratified_bias_pp": 0.02,
+          "targeted_rmse_pp": 29.8,
+          "srs_rmse_pp": 4.57,
+          "stratified_rmse_pp": 2.92,
+          "se_ratio_strat_over_srs": 0.64,
+          "stratified_coverage": 0.945,
+          "targeted_outside_strat_ci": true
+        }
+      ],
+      "unit": "table",
+      "note": "SYNTHETIC"
+    },
+    "fig1_size_px": {
+      "value": [
+        2101,
+        1315
+      ],
+      "unit": "width, height pixels",
+      "note": null
+    },
+    "fig1_imagery_crop_px": {
+      "value": [
+        546,
+        103,
+        1504,
+        1115
+      ],
+      "unit": "x0,y0,x1,y1 pixels, imagery only",
+      "note": null
+    },
+    "runtime": {
+      "value": 7.624977111816406,
+      "unit": "seconds",
+      "note": "wall clock of this notebook run (excluding the final cell)"
+    }
+  }
+}
