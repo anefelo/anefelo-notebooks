@@ -1,0 +1,578 @@
+{
+  "folder": "2027-01-02-sentinel2-schedule-drift",
+  "started_at": "2027-01-02T12:10:07+00:00",
+  "executed_by": "anefelo/factory writer run",
+  "run_url": "https://github.com/anefelo/factory/actions/runs/53292981770",
+  "runner": {
+    "python": "3.14.4",
+    "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43"
+  },
+  "notebook": "sentinel2_schedule_drift.ipynb",
+  "duration_s": 88.9,
+  "nbconvert_returncode": 0,
+  "status": "ok",
+  "finished_at": "2027-01-02T12:11:36+00:00",
+  "files": [
+    "figures/fig1_observation_log_and_clear_gaps.png",
+    "figures/fig2_monthly_ndvi_drift.png",
+    "results/summary.json",
+    "sentinel2_schedule_drift.ipynb"
+  ],
+  "summary": {
+    "meta": {
+      "notebook": "sentinel2_schedule_drift.ipynb",
+      "generated_utc": "2027-01-02T12:11:35+00:00",
+      "inputs": {
+        "stac": "https://earth-search.aws.element84.com/v1",
+        "collection": "sentinel-2-l2a",
+        "tile": "MGRS-31UDR",
+        "bbox": [
+          2.4,
+          50.02,
+          2.42,
+          50.04
+        ],
+        "start": "2024-01-01",
+        "end": "2026-12-31",
+        "scl_masked_classes": [
+          0,
+          1,
+          3,
+          8,
+          9,
+          10,
+          11
+        ],
+        "clear_min": 0.8,
+        "ndvi_max_cloud_pct": 60,
+        "ndvi_min_clear_fraction": 0.5,
+        "bootstrap_reps": 2000
+      }
+    },
+    "values": {
+      "n_items_raw": {
+        "value": 577,
+        "unit": "STAC items",
+        "note": "before deduplication"
+      },
+      "n_observations": {
+        "value": 576,
+        "unit": "observations",
+        "note": "after dedup on datetime+platform+tile"
+      },
+      "n_duplicates_removed": {
+        "value": 1,
+        "unit": "items",
+        "note": null
+      },
+      "count_sentinel-2a_2024": {
+        "value": 73,
+        "unit": "observations/year",
+        "note": "tile 31UDR, deduplicated"
+      },
+      "count_sentinel-2b_2024": {
+        "value": 72,
+        "unit": "observations/year",
+        "note": "tile 31UDR, deduplicated"
+      },
+      "count_sentinel-2c_2024": {
+        "value": 10,
+        "unit": "observations/year",
+        "note": "tile 31UDR, deduplicated"
+      },
+      "count_sentinel-2a_2025": {
+        "value": 70,
+        "unit": "observations/year",
+        "note": "tile 31UDR, deduplicated"
+      },
+      "count_sentinel-2b_2025": {
+        "value": 73,
+        "unit": "observations/year",
+        "note": "tile 31UDR, deduplicated"
+      },
+      "count_sentinel-2c_2025": {
+        "value": 68,
+        "unit": "observations/year",
+        "note": "tile 31UDR, deduplicated"
+      },
+      "count_sentinel-2a_2026": {
+        "value": 68,
+        "unit": "observations/year",
+        "note": "tile 31UDR, deduplicated"
+      },
+      "count_sentinel-2b_2026": {
+        "value": 72,
+        "unit": "observations/year",
+        "note": "tile 31UDR, deduplicated"
+      },
+      "count_sentinel-2c_2026": {
+        "value": 70,
+        "unit": "observations/year",
+        "note": "tile 31UDR, deduplicated"
+      },
+      "relative_orbits_by_platform": {
+        "value": {
+          "sentinel-2a:R51": 113,
+          "sentinel-2a:R94": 98,
+          "sentinel-2b:R51": 109,
+          "sentinel-2b:R94": 108,
+          "sentinel-2c:R51": 74,
+          "sentinel-2c:R94": 74
+        },
+        "unit": "observations",
+        "note": "relative orbit parsed from s2:product_uri"
+      },
+      "first_date_sentinel-2a": {
+        "value": "2024-01-03",
+        "unit": "date",
+        "note": null
+      },
+      "last_date_sentinel-2a": {
+        "value": "2026-12-30",
+        "unit": "date",
+        "note": null
+      },
+      "gaps_ge15d_sentinel-2a": {
+        "value": [
+          [
+            "2025-01-17",
+            "2025-03-17",
+            59
+          ],
+          [
+            "2026-01-11",
+            "2026-02-03",
+            23
+          ],
+          [
+            "2026-02-23",
+            "2026-03-12",
+            17
+          ]
+        ],
+        "unit": "(last before, first after, days)",
+        "note": "gaps of at least 15 days in that platform's record at this tile"
+      },
+      "months_with_zero_sentinel-2a": {
+        "value": [
+          "2025-02"
+        ],
+        "unit": "months",
+        "note": "calendar months with no observation"
+      },
+      "first_date_sentinel-2b": {
+        "value": "2024-01-05",
+        "unit": "date",
+        "note": null
+      },
+      "last_date_sentinel-2b": {
+        "value": "2026-12-30",
+        "unit": "date",
+        "note": null
+      },
+      "gaps_ge15d_sentinel-2b": {
+        "value": [],
+        "unit": "(last before, first after, days)",
+        "note": "gaps of at least 15 days in that platform's record at this tile"
+      },
+      "months_with_zero_sentinel-2b": {
+        "value": [],
+        "unit": "months",
+        "note": "calendar months with no observation"
+      },
+      "first_date_sentinel-2c": {
+        "value": "2024-11-05",
+        "unit": "date",
+        "note": null
+      },
+      "last_date_sentinel-2c": {
+        "value": "2026-12-28",
+        "unit": "date",
+        "note": null
+      },
+      "gaps_ge15d_sentinel-2c": {
+        "value": [
+          [
+            "2024-12-18",
+            "2025-01-24",
+            37
+          ]
+        ],
+        "unit": "(last before, first after, days)",
+        "note": "gaps of at least 15 days in that platform's record at this tile"
+      },
+      "months_with_zero_sentinel-2c": {
+        "value": [
+          "2024-01",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08",
+          "2024-09",
+          "2024-10"
+        ],
+        "unit": "months",
+        "note": "calendar months with no observation"
+      },
+      "2A_regimes": {
+        "value": [
+          {
+            "first": "2024-01-03",
+            "last": "2025-01-17",
+            "n_dates": 76
+          },
+          {
+            "first": "2025-03-17",
+            "last": "2026-01-11",
+            "n_dates": 60
+          },
+          {
+            "first": "2026-02-03",
+            "last": "2026-02-23",
+            "n_dates": 5
+          },
+          {
+            "first": "2026-03-12",
+            "last": "2026-12-30",
+            "n_dates": 58
+          }
+        ],
+        "unit": "date ranges",
+        "note": "runs of 2A dates separated by gaps >= 15 days"
+      },
+      "n_2c_nov_dec_2026": {
+        "value": 11,
+        "unit": "observations",
+        "note": "1 Nov to 31 Dec 2026, tile 31UDR"
+      },
+      "n_2c_from_2026-11-17": {
+        "value": 8,
+        "unit": "observations",
+        "note": "17 Nov to 31 Dec 2026"
+      },
+      "max_2c_gap_from_2026-10-01_days": {
+        "value": 10,
+        "unit": "days",
+        "note": "largest gap between consecutive 2C dates from 1 Oct 2026"
+      },
+      "max_2c_gap_all_days": {
+        "value": 37,
+        "unit": "days",
+        "note": "largest gap in the 2C record since its first date"
+      },
+      "missed_passes_by_platform_orbit": {
+        "value": {
+          "sentinel-2a:R51": [
+            "2025-01-06",
+            "2025-01-16",
+            "2025-01-26",
+            "2025-02-05",
+            "2025-02-15",
+            "2025-02-25",
+            "2025-03-07",
+            "2026-01-21",
+            "2026-01-31",
+            "2026-02-10",
+            "2026-02-20",
+            "2026-03-02",
+            "2026-10-28"
+          ],
+          "sentinel-2a:R94": [
+            "2025-01-09",
+            "2025-01-19",
+            "2025-01-29",
+            "2025-02-08",
+            "2025-02-18",
+            "2025-02-28",
+            "2025-03-10",
+            "2026-01-04",
+            "2026-01-14",
+            "2026-01-24",
+            "2026-02-03",
+            "2026-02-13",
+            "2026-02-23",
+            "2026-03-05",
+            "2026-07-23"
+          ],
+          "sentinel-2b:R51": [],
+          "sentinel-2b:R94": [
+            "2026-11-03"
+          ],
+          "sentinel-2c:R51": [
+            "2025-01-04",
+            "2025-01-14",
+            "2025-04-14",
+            "2026-04-09"
+          ],
+          "sentinel-2c:R94": [
+            "2025-01-07",
+            "2025-01-17",
+            "2026-03-23",
+            "2026-11-18"
+          ]
+        },
+        "unit": "dates (YYYY-MM-DD)",
+        "note": "grid dates with no item between the platform/orbit's first and last date, 2025-01-01 to 2026-12-31; 10-day grid phase = most common observed phase"
+      },
+      "missed_passes_counts_by_year": {
+        "value": {
+          "sentinel-2a:R51": {
+            "2024": 36,
+            "2025": 7,
+            "2026": 6
+          },
+          "sentinel-2a:R94": {
+            "2024": 37,
+            "2025": 7,
+            "2026": 8
+          },
+          "sentinel-2b:R51": {
+            "2024": 1,
+            "2025": 0,
+            "2026": 0
+          },
+          "sentinel-2b:R94": {
+            "2024": 0,
+            "2025": 0,
+            "2026": 1
+          },
+          "sentinel-2c:R51": {
+            "2024": 1,
+            "2025": 3,
+            "2026": 1
+          },
+          "sentinel-2c:R94": {
+            "2024": 1,
+            "2025": 2,
+            "2026": 2
+          }
+        },
+        "unit": "dates",
+        "note": "same grid, all of 2024-2026, per platform:orbit and year"
+      },
+      "offgrid_observed_by_platform_orbit": {
+        "value": {
+          "sentinel-2a:R51": 41,
+          "sentinel-2a:R94": 40,
+          "sentinel-2b:R51": 0,
+          "sentinel-2b:R94": 0,
+          "sentinel-2c:R51": 0,
+          "sentinel-2c:R94": 0
+        },
+        "unit": "observations",
+        "note": "observed dates not on the 10-day grid phase"
+      },
+      "dates_2c_2026-11-01_to_12-31": {
+        "value": [
+          "2026-11-05 R051",
+          "2026-11-08 R094",
+          "2026-11-15 R051",
+          "2026-11-25 R051",
+          "2026-11-28 R094",
+          "2026-12-05 R051",
+          "2026-12-08 R094",
+          "2026-12-15 R051",
+          "2026-12-18 R094",
+          "2026-12-25 R051",
+          "2026-12-28 R094"
+        ],
+        "unit": "date, relative orbit",
+        "note": "2C items at tile 31UDR"
+      },
+      "missed_2c_passes_2026-11-10_to_11-30": {
+        "value": {
+          "sentinel-2c:R51": [],
+          "sentinel-2c:R94": [
+            "2026-11-18"
+          ]
+        },
+        "unit": "dates",
+        "note": "expected on the 10-day grid, no item"
+      },
+      "dates_2a_2026-01-11_to_03-12": {
+        "value": [
+          "2026-01-11 R051",
+          "2026-02-03 R051",
+          "2026-02-03 R051",
+          "2026-02-06 R094",
+          "2026-02-13 R051",
+          "2026-02-16 R094",
+          "2026-02-23 R051",
+          "2026-02-23 R051",
+          "2026-03-12 R051"
+        ],
+        "unit": "date, relative orbit",
+        "note": "2A items at tile 31UDR"
+      },
+      "n_clear_dates_all": {
+        "value": 106,
+        "unit": "dates",
+        "note": "clear fraction >= 0.8"
+      },
+      "n_clear_dates_no2a": {
+        "value": 84,
+        "unit": "dates",
+        "note": null
+      },
+      "median_clear_gap_all_days": {
+        "value": 5.0,
+        "unit": "days",
+        "note": "all years"
+      },
+      "median_clear_gap_no2a_days": {
+        "value": 8.0,
+        "unit": "days",
+        "note": "all years, 2A dropped"
+      },
+      "p90_clear_gap_all_days": {
+        "value": 22.60000000000001,
+        "unit": "days",
+        "note": null
+      },
+      "p90_clear_gap_no2a_days": {
+        "value": 27.799999999999997,
+        "unit": "days",
+        "note": null
+      },
+      "max_clear_gap_all_days": {
+        "value": 58,
+        "unit": "days",
+        "note": null
+      },
+      "max_clear_gap_no2a_days": {
+        "value": 73,
+        "unit": "days",
+        "note": null
+      },
+      "median_clear_gap_all_2024_days": {
+        "value": 10.0,
+        "unit": "days",
+        "note": null
+      },
+      "median_clear_gap_no2a_2024_days": {
+        "value": 16.5,
+        "unit": "days",
+        "note": null
+      },
+      "median_clear_gap_all_2025_days": {
+        "value": 4.5,
+        "unit": "days",
+        "note": null
+      },
+      "median_clear_gap_no2a_2025_days": {
+        "value": 5.0,
+        "unit": "days",
+        "note": null
+      },
+      "median_clear_gap_all_2026_days": {
+        "value": 5.0,
+        "unit": "days",
+        "note": null
+      },
+      "median_clear_gap_no2a_2026_days": {
+        "value": 5.0,
+        "unit": "days",
+        "note": null
+      },
+      "median_clear_gap_all_aprsep_days": {
+        "value": 5.0,
+        "unit": "days",
+        "note": "gaps ending Apr-Sep"
+      },
+      "median_clear_gap_no2a_aprsep_days": {
+        "value": 6.0,
+        "unit": "days",
+        "note": "gaps ending Apr-Sep, 2A dropped"
+      },
+      "ndvi_n_flag_not_true_pb4": {
+        "value": 5,
+        "unit": "observations",
+        "note": "PB>=04.00 items where earthsearch:boa_offset_applied is not true"
+      },
+      "ndvi_n_flag_not_true_but_offset_already_removed": {
+        "value": 5,
+        "unit": "observations",
+        "note": "flag not true, yet red DN 1st percentile of clear pixels < 900, impossible if +1000 offset were still in the DN; offset not subtracted again"
+      },
+      "ndvi_max_abs_diff_flag_rule_vs_check": {
+        "value": 0.571789886151113,
+        "unit": "NDVI units",
+        "note": "largest per-date NDVI difference if the flag alone were trusted"
+      },
+      "ndvi_n_dates": {
+        "value": 145,
+        "unit": "observations",
+        "note": "scene cloud < 60%, clear AOI >= 50%"
+      },
+      "ndvi_n_offset_applied_in_notebook": {
+        "value": 0,
+        "unit": "observations",
+        "note": "offset subtracted here: PB>=04.00, flag not true and red DN floor >= 900"
+      },
+      "ndvi_n_boa_flag_true": {
+        "value": 140,
+        "unit": "observations",
+        "note": "earthsearch:boa_offset_applied true"
+      },
+      "single_platform": {
+        "value": "sentinel-2b",
+        "unit": "platform",
+        "note": "platform with most NDVI dates"
+      },
+      "mean_abs_ndvi_shift_no2a": {
+        "value": 0.010633478252458218,
+        "unit": "NDVI units",
+        "note": "mean over months of |median(no 2A) - median(all)|"
+      },
+      "mean_abs_ndvi_shift_no2a_ci95": {
+        "value": [
+          0.00473908118304466,
+          0.019235401445449055
+        ],
+        "unit": "NDVI units",
+        "note": "bootstrap, 2000 resamples of dates within month"
+      },
+      "mean_abs_ndvi_shift_single": {
+        "value": 0.014275750882099236,
+        "unit": "NDVI units",
+        "note": "single platform sentinel-2b"
+      },
+      "mean_abs_ndvi_shift_single_ci95": {
+        "value": [
+          0.008954906872597099,
+          0.02775563923207064
+        ],
+        "unit": "NDVI units",
+        "note": null
+      },
+      "mean_signed_ndvi_shift_no2a": {
+        "value": -0.00909146205535684,
+        "unit": "NDVI units",
+        "note": "mean of b-a over months with data"
+      },
+      "mean_signed_ndvi_shift_single": {
+        "value": 0.0029023757464624817,
+        "unit": "NDVI units",
+        "note": "mean of c-a"
+      },
+      "random_half_dates_mean_abs_shift": {
+        "value": 0.022177254269424303,
+        "unit": "NDVI units",
+        "note": "reference: a random half of the dates per month, no platform logic (mean of 300 draws)"
+      },
+      "n_months_ndvi": {
+        "value": 33,
+        "unit": "months",
+        "note": null
+      },
+      "runtime_seconds": {
+        "value": 86,
+        "unit": "s",
+        "note": "wall time of this notebook run"
+      }
+    }
+  }
+}
